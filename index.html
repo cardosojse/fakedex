@@ -1,124 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="view/css/style.css">
-    <link rel="icon" href="images/favicon.png">
-    <link
-        rel="stylesheet"
-        type="text/css"
-        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
-    />
-    <link
-        rel="stylesheet"
-        type="text/css"
-        href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css"
-    />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/images/favicon.png" />
     <title>Fakedex</title>
-</head>
-<body class="detail-page">
-    <header>
-        <div class="nav-bar container">
-            <ul class="nav__list">
-                <li class="nav__list-links">
-                    <a href="fakedex.html" class="brand">
-                        <span class="brand-mark">FX</span>
-                        <span class="brand-copy">
-                            <strong>Fakedex</strong>
-                            <small>Field guide · 124 species</small>
-                        </span>
-                    </a>
-                </li>
-                <li  class="push--right">
-                    <button class="search-toggle" aria-label="Search Pokemon">
-                        <i class="ph ph-magnifying-glass"></i>
-                        <span>Search</span>
-                    </button>
-                </li>
-            </ul>
-        </div>
-        <div class="input-container">
-            <input
-                type="search"
-                id="search-input"
-                placeholder="Enter a number or name..."
-                autocomplete="off"
-            >
-            <button class="search-close" aria-label="Close search">
-                <i class="ph ph-x"></i>
-            </button>
-            <span class="error-msg"></span>
-        </div>
-    </header>
-    <main>
-        <section class="id__section">
-            <button class="prev-btn" aria-label="Previous Pokemon">
-                <i class="ph ph-arrow-circle-left"></i>
-                <span>Previous</span>
-            </button>
-            <div class="pkmn-id">
-                <div class="pkmn-name">DEFAULT</div>
-                <div class="row">
-                    <span>No.</span>
-                    <p class="pkmn-num">001</p>
-                </div>
-            </div>
-            <button class="next-btn" aria-label="Next Pokemon">
-                <span>Next</span>
-                <i class="ph ph-arrow-circle-right"></i>
-            </button>
-        </section>
-        <section class="pkmn__section">
-            <img src="images/pkmn-img/039.png" alt="pkmn image" class="pkmn-img">
-        </section>
-        <section class="about__section">
-            <span class="pkmn-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                sed do eiusmod tempor incididunt ut labore et dolore magna
-                aliqua.</span>
-        </section>
-        <section class="version__section">
-            <p>Versions:</p>
-            <button class="btn btn-shiny">
-                <i class="ph ph-sparkle"></i>
-            </button>
-            <button class="btn btn-form">
-                <i class="ph ph-arrows-counter-clockwise"></i>
-            </button>
-        </section>
-        <section class="info__section">
-            <div class="row">
-                <span>Category</span>
-                <p class="pkmn-category">Alligator Pokemon</p>
-            </div>
-            <div class="row">
-                <span>Ability</span>
-                <p class="pkmn-ability">Intimidate</p>
-            </div>
-            <div class="row">
-                <span>Height</span>
-                <p class="pkmn-height">150cm</p>
-            </div>
-            <div class="row">
-                <span>Weight</span>
-                <p class="pkmn-weight">96kg</p>
-            </div>
-        </section>
-        <section class="type__section">
-            <p>Type</p>
-            <span class="pkmn-type--container">
-                <!-- <img src="images/pkmn-type/water.png" class="pkmn-type"> -->
-            </span>
-        </section>
-    
-        <section class="evolution__section">
-            <p>Evolution</p>
-            <div class="pkmn-evo--container">
-            </div>
-        </section>
-    </main>
-    <script src="view/js/data.js"></script>
-    <script src="view/js/app.js"></script>
-    <script src="view/js/pkmn.js"></script>
-</body>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
