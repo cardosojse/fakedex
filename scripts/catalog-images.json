@@ -1,0 +1,1658 @@
+{
+  "archive": "IMAGENS INDIVIDUAIS.zip",
+  "policy": "Use only current-number art, prioritizing ARTE FINAL then archive root; verified SHINY files are a fallback. Do not remap old numbering. Do not import ARTE BETA or ambiguous filenames.",
+  "counts": {
+    "img": 126,
+    "shiny": 45,
+    "altForm": 2,
+    "altFormShiny": 0
+  },
+  "missingOriginals": [
+    "035",
+    "039",
+    "040",
+    "041",
+    "045",
+    "059",
+    "060",
+    "063",
+    "064",
+    "068",
+    "077",
+    "084",
+    "085",
+    "086",
+    "087",
+    "088",
+    "089",
+    "093",
+    "094",
+    "098",
+    "099",
+    "105",
+    "106",
+    "108",
+    "109",
+    "110",
+    "115",
+    "116",
+    "121",
+    "122",
+    "123",
+    "124",
+    "129",
+    "142",
+    "145",
+    "146",
+    "151",
+    "153",
+    "164",
+    "165"
+  ],
+  "missingShinies": [
+    "020",
+    "025",
+    "027",
+    "028",
+    "029",
+    "030",
+    "031",
+    "032",
+    "033",
+    "034",
+    "035",
+    "039",
+    "040",
+    "041",
+    "042",
+    "044",
+    "045",
+    "047",
+    "048",
+    "049",
+    "050",
+    "051",
+    "052",
+    "054",
+    "055",
+    "056",
+    "057",
+    "058",
+    "059",
+    "060",
+    "061",
+    "062",
+    "063",
+    "064",
+    "065",
+    "066",
+    "067",
+    "068",
+    "069",
+    "070",
+    "071",
+    "072",
+    "073",
+    "074",
+    "075",
+    "076",
+    "077",
+    "078",
+    "079",
+    "080",
+    "081",
+    "082",
+    "083",
+    "084",
+    "085",
+    "086",
+    "087",
+    "088",
+    "089",
+    "090",
+    "091",
+    "092",
+    "093",
+    "094",
+    "095",
+    "096",
+    "097",
+    "098",
+    "099",
+    "101",
+    "103",
+    "105",
+    "106",
+    "108",
+    "109",
+    "110",
+    "113",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119",
+    "121",
+    "122",
+    "123",
+    "124",
+    "125",
+    "126",
+    "127",
+    "128",
+    "129",
+    "130",
+    "131",
+    "132",
+    "133",
+    "134",
+    "135",
+    "136",
+    "137",
+    "138",
+    "139",
+    "140",
+    "142",
+    "145",
+    "146",
+    "147",
+    "151",
+    "153",
+    "154",
+    "155",
+    "156",
+    "157",
+    "158",
+    "159",
+    "160",
+    "161",
+    "162",
+    "163",
+    "164",
+    "165",
+    "166"
+  ],
+  "entries": [
+    {
+      "num": "001",
+      "field": "img",
+      "path": "images/catalog/001.png",
+      "source": "IMAGENS INDIVIDUAIS/001.png",
+      "sha256": "a2602d1f163bb4371d5f01d7e4f2599ec3d3bc56e134a01dd8defb48db0cd25c"
+    },
+    {
+      "num": "001",
+      "field": "shiny",
+      "path": "images/catalog/001_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/001_s.png",
+      "sha256": "9a764d997f4f87a6530d01e1211b49dd4a766eb91d9606ed1b31926ad1931a7c"
+    },
+    {
+      "num": "002",
+      "field": "img",
+      "path": "images/catalog/002.png",
+      "source": "IMAGENS INDIVIDUAIS/002.png",
+      "sha256": "78f3ecf5d68aa3159b33a41dd9f94dc91c8cd4f523dfb8797cfe097868fafa97"
+    },
+    {
+      "num": "002",
+      "field": "shiny",
+      "path": "images/catalog/002_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/002_s.png",
+      "sha256": "7c00e6250b48122dfb5670fd5eea56dff5264964911296eb9b47fef39d620aae"
+    },
+    {
+      "num": "003",
+      "field": "img",
+      "path": "images/catalog/003.png",
+      "source": "IMAGENS INDIVIDUAIS/003.png",
+      "sha256": "64919929029e2ae32fe80709dd4f2001e450234e309719d45dde9aff72a0f614"
+    },
+    {
+      "num": "003",
+      "field": "shiny",
+      "path": "images/catalog/003_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/003_s.png",
+      "sha256": "ba9dd4ae5a3c899b2ac85470d91b6a2d29bc1f4d4ee9ce9943c88fc0e4867409"
+    },
+    {
+      "num": "004",
+      "field": "img",
+      "path": "images/catalog/004.png",
+      "source": "IMAGENS INDIVIDUAIS/004.png",
+      "sha256": "66d9af0a96391ca4864ceca99abcefb3dd4fe795dae0711a16541ac0cbea77db"
+    },
+    {
+      "num": "004",
+      "field": "shiny",
+      "path": "images/catalog/004_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/004_s.png",
+      "sha256": "c31a8df0a782000d7f58e2704bb81e14c2352e338c5a50548297f371880c1d1e"
+    },
+    {
+      "num": "005",
+      "field": "img",
+      "path": "images/catalog/005.png",
+      "source": "IMAGENS INDIVIDUAIS/005.png",
+      "sha256": "9fb729987c3867624604e6d2246231a3c088c63dfe06d56e18e098ca5a76ccd4"
+    },
+    {
+      "num": "005",
+      "field": "shiny",
+      "path": "images/catalog/005_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/005_s.png",
+      "sha256": "2b58acb4b64e88bb138232304e8d5bda425480b1660c14e694a5a1b4a02171a7"
+    },
+    {
+      "num": "006",
+      "field": "img",
+      "path": "images/catalog/006.png",
+      "source": "IMAGENS INDIVIDUAIS/006.png",
+      "sha256": "5472fcdc40b489ab502c31a5bf141fe9de436384a7f74f20fc06fbc5cbd1dfa5"
+    },
+    {
+      "num": "006",
+      "field": "shiny",
+      "path": "images/catalog/006_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/006_s.png",
+      "sha256": "7c7d61317b23ed932b2fecbf0fc4c3fa3c9a009dea7916b86979f295ede7a015"
+    },
+    {
+      "num": "007",
+      "field": "img",
+      "path": "images/catalog/007.png",
+      "source": "IMAGENS INDIVIDUAIS/007.png",
+      "sha256": "b026130ce518dddd3940c42b79786ec0427c0e62ca20e99f2dfc14c2ed61cf3a"
+    },
+    {
+      "num": "007",
+      "field": "shiny",
+      "path": "images/catalog/007_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/007_s.png",
+      "sha256": "92240f75641a712f11261f6314855a688e030a50b892b68970fe648cc96f506c"
+    },
+    {
+      "num": "008",
+      "field": "img",
+      "path": "images/catalog/008.png",
+      "source": "IMAGENS INDIVIDUAIS/008.png",
+      "sha256": "0f2a5e61139121dd46f5c2eda802ac17721906fbcf2e63a1923365809da1e1b5"
+    },
+    {
+      "num": "008",
+      "field": "shiny",
+      "path": "images/catalog/008_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/008_s.png",
+      "sha256": "1142d3bc59db679123e11068646f1b4e78fc43c12e017c6e834ccddeef581e89"
+    },
+    {
+      "num": "009",
+      "field": "img",
+      "path": "images/catalog/009.png",
+      "source": "IMAGENS INDIVIDUAIS/009.png",
+      "sha256": "385018f3a30a37d908f3895a896a6b5c4466ac758befdbcc0e9f94988d34dae0"
+    },
+    {
+      "num": "009",
+      "field": "shiny",
+      "path": "images/catalog/009_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/009_s.png",
+      "sha256": "0a187c44a18eb774485912e08865c508a79837c33bcfe55ad418bce072638818"
+    },
+    {
+      "num": "010",
+      "field": "img",
+      "path": "images/catalog/010.png",
+      "source": "IMAGENS INDIVIDUAIS/010.png",
+      "sha256": "776e08dfaad12df137d768e793a18ef5357704d5567721e4c527a4d2813843d8"
+    },
+    {
+      "num": "010",
+      "field": "shiny",
+      "path": "images/catalog/010_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/010_s.png",
+      "sha256": "470a66c3dae6f2d49a2320578d5ce68fd19f6713d4ade41a9daba071dd24cb50"
+    },
+    {
+      "num": "011",
+      "field": "img",
+      "path": "images/catalog/011.png",
+      "source": "IMAGENS INDIVIDUAIS/011.png",
+      "sha256": "c6ffd583fd8359fd46f9348d18904ec02328c9e23469ea7520b7474677cc953e"
+    },
+    {
+      "num": "011",
+      "field": "shiny",
+      "path": "images/catalog/011_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/011_s.png",
+      "sha256": "06b1be378c4c01b29c0dc9b510408b252b347299e1db370785d5f051f574b9b0"
+    },
+    {
+      "num": "012",
+      "field": "img",
+      "path": "images/catalog/012.png",
+      "source": "IMAGENS INDIVIDUAIS/012.png",
+      "sha256": "c5091c4e6848cc92770e31bed1a5ae338777935a2723f0d55460ddba0179a414"
+    },
+    {
+      "num": "012",
+      "field": "shiny",
+      "path": "images/catalog/012_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/012_s.png",
+      "sha256": "5b0549cae33615300b0367f02b47d504ddd8052625dc713613d23f961b936433"
+    },
+    {
+      "num": "013",
+      "field": "img",
+      "path": "images/catalog/013.png",
+      "source": "IMAGENS INDIVIDUAIS/013.png",
+      "sha256": "8b67f745ed9e01d3f0b3b136c862f813f3d60f31321fbd61a846c0137911c423"
+    },
+    {
+      "num": "013",
+      "field": "shiny",
+      "path": "images/catalog/013_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/013_s.png",
+      "sha256": "63bfecfdb3957c501492182a78264cad48d45fb444a23047427ab0e43c85c6ea"
+    },
+    {
+      "num": "014",
+      "field": "img",
+      "path": "images/catalog/014.png",
+      "source": "IMAGENS INDIVIDUAIS/014.png",
+      "sha256": "3dcc006c3a6023aea34894cb11bce12e9144d0611183006f3aed8a5accfd4ab5"
+    },
+    {
+      "num": "014",
+      "field": "shiny",
+      "path": "images/catalog/014_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/014_s.png",
+      "sha256": "2d49c244e327092b86929df914815ab9cc2688df6b0b9dacade4be2c42e2a281"
+    },
+    {
+      "num": "015",
+      "field": "img",
+      "path": "images/catalog/015.png",
+      "source": "IMAGENS INDIVIDUAIS/015.png",
+      "sha256": "a8b2ec59c7841605410ac978514bf0fcb05ed3db5dd3ea2a9a5d8284a3da7c67"
+    },
+    {
+      "num": "015",
+      "field": "shiny",
+      "path": "images/catalog/015_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/015_s.png",
+      "sha256": "7950b91bc9afe1cc335283e79ca28f8df7bb770818fd6d1b9e8210d48d0e893e"
+    },
+    {
+      "num": "016",
+      "field": "img",
+      "path": "images/catalog/016.png",
+      "source": "IMAGENS INDIVIDUAIS/016.png",
+      "sha256": "07a146302b4b8698b25f6fcd9c08c3c63ad451eeebb0c44ddb63abe3b30c9b99"
+    },
+    {
+      "num": "016",
+      "field": "shiny",
+      "path": "images/catalog/016_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/016_s.png",
+      "sha256": "bb62ef5d6e8523b0ab6acff3f4164b5336bc424b56a36cae3b4bdd2aafdac20d"
+    },
+    {
+      "num": "017",
+      "field": "img",
+      "path": "images/catalog/017.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/017.png",
+      "sha256": "45efc626d80693f67a4d86f38ce6e857663f313052b07f980fbd5ee646a07d88"
+    },
+    {
+      "num": "017",
+      "field": "shiny",
+      "path": "images/catalog/017_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/017_s.png",
+      "sha256": "c2d3b2ac8f0aa0619dda5190b74b807249d9fa81ed3cfce5712dd4ae5d0acdd3"
+    },
+    {
+      "num": "018",
+      "field": "img",
+      "path": "images/catalog/018.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/018.png",
+      "sha256": "effc002112eaad91ddfb1660fa5d39e9796472cd086b96fb45ac164552ccf2f4"
+    },
+    {
+      "num": "018",
+      "field": "shiny",
+      "path": "images/catalog/018_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/018_s.png",
+      "sha256": "6e18577a0b6e3615e3e563aea60954a6ad1048d277cf56719beeb904c9c70d33"
+    },
+    {
+      "num": "019",
+      "field": "img",
+      "path": "images/catalog/019.png",
+      "source": "IMAGENS INDIVIDUAIS/019.png",
+      "sha256": "ba8f71046b5d4a76859a27980dd928e0bb75199d0ce884b24cc3d19214323cfa"
+    },
+    {
+      "num": "019",
+      "field": "shiny",
+      "path": "images/catalog/019_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/19_s.png",
+      "sha256": "77b06b743d476cf5690bf8382d091bc6e9ea2d6e63a7664e6e27bd60128b752f"
+    },
+    {
+      "num": "020",
+      "field": "img",
+      "path": "images/catalog/020.png",
+      "source": "IMAGENS INDIVIDUAIS/020.png",
+      "sha256": "52d258f3d870f6781a61ac4fd4b0cecbc570c37b2a0873170334dcf4a0f8ee5c"
+    },
+    {
+      "num": "021",
+      "field": "img",
+      "path": "images/catalog/021.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/021.png",
+      "sha256": "d778000fc05949b44c0360c7c054d7f9eb3bd8f68485cf6d219fde2bba677e1b"
+    },
+    {
+      "num": "021",
+      "field": "shiny",
+      "path": "images/catalog/021_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/021_s.png",
+      "sha256": "fa18751909ffb605ddea9a045a70f385310c1c48ae04412a96dcbcbdb807bd1c"
+    },
+    {
+      "num": "022",
+      "field": "img",
+      "path": "images/catalog/022.png",
+      "source": "IMAGENS INDIVIDUAIS/022.png",
+      "sha256": "168b40780742b75f580d5ab4b214ae054dd28ee57688f01aa175aa8e0d3e942e"
+    },
+    {
+      "num": "022",
+      "field": "shiny",
+      "path": "images/catalog/022_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/022_s.png",
+      "sha256": "c8e3033c7fbfb1aebe6785ecbf8839a21256ea62d6f7276858c0f3753cd3c06b"
+    },
+    {
+      "num": "023",
+      "field": "img",
+      "path": "images/catalog/023.png",
+      "source": "IMAGENS INDIVIDUAIS/023.png",
+      "sha256": "28085ff71522e6146a3a845103a9dab29706ca410c2b9fdc1abebc0d4164ae8f"
+    },
+    {
+      "num": "023",
+      "field": "shiny",
+      "path": "images/catalog/023_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/023_s.png",
+      "sha256": "3381eb47a19083d29b838c0d67eaa0b9368b48ac0d5e0393bda0e70e86fa6ed0"
+    },
+    {
+      "num": "024",
+      "field": "img",
+      "path": "images/catalog/024.png",
+      "source": "IMAGENS INDIVIDUAIS/024.png",
+      "sha256": "4c5154e1ada24490e4dddee42d733664544d8eb0b6d33b37d59f6fc940976a56"
+    },
+    {
+      "num": "024",
+      "field": "shiny",
+      "path": "images/catalog/024_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/024_s.png",
+      "sha256": "03ac8790e2edb091dea51e6a3837b8f1cc050e9dc5b1d2ae77c850f1b9e7d52e"
+    },
+    {
+      "num": "025",
+      "field": "img",
+      "path": "images/catalog/025.png",
+      "source": "IMAGENS INDIVIDUAIS/025.png",
+      "sha256": "1637fca4e7fe359a2868f644dffdb861a43569199d8ca041d9826846f3c5825d"
+    },
+    {
+      "num": "026",
+      "field": "img",
+      "path": "images/catalog/026.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/026.png",
+      "sha256": "64bae920f099cd77379e79c68808fe49b475e781ffdabb2b0e13a9e589af4792"
+    },
+    {
+      "num": "026",
+      "field": "shiny",
+      "path": "images/catalog/026_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/026_s.png",
+      "sha256": "75d92f8ae2e4eb7d961cba685e794562dc3974524a3ef10e8c39a61f05f5d431"
+    },
+    {
+      "num": "027",
+      "field": "img",
+      "path": "images/catalog/027.png",
+      "source": "IMAGENS INDIVIDUAIS/027.png",
+      "sha256": "f5657be9d56d48dcdb3e729f689a1efa6b824adcdce93396d639acdb4144ec2f"
+    },
+    {
+      "num": "028",
+      "field": "img",
+      "path": "images/catalog/028.png",
+      "source": "IMAGENS INDIVIDUAIS/028.png",
+      "sha256": "135fef1c4f9780c969c86232715ccacdf695d3324f273858cdf1037e71a9c2e8"
+    },
+    {
+      "num": "029",
+      "field": "img",
+      "path": "images/catalog/029.png",
+      "source": "IMAGENS INDIVIDUAIS/029.png",
+      "sha256": "ff901fd0e74e403271e1fc04c55fcbdbba8038ec06761206a34de58c8402fc53"
+    },
+    {
+      "num": "030",
+      "field": "img",
+      "path": "images/catalog/030.png",
+      "source": "IMAGENS INDIVIDUAIS/030.png",
+      "sha256": "5f8806dd94d704799cc5f5ba8fabd70631cc6a136339efee5cafd385576ea0bd"
+    },
+    {
+      "num": "031",
+      "field": "img",
+      "path": "images/catalog/031.png",
+      "source": "IMAGENS INDIVIDUAIS/031.png",
+      "sha256": "46b190dbeb0ab92056a312ea91e83837e3555111d259d06f3b87efcad84b6efa"
+    },
+    {
+      "num": "032",
+      "field": "img",
+      "path": "images/catalog/032.png",
+      "source": "IMAGENS INDIVIDUAIS/032.png",
+      "sha256": "275f7be6d9a7a745607ee77ea261ec4f63e58d4210612cf4364d86b044c9ebcd"
+    },
+    {
+      "num": "033",
+      "field": "img",
+      "path": "images/catalog/033.png",
+      "source": "IMAGENS INDIVIDUAIS/033.png",
+      "sha256": "4619259a007164897931e20334961ddd8c832e43cebe5a7baa753aa28c59f82c"
+    },
+    {
+      "num": "034",
+      "field": "img",
+      "path": "images/catalog/034.png",
+      "source": "IMAGENS INDIVIDUAIS/034.png",
+      "sha256": "5f9720d7e29e9439642355806ee60ab9eeef152a1c5230e7b1e3f3c2c167dde5"
+    },
+    {
+      "num": "036",
+      "field": "img",
+      "path": "images/catalog/036.png",
+      "source": "IMAGENS INDIVIDUAIS/036.png",
+      "sha256": "21f83416c8e8d29b4438377d51976a5a023e795418a7640c75f22898246faf8e"
+    },
+    {
+      "num": "036",
+      "field": "shiny",
+      "path": "images/catalog/036_s.png",
+      "source": "IMAGENS INDIVIDUAIS/SHINY/036_s.png",
+      "sha256": "8ead882f8765e01a0dbc60dd84a0350873e3754da32a39204f4f9ddc0fb31c07"
+    },
+    {
+      "num": "037",
+      "field": "img",
+      "path": "images/catalog/037.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/037.png",
+      "sha256": "8aa1278c95d0aff39a51e104dec97bd7ab2ac7a0ef806c2a6283bb19808d4755"
+    },
+    {
+      "num": "037",
+      "field": "shiny",
+      "path": "images/catalog/037_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/037_s.png",
+      "sha256": "abaee7552944aff49caed0b23078de468c37097d1e806dd811a2f6daadd57e29"
+    },
+    {
+      "num": "038",
+      "field": "img",
+      "path": "images/catalog/038.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/038.png",
+      "sha256": "e49d42c10b86fafbf26c1263d9651d2f66bd4b399044e33370831166fc8801d5"
+    },
+    {
+      "num": "038",
+      "field": "shiny",
+      "path": "images/catalog/038_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/038_s.png",
+      "sha256": "a369bee23dd40084985cc87d60f9c3ef74d35c3514e21464f296ee665227a2b2"
+    },
+    {
+      "num": "042",
+      "field": "img",
+      "path": "images/catalog/042.png",
+      "source": "IMAGENS INDIVIDUAIS/042.png",
+      "sha256": "4dd4a185d76054c48aaf304d16c55e205e01853d8c43bb6da1067a3ad7f9b1f4"
+    },
+    {
+      "num": "043",
+      "field": "img",
+      "path": "images/catalog/043.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/043.png",
+      "sha256": "b013d27762aba7466e801144e2befa8e84169d39191512f7b76d285b8fcc87e8"
+    },
+    {
+      "num": "043",
+      "field": "shiny",
+      "path": "images/catalog/043_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/043_s.png",
+      "sha256": "fdb53a3304f0452f287fb47a50eb5fe4feeb18d9ea2662b13e7ff818a0ffd0e5"
+    },
+    {
+      "num": "044",
+      "field": "img",
+      "path": "images/catalog/044.png",
+      "source": "IMAGENS INDIVIDUAIS/044.png",
+      "sha256": "1ddd9c9a785c12737a021e0ffcf52c0c92b7d9b0803aec571d75096b6d716970"
+    },
+    {
+      "num": "046",
+      "field": "img",
+      "path": "images/catalog/046.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/046.png",
+      "sha256": "421a0357a8a6406c9ea97e812cb92f13f6606fa9741fd8f427d19d82436614ab"
+    },
+    {
+      "num": "046",
+      "field": "shiny",
+      "path": "images/catalog/046_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/046_s.png",
+      "sha256": "26c5bc082688180d8db1f50c415fb9827291211cf95b08803a99c698fde5a100"
+    },
+    {
+      "num": "047",
+      "field": "img",
+      "path": "images/catalog/047.png",
+      "source": "IMAGENS INDIVIDUAIS/047.png",
+      "sha256": "cc74616c93dfa81ea13ced1a107996949dacd30e2d5a097255adab0659aa9023"
+    },
+    {
+      "num": "048",
+      "field": "img",
+      "path": "images/catalog/048.png",
+      "source": "IMAGENS INDIVIDUAIS/048.png",
+      "sha256": "a78c3b3dca0a3de8ac6d774670332112591b79ec9eb3027582f338643a976494"
+    },
+    {
+      "num": "049",
+      "field": "img",
+      "path": "images/catalog/049.png",
+      "source": "IMAGENS INDIVIDUAIS/049.png",
+      "sha256": "34a6fbe99a19ab9004d167552bb8353d2e3cd918a565fedb85fc80f5090d8d77"
+    },
+    {
+      "num": "050",
+      "field": "img",
+      "path": "images/catalog/050.png",
+      "source": "IMAGENS INDIVIDUAIS/050.png",
+      "sha256": "f282a086616e8c9078f62702c9369de18dc98befddd245d2a9f9490c183bc6fa"
+    },
+    {
+      "num": "051",
+      "field": "img",
+      "path": "images/catalog/051.png",
+      "source": "IMAGENS INDIVIDUAIS/051.png",
+      "sha256": "2e92e30858ae1ac92aca5b257556fa11e9053391601de95c0fb03eac98fbd5ca"
+    },
+    {
+      "num": "052",
+      "field": "img",
+      "path": "images/catalog/052.png",
+      "source": "IMAGENS INDIVIDUAIS/052.png",
+      "sha256": "0ca7710bb6d7482201d69cc9b731b1eb94f8303af9ff7b8787ceff070a198eca"
+    },
+    {
+      "num": "053",
+      "field": "img",
+      "path": "images/catalog/053.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/053.png",
+      "sha256": "571ceaa32476a9ad29fc8f4a3fc3ed3120c2067a5045ca103c832811ea4b78cc"
+    },
+    {
+      "num": "053",
+      "field": "shiny",
+      "path": "images/catalog/053_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/053_s.png",
+      "sha256": "e517af783935f97982c56e8d15066fea3922d0ac0074c00143975ce068ccf020"
+    },
+    {
+      "num": "054",
+      "field": "img",
+      "path": "images/catalog/054.png",
+      "source": "IMAGENS INDIVIDUAIS/054.png",
+      "sha256": "b92ac929096e68a8fb1760f2675109262b7d45e9b5421814474f8a0cb9d0d1e7"
+    },
+    {
+      "num": "055",
+      "field": "img",
+      "path": "images/catalog/055.png",
+      "source": "IMAGENS INDIVIDUAIS/055.png",
+      "sha256": "ebb3532f92c34b532b3da0ac3deb352e9418abb2af9a26a0906395a517e8ca32"
+    },
+    {
+      "num": "056",
+      "field": "img",
+      "path": "images/catalog/056.png",
+      "source": "IMAGENS INDIVIDUAIS/056.png",
+      "sha256": "3bb0be57e3f2d1646e9b8a053b144e197609d51d3ffed69665c01d22766c54cc"
+    },
+    {
+      "num": "057",
+      "field": "img",
+      "path": "images/catalog/057.png",
+      "source": "IMAGENS INDIVIDUAIS/057.png",
+      "sha256": "bba697600237b2fa3fc590e2021bf94f55a711778edaab4e485002753ea69946"
+    },
+    {
+      "num": "058",
+      "field": "img",
+      "path": "images/catalog/058.png",
+      "source": "IMAGENS INDIVIDUAIS/058.png",
+      "sha256": "6e9390c27e2ac067185fdc7a9c43b9e7e0075c8f2011b2b5ae3b272625038e02"
+    },
+    {
+      "num": "061",
+      "field": "img",
+      "path": "images/catalog/061.png",
+      "source": "IMAGENS INDIVIDUAIS/061.png",
+      "sha256": "9be9f998a53661bc119866c8beb6069262cbe4ad814832e9d9d87ca198d44724"
+    },
+    {
+      "num": "062",
+      "field": "img",
+      "path": "images/catalog/062.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/062.png",
+      "sha256": "9b35c3a00fd3bbf9bcd8ce74ffb12cdb4c3a06e550cf8fdfcecf335c3fc336f2"
+    },
+    {
+      "num": "065",
+      "field": "img",
+      "path": "images/catalog/065.png",
+      "source": "IMAGENS INDIVIDUAIS/065.png",
+      "sha256": "d3c08c7074254ca32c804033dcf10b4fab7224cf4d2cfc2bda2992c3f4db02cf"
+    },
+    {
+      "num": "066",
+      "field": "img",
+      "path": "images/catalog/066.png",
+      "source": "IMAGENS INDIVIDUAIS/066.png",
+      "sha256": "f150b904d31e9722b61f8e6bf85dc2c7c7196086775029d6f57c71d550b12f8c"
+    },
+    {
+      "num": "067",
+      "field": "img",
+      "path": "images/catalog/067.png",
+      "source": "IMAGENS INDIVIDUAIS/067.png",
+      "sha256": "0bfe57a0b828b040fa52c93efc1236d805e31bd71e7b93cf575eb58f7fe07b29"
+    },
+    {
+      "num": "069",
+      "field": "img",
+      "path": "images/catalog/069.png",
+      "source": "IMAGENS INDIVIDUAIS/069.png",
+      "sha256": "54484926c0cae1cbc6bb4645183e33124e683031746d13c2210fc5054f2ac26e"
+    },
+    {
+      "num": "070",
+      "field": "img",
+      "path": "images/catalog/070.png",
+      "source": "IMAGENS INDIVIDUAIS/070.png",
+      "sha256": "7caa8cd75a9c82845b5508ecf36c5f3debcb65127667a44a8aaf85016a220414"
+    },
+    {
+      "num": "071",
+      "field": "img",
+      "path": "images/catalog/071.png",
+      "source": "IMAGENS INDIVIDUAIS/071.png",
+      "sha256": "19fa88c7b8e8c2c5f0076a7207ffd06f0601ec6783832b581a6a7345ce2b8a73"
+    },
+    {
+      "num": "072",
+      "field": "img",
+      "path": "images/catalog/072.png",
+      "source": "IMAGENS INDIVIDUAIS/072.png",
+      "sha256": "f30f727fd1e109449d5c29718efa1759487527aa9a7690b97a8dd81d1c9edff0"
+    },
+    {
+      "num": "073",
+      "field": "img",
+      "path": "images/catalog/073.png",
+      "source": "IMAGENS INDIVIDUAIS/073.png",
+      "sha256": "7abd34ff68289375493cdb0d87f748f0089a8c3e90826e2e501bc91966bc5eee"
+    },
+    {
+      "num": "074",
+      "field": "img",
+      "path": "images/catalog/074.png",
+      "source": "IMAGENS INDIVIDUAIS/074.png",
+      "sha256": "505c0e535b1983a5d7e2aaa53faa5b474b2dd8e82f9ba4c8936a6814909e02c4"
+    },
+    {
+      "num": "075",
+      "field": "img",
+      "path": "images/catalog/075.png",
+      "source": "IMAGENS INDIVIDUAIS/075.png",
+      "sha256": "57b3feff37e735dc422238a63a7666a659029848e690bb565ba9ce5c13094806"
+    },
+    {
+      "num": "076",
+      "field": "img",
+      "path": "images/catalog/076.png",
+      "source": "IMAGENS INDIVIDUAIS/076.png",
+      "sha256": "8aef061d8524ea21b5c83e864b634f555d33e6c4c16926d1e01fa9782c1ff3d8"
+    },
+    {
+      "num": "078",
+      "field": "img",
+      "path": "images/catalog/078.png",
+      "source": "IMAGENS INDIVIDUAIS/078.png",
+      "sha256": "659dde33ca6abbfaf21c0795e99e071aa401d9a6e9f42686fb4e77210c69f634"
+    },
+    {
+      "num": "079",
+      "field": "img",
+      "path": "images/catalog/079.png",
+      "source": "IMAGENS INDIVIDUAIS/079.png",
+      "sha256": "6a234e987d116257128b7e58b79c0b5d9ead7968f72507943625365a73080cc8"
+    },
+    {
+      "num": "080",
+      "field": "img",
+      "path": "images/catalog/080.png",
+      "source": "IMAGENS INDIVIDUAIS/080.png",
+      "sha256": "cf555354fcf8ce9a2f2309697fd90f41e8485f3476a5fa48c57794a9666db690"
+    },
+    {
+      "num": "081",
+      "field": "img",
+      "path": "images/catalog/081.png",
+      "source": "IMAGENS INDIVIDUAIS/081.png",
+      "sha256": "3812f470a2547feba295252a554b0b1aae281f3a866693fc6e81190d84654c1e"
+    },
+    {
+      "num": "082",
+      "field": "img",
+      "path": "images/catalog/082.png",
+      "source": "IMAGENS INDIVIDUAIS/082.png",
+      "sha256": "1f5b7b884cce404ff74a484b3d4a4c9fe3b71c3e4e7bd746300d0f6083004aa5"
+    },
+    {
+      "num": "083",
+      "field": "img",
+      "path": "images/catalog/083.png",
+      "source": "IMAGENS INDIVIDUAIS/083.png",
+      "sha256": "b3d00af3a12bb5a52dbfd7933570a3978d5731e2ab6d035ea20bf11be192a0fe"
+    },
+    {
+      "num": "090",
+      "field": "img",
+      "path": "images/catalog/090.png",
+      "source": "IMAGENS INDIVIDUAIS/090.png",
+      "sha256": "23fc719f3889444ce12ebd2cd43d3c465177f6ac3fdf4b11bc9b145684eb03af"
+    },
+    {
+      "num": "091",
+      "field": "img",
+      "path": "images/catalog/091.png",
+      "source": "IMAGENS INDIVIDUAIS/091.png",
+      "sha256": "841a5bf371fc398e335862898299b108bf73fe15c67b3b4aa9607f9fc216e513"
+    },
+    {
+      "num": "092",
+      "field": "img",
+      "path": "images/catalog/092.png",
+      "source": "IMAGENS INDIVIDUAIS/092.png",
+      "sha256": "1a77c09beae33b03b2e2c3b7e27650e3ef8964ee7c927623f3344ac611f02cde"
+    },
+    {
+      "num": "095",
+      "field": "img",
+      "path": "images/catalog/095.png",
+      "source": "IMAGENS INDIVIDUAIS/095.png",
+      "sha256": "3cd1b35e038090d500728f059260d07c2cb23b26f87f029b28ca826b07ae4955"
+    },
+    {
+      "num": "096",
+      "field": "img",
+      "path": "images/catalog/096.png",
+      "source": "IMAGENS INDIVIDUAIS/096.png",
+      "sha256": "d103f5cc93bb73b77b65189b661f31542407de34872217da1e769173ae5ba545"
+    },
+    {
+      "num": "097",
+      "field": "img",
+      "path": "images/catalog/097.png",
+      "source": "IMAGENS INDIVIDUAIS/097.png",
+      "sha256": "2191ebc58d02177f12588319d34aa059f717b13334459a1fa7ed732cc823fdf2"
+    },
+    {
+      "num": "100",
+      "field": "img",
+      "path": "images/catalog/100.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/100.png",
+      "sha256": "344623413391c42a5293e47043959407820f97b6f84bdcb955a543059b3e5fae"
+    },
+    {
+      "num": "100",
+      "field": "shiny",
+      "path": "images/catalog/100_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/100_s.png",
+      "sha256": "50b7d3298e8f80f60cfe6e67ee87ff0e54598d8b894db3bc580640e7be59994b"
+    },
+    {
+      "num": "101",
+      "field": "img",
+      "path": "images/catalog/101.png",
+      "source": "IMAGENS INDIVIDUAIS/101.png",
+      "sha256": "e7da92e8df15574d91be1d274ec5c940ef9e3838f941ec0fee77144b2ff21ec5"
+    },
+    {
+      "num": "102",
+      "field": "img",
+      "path": "images/catalog/102.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/102.png",
+      "sha256": "043d8a119f13d522edf48cddfc16b4400b6cf619d8556942a2b4ccb2b1d0ce39"
+    },
+    {
+      "num": "102",
+      "field": "shiny",
+      "path": "images/catalog/102_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/102_s.png",
+      "sha256": "8f85e025f4ad6ee6d26bbb4d618b95f0fa749f102cc8c9af50e33c40e2d08aa5"
+    },
+    {
+      "num": "103",
+      "field": "img",
+      "path": "images/catalog/103.png",
+      "source": "IMAGENS INDIVIDUAIS/103.png",
+      "sha256": "aa3cfce80e6072cd9a85a84eedca1a965750717f349db67b69d0adc6104f352c"
+    },
+    {
+      "num": "104",
+      "field": "img",
+      "path": "images/catalog/104.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/104.png",
+      "sha256": "3797ecaca58bccb80b9bce04a22068f08cda205f7b08ac8cfa34259361bc46a3"
+    },
+    {
+      "num": "104",
+      "field": "shiny",
+      "path": "images/catalog/104_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/104_s.png",
+      "sha256": "4991a896df5b72551cda06486a9d22ce2dc82a8ce8a6efe691e9bc529e318743"
+    },
+    {
+      "num": "107",
+      "field": "img",
+      "path": "images/catalog/107.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/107.png",
+      "sha256": "1545d6eaec87023cfa0619093cc98ce7db2848c74931fb8ba1ec25412dff7983"
+    },
+    {
+      "num": "107",
+      "field": "shiny",
+      "path": "images/catalog/107_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/107_s.png",
+      "sha256": "14eaf09c28e771ac7893e725bce15c59f5e8c7a10c96313a2e7f53a0dfd1cf32"
+    },
+    {
+      "num": "111",
+      "field": "img",
+      "path": "images/catalog/111.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/111.png",
+      "sha256": "5298cfcdd293ab3473309c10d3cf9546b3aebd26f8af0e65d2e6291a30a48a03"
+    },
+    {
+      "num": "111",
+      "field": "shiny",
+      "path": "images/catalog/111_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/111_s.png",
+      "sha256": "c9c3e3a45dca7dfd37f1f487deaeaacf583664f2a86fd467c43e9a4570be567e"
+    },
+    {
+      "num": "112",
+      "field": "img",
+      "path": "images/catalog/112.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/112.png",
+      "sha256": "508cbbfeb66372bbf8fcde7a993c51886932def0ed9a8429731fe82557588383"
+    },
+    {
+      "num": "112",
+      "field": "shiny",
+      "path": "images/catalog/112_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/112_s.png",
+      "sha256": "22dc357a3637602dcfede1138892cd07fd7472c2a17a01aba5753fdd766032d3"
+    },
+    {
+      "num": "113",
+      "field": "img",
+      "path": "images/catalog/113.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/113.png",
+      "sha256": "603621b8e9e97ab575e82e7c91dac833a48f6d0ac97d6176ce735550bc9edea2"
+    },
+    {
+      "num": "114",
+      "field": "img",
+      "path": "images/catalog/114.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/114.png",
+      "sha256": "9a2c40d29526d4c6993a4f30a2566c7b789aa984f5ce2306affe93e9a9c4905e"
+    },
+    {
+      "num": "114",
+      "field": "shiny",
+      "path": "images/catalog/114_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/114_s.png",
+      "sha256": "ebdc2cd503f7d6c5b302f7ed0e2ea3b48ec2782c287b2ea20960160431b29c9d"
+    },
+    {
+      "num": "117",
+      "field": "img",
+      "path": "images/catalog/117.png",
+      "source": "IMAGENS INDIVIDUAIS/117.png",
+      "sha256": "495e0e2bc981fa4672313e5cde1dd2ea21e7ed2fefb7f81d26188f75d7b75fd2"
+    },
+    {
+      "num": "118",
+      "field": "img",
+      "path": "images/catalog/118.png",
+      "source": "IMAGENS INDIVIDUAIS/118.png",
+      "sha256": "5bdc08dc4e5fdc51f06d6a79aae570b6347dff12716c2594ba7313ddc4d99548"
+    },
+    {
+      "num": "119",
+      "field": "img",
+      "path": "images/catalog/119.png",
+      "source": "IMAGENS INDIVIDUAIS/119.png",
+      "sha256": "120715c466d043bd2bc61b14911937ca1ee78c097dbb4fab97ca26c5fd30fbbf"
+    },
+    {
+      "num": "120",
+      "field": "img",
+      "path": "images/catalog/120.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/120.png",
+      "sha256": "b33a56e853d84a1cdec627068d4060b0326f483438186051fadd2b68495ec6e0"
+    },
+    {
+      "num": "120",
+      "field": "shiny",
+      "path": "images/catalog/120_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/120_s.png",
+      "sha256": "b367093d5aae2123509677cc7cdb4722ba422d998e2b97a0392563b692d57b78"
+    },
+    {
+      "num": "125",
+      "field": "img",
+      "path": "images/catalog/125.png",
+      "source": "IMAGENS INDIVIDUAIS/125.png",
+      "sha256": "7e20026eb8e05e317e2e6f7eabf3c98aa31a34d802a445be80fb68c27d1f36a9"
+    },
+    {
+      "num": "126",
+      "field": "img",
+      "path": "images/catalog/126.png",
+      "source": "IMAGENS INDIVIDUAIS/126.png",
+      "sha256": "4464d1aba96d2986729b9824b4f350c33a9ae6a46a923ba83b0d9c3586c1053d"
+    },
+    {
+      "num": "127",
+      "field": "img",
+      "path": "images/catalog/127.png",
+      "source": "IMAGENS INDIVIDUAIS/127.png",
+      "sha256": "0eaa838f1f3cb4946e22906ae9d92bd8ff36247055e44e0bbc5a2916aae974f9"
+    },
+    {
+      "num": "128",
+      "field": "img",
+      "path": "images/catalog/128.png",
+      "source": "IMAGENS INDIVIDUAIS/128.png",
+      "sha256": "ef182b1c9d5d83205d72760c1aa55c3ab188a72cae457bcded7ca34405000037"
+    },
+    {
+      "num": "130",
+      "field": "img",
+      "path": "images/catalog/130.png",
+      "source": "IMAGENS INDIVIDUAIS/130.png",
+      "sha256": "70e40ab2d089b8fc11029b5bedd817965856a2788b8f0e385c34b0bd372e3c20"
+    },
+    {
+      "num": "131",
+      "field": "img",
+      "path": "images/catalog/131.png",
+      "source": "IMAGENS INDIVIDUAIS/131.png",
+      "sha256": "d0fd178c5d21932d8083220bcc4f719d2e665116bd2b9c4295097f426d9ce87e"
+    },
+    {
+      "num": "132",
+      "field": "img",
+      "path": "images/catalog/132.png",
+      "source": "IMAGENS INDIVIDUAIS/132.png",
+      "sha256": "3b68284ab53a221d90e88076edc50dc293087a5b93ecf6f201ea324bb8412c8a"
+    },
+    {
+      "num": "133",
+      "field": "img",
+      "path": "images/catalog/133.png",
+      "source": "IMAGENS INDIVIDUAIS/133.png",
+      "sha256": "d913b93dd088e3344adf7ba1ea64d693d6e1c0702a4db900fb670327d4437376"
+    },
+    {
+      "num": "134",
+      "field": "img",
+      "path": "images/catalog/134.png",
+      "source": "IMAGENS INDIVIDUAIS/134.png",
+      "sha256": "7a74cd12dc3d457a64ae48f847c0acd74d3138e724ed16e0973419e7b5883ac3"
+    },
+    {
+      "num": "135",
+      "field": "img",
+      "path": "images/catalog/135.png",
+      "source": "IMAGENS INDIVIDUAIS/135.png",
+      "sha256": "c43f784be8a2bc4ac06c73f28d3c14477be993b776a6259ffa8e21f4b00e26c0"
+    },
+    {
+      "num": "136",
+      "field": "img",
+      "path": "images/catalog/136.png",
+      "source": "IMAGENS INDIVIDUAIS/136.png",
+      "sha256": "b3722395eee32358f162dc4a48cbf8c163c10653c7106d97e89a09ab4b36fa4f"
+    },
+    {
+      "num": "137",
+      "field": "img",
+      "path": "images/catalog/137.png",
+      "source": "IMAGENS INDIVIDUAIS/137.png",
+      "sha256": "913d023ae4cb601b748bcae50bd014ad336178b56bb6fe7b7b98d552e3d77c87"
+    },
+    {
+      "num": "138",
+      "field": "img",
+      "path": "images/catalog/138.png",
+      "source": "IMAGENS INDIVIDUAIS/138.png",
+      "sha256": "b63b19c447533737fab48aa986f9ca16149ed58ecd050256a3a73d25dd021aab"
+    },
+    {
+      "num": "139",
+      "field": "img",
+      "path": "images/catalog/139.png",
+      "source": "IMAGENS INDIVIDUAIS/139.png",
+      "sha256": "4bf1583ad606bff1eaeadf9caf9048fcf36cc271a59e72c27c67e8a7b35de395"
+    },
+    {
+      "num": "140",
+      "field": "img",
+      "path": "images/catalog/140.png",
+      "source": "IMAGENS INDIVIDUAIS/140.png",
+      "sha256": "2337f7dc659bc7fb6327d16f9d652e610ad51d67595c605fcf4540a825be3abb"
+    },
+    {
+      "num": "141",
+      "field": "img",
+      "path": "images/catalog/141.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/141.png",
+      "sha256": "b36e69a652bbce04c35c4aba1d1121f641166fc1a9583380eeb4a40ae1232bdf"
+    },
+    {
+      "num": "141",
+      "field": "shiny",
+      "path": "images/catalog/141_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/141_s.png",
+      "sha256": "045c2242b595901de7afb053d6288633f1dd731db76ef6d264bd92fb173a0cb1"
+    },
+    {
+      "num": "143",
+      "field": "img",
+      "path": "images/catalog/143.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/143.png",
+      "sha256": "cbc983b20d92f95f9f095916f50d149d2d5ea52c8d457ce6100aece8bf7b66c3"
+    },
+    {
+      "num": "143",
+      "field": "shiny",
+      "path": "images/catalog/143_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/143_s.png",
+      "sha256": "e912e221aa06c2c2d8d096e1202b9b1c1460e79b667acaf04f406515b70105fd"
+    },
+    {
+      "num": "144",
+      "field": "img",
+      "path": "images/catalog/144.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/144.png",
+      "sha256": "3be11b5da80863d131fcd0d3d2600a81bbb82498c68dc190079a5a8261d8ed92"
+    },
+    {
+      "num": "144",
+      "field": "shiny",
+      "path": "images/catalog/144_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/144_s.png",
+      "sha256": "d30240a74cdae84acb99d2b7e58f6150f143da32b499840219ab792fdb9adf6e"
+    },
+    {
+      "num": "147",
+      "field": "img",
+      "path": "images/catalog/147.png",
+      "source": "IMAGENS INDIVIDUAIS/147.png",
+      "sha256": "2e6d3eb7b5c185cc872e49598fb4e3da0918c9806133f3bb7164e1cfe7b94cbb"
+    },
+    {
+      "num": "148",
+      "field": "img",
+      "path": "images/catalog/148.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/148.png",
+      "sha256": "8e08278ade1d0ee7df4705030168342d79dbc1567da9203b88b9174fbb37b4a5"
+    },
+    {
+      "num": "148",
+      "field": "shiny",
+      "path": "images/catalog/148_s.png",
+      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/148_s.png",
+      "sha256": "ef1e50474edca01a8c204e53c7493fb9a38f4d43b0369ea0000d04bcc75b639e"
+    },
+    {
+      "num": "149",
+      "field": "img",
+      "path": "images/catalog/149.png",
+      "source": "IMAGENS INDIVIDUAIS/149.png",
+      "sha256": "8e0d5aef659016f725d755d0b0203fe67a475943db29c944c52c3db7db84c333"
+    },
+    {
+      "num": "149",
+      "field": "shiny",
+      "path": "images/catalog/149_s.png",
+      "source": "IMAGENS INDIVIDUAIS/149_s.png",
+      "sha256": "27b059db6fceb3d4cfa2b7b735f93c48c762275af3c04b529f9ffe9effe1ad5d"
+    },
+    {
+      "num": "150",
+      "field": "img",
+      "path": "images/catalog/150.png",
+      "source": "IMAGENS INDIVIDUAIS/150.png",
+      "sha256": "8961e6cb9d0f9020626ce9f2dbd62f7957925cc5af72b4e5ddc94434815a6ee6"
+    },
+    {
+      "num": "150",
+      "field": "shiny",
+      "path": "images/catalog/150_s.png",
+      "source": "IMAGENS INDIVIDUAIS/150_s.png",
+      "sha256": "8f7b3f059128c5bfbfce79ea420b0bdfa99e72087f7ca2e2f939cd45f89c9e75"
+    },
+    {
+      "num": "152",
+      "field": "img",
+      "path": "images/catalog/152.png",
+      "source": "IMAGENS INDIVIDUAIS/152.png",
+      "sha256": "2afea365e84b8bdaea77f26bf64e09a0cbf030be51d8bcd29c25134a47068b9a"
+    },
+    {
+      "num": "152",
+      "field": "shiny",
+      "path": "images/catalog/152_s.png",
+      "source": "IMAGENS INDIVIDUAIS/152_s.png",
+      "sha256": "fb831730ea0848760b58190948d465a4fc76e515d51ee1e9d96331c1ae7b8593"
+    },
+    {
+      "num": "154",
+      "field": "img",
+      "path": "images/catalog/154.png",
+      "source": "IMAGENS INDIVIDUAIS/154.png",
+      "sha256": "4e1b5c762bf75352331ac1ae196502a958a8728d4a2ab83d338dda36b0620b4f"
+    },
+    {
+      "num": "155",
+      "field": "img",
+      "path": "images/catalog/155.png",
+      "source": "IMAGENS INDIVIDUAIS/155.png",
+      "sha256": "36f71f1b738616f5e25cea52240470cc2a1036fab535c23b4123adf7d26026ac"
+    },
+    {
+      "num": "156",
+      "field": "img",
+      "path": "images/catalog/156.png",
+      "source": "IMAGENS INDIVIDUAIS/156.png",
+      "sha256": "1062e195a5ce5c18b9f58ce765e88eecaf54ee925217af421cc26dbf83aad0bf"
+    },
+    {
+      "num": "157",
+      "field": "img",
+      "path": "images/catalog/157.png",
+      "source": "IMAGENS INDIVIDUAIS/157.png",
+      "sha256": "b5f5f34688b346034f5cc2fa4f790fc2023a451401cfecbaf89692eaf4551c7c"
+    },
+    {
+      "num": "158",
+      "field": "img",
+      "path": "images/catalog/158.png",
+      "source": "IMAGENS INDIVIDUAIS/158.png",
+      "sha256": "319901d34b4ea27cf575fd3dc4a0d84ef565068d6bf5046a9ecb8f0981c572b3"
+    },
+    {
+      "num": "159",
+      "field": "img",
+      "path": "images/catalog/159.png",
+      "source": "IMAGENS INDIVIDUAIS/159.png",
+      "sha256": "7f6d438bcdbf499ad19cd741a1a9dcf2614e2a62a125bd8f1234a554d31cf4b8"
+    },
+    {
+      "num": "160",
+      "field": "img",
+      "path": "images/catalog/160.png",
+      "source": "IMAGENS INDIVIDUAIS/160.png",
+      "sha256": "e7dd5eeaed79285e28786b2334d0ed81b27268a3d3ccd2459d50ea1994a7b158"
+    },
+    {
+      "num": "161",
+      "field": "img",
+      "path": "images/catalog/161.png",
+      "source": "IMAGENS INDIVIDUAIS/161.png",
+      "sha256": "4234c3f5818880fb6c6ec00e93faef3c71292be887033c09be9d2ef2a266d0e4"
+    },
+    {
+      "num": "162",
+      "field": "altForm",
+      "path": "images/catalog/162_e.png",
+      "source": "IMAGENS INDIVIDUAIS/162_e.png",
+      "sha256": "488ec5265d9c779f0861d2c575261180616b9c21942613333c026b11e9653bbe"
+    },
+    {
+      "num": "162",
+      "field": "img",
+      "path": "images/catalog/162.png",
+      "source": "IMAGENS INDIVIDUAIS/162.png",
+      "sha256": "4da0b9dd3116ad6762451369ec93ce65c1bcd38fe4777b3b0fdf756b4113f4e6"
+    },
+    {
+      "num": "163",
+      "field": "altForm",
+      "path": "images/catalog/163_e.png",
+      "source": "IMAGENS INDIVIDUAIS/163_e.png",
+      "sha256": "5d6811cd3d90cb3448dc3aa52bdd51c75894498b30a4159cfcb262b498b6bd13"
+    },
+    {
+      "num": "163",
+      "field": "img",
+      "path": "images/catalog/163.png",
+      "source": "IMAGENS INDIVIDUAIS/163.png",
+      "sha256": "d453f56dd7eda62480218f1760d6be6e9bb6d03b19b9e5fb33c82a459ae783f5"
+    },
+    {
+      "num": "166",
+      "field": "img",
+      "path": "images/catalog/166.png",
+      "source": "IMAGENS INDIVIDUAIS/166.png",
+      "sha256": "937179a062bd805b48a4f3430d4ffd65b616cf978f4a1de24e7bc301ef05f1d9"
+    }
+  ],
+  "skippedShiny": [
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/120_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/106_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/095_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/078_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/068_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/124_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/050_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/104_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/108_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/111_es.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/094_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/074_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/105_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/062_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/060_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/045_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/092_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/119_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/051_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/118_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/034_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/107_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/077_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/042_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/109_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/065_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/039_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/112_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/073_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/099_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/058_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/110_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/101_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/067_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/117_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/052_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/048_s(1).png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/047_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/091_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/043_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/064_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/061_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/035_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/046_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/059_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/076_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/030_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/029_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/100_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/031_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/049_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/054_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/089_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/112_es.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/037_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/115_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/090_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/066_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/063_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/044_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/069_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/111_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/116_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/053_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/025_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/032_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    },
+    {
+      "source": "IMAGENS INDIVIDUAIS/SHINY/028_s.png",
+      "reason": "Does not match the current species number, or has an ambiguous noncanonical filename. Not remapped, per user instruction."
+    }
+  ]
+}

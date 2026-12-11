@@ -2,8 +2,8 @@
   {
     "num": "001",
     "name": "Coattinny",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/001.png",
+    "shiny": "images/catalog/001_s.png",
     "altForm": "",
     "category": "Quati Pokémon",
     "ability": "Overgrow / Infiltrator (H)",
@@ -14,17 +14,17 @@
       {
         "num": "001",
         "name": "Coattinny",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/001.png"
       },
       {
         "num": "002",
         "name": "Coatthief",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/002.png"
       },
       {
         "num": "003",
         "name": "Saquacyn",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/003.png"
       }
     ],
     "pokemonTypes": [
@@ -34,8 +34,8 @@
   {
     "num": "002",
     "name": "Coatthief",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/002.png",
+    "shiny": "images/catalog/002_s.png",
     "altForm": "",
     "category": "Quati Pokémon",
     "ability": "Overgrow / Infiltrator (H)",
@@ -46,17 +46,17 @@
       {
         "num": "001",
         "name": "Coattinny",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/001.png"
       },
       {
         "num": "002",
         "name": "Coatthief",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/002.png"
       },
       {
         "num": "003",
         "name": "Saquacyn",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/003.png"
       }
     ],
     "pokemonTypes": [
@@ -67,8 +67,8 @@
   {
     "num": "003",
     "name": "Saquacyn",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/003.png",
+    "shiny": "images/catalog/003_s.png",
     "altForm": "",
     "category": "Hunter Pokémon",
     "ability": "Overgrow / Infiltrator (H)",
@@ -79,17 +79,17 @@
       {
         "num": "001",
         "name": "Coattinny",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/001.png"
       },
       {
         "num": "002",
         "name": "Coatthief",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/002.png"
       },
       {
         "num": "003",
         "name": "Saquacyn",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/003.png"
       }
     ],
     "pokemonTypes": [
@@ -100,8 +100,8 @@
   {
     "num": "004",
     "name": "Embrito",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/004.png",
+    "shiny": "images/catalog/004_s.png",
     "altForm": "",
     "category": "Fawn Pokémon",
     "ability": "Blaze / Speed Boost (H)",
@@ -112,17 +112,17 @@
       {
         "num": "004",
         "name": "Embrito",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/004.png"
       },
       {
         "num": "005",
         "name": "Flampipe",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/005.png"
       },
       {
         "num": "006",
         "name": "Motoraam",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/006.png"
       }
     ],
     "pokemonTypes": [
@@ -132,8 +132,8 @@
   {
     "num": "005",
     "name": "Flampipe",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/005.png",
+    "shiny": "images/catalog/005_s.png",
     "altForm": "",
     "category": "Fire Goat Pokémon",
     "ability": "Blaze / Speed Boost (H)",
@@ -144,17 +144,17 @@
       {
         "num": "004",
         "name": "Embrito",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/004.png"
       },
       {
         "num": "005",
         "name": "Flampipe",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/005.png"
       },
       {
         "num": "006",
         "name": "Motoraam",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/006.png"
       }
     ],
     "pokemonTypes": [
@@ -164,8 +164,8 @@
   {
     "num": "006",
     "name": "Motoraam",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/006.png",
+    "shiny": "images/catalog/006_s.png",
     "altForm": "",
     "category": "Fire Goat Pokémon",
     "ability": "Blaze / Speed Boost (H)",
@@ -176,17 +176,17 @@
       {
         "num": "004",
         "name": "Embrito",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/004.png"
       },
       {
         "num": "005",
         "name": "Flampipe",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/005.png"
       },
       {
         "num": "006",
         "name": "Motoraam",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/006.png"
       }
     ],
     "pokemonTypes": [
@@ -197,8 +197,8 @@
   {
     "num": "007",
     "name": "Guamirin",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/007.png",
+    "shiny": "images/catalog/007_s.png",
     "altForm": "",
     "category": "Tiny Crab Pokémon",
     "ability": "Torrent / Tough Claws (H)",
@@ -209,17 +209,17 @@
       {
         "num": "007",
         "name": "Guamirin",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/007.png"
       },
       {
         "num": "008",
         "name": "Guaiamuri",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/008.png"
       },
       {
         "num": "009",
         "name": "Pataiamum",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/009.png"
       }
     ],
     "pokemonTypes": [
@@ -229,8 +229,8 @@
   {
     "num": "008",
     "name": "Guaiamuri",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/008.png",
+    "shiny": "images/catalog/008_s.png",
     "altForm": "",
     "category": "Guaiamum Pokémon",
     "ability": "Torrent / Tough Claws (H)",
@@ -241,17 +241,17 @@
       {
         "num": "007",
         "name": "Guamirin",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/007.png"
       },
       {
         "num": "008",
         "name": "Guaiamuri",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/008.png"
       },
       {
         "num": "009",
         "name": "Pataiamum",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/009.png"
       }
     ],
     "pokemonTypes": [
@@ -261,8 +261,8 @@
   {
     "num": "009",
     "name": "Pataiamum",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/009.png",
+    "shiny": "images/catalog/009_s.png",
     "altForm": "",
     "category": "Guaiamum Pokémon",
     "ability": "Torrent / Tough Claws (H)",
@@ -273,17 +273,17 @@
       {
         "num": "007",
         "name": "Guamirin",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/007.png"
       },
       {
         "num": "008",
         "name": "Guaiamuri",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/008.png"
       },
       {
         "num": "009",
         "name": "Pataiamum",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/009.png"
       }
     ],
     "pokemonTypes": [
@@ -294,8 +294,8 @@
   {
     "num": "010",
     "name": "Apeguin",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/010.png",
+    "shiny": "images/catalog/010_s.png",
     "altForm": "",
     "category": "Small Monkey Pokémon",
     "ability": "Pickup / Limber (H)",
@@ -306,12 +306,12 @@
       {
         "num": "010",
         "name": "Apeguin",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/010.png"
       },
       {
         "num": "011",
         "name": "Apevolt",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/011.png"
       }
     ],
     "pokemonTypes": [
@@ -321,8 +321,8 @@
   {
     "num": "011",
     "name": "Apevolt",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/011.png",
+    "shiny": "images/catalog/011_s.png",
     "altForm": "",
     "category": "Golden Pokémon",
     "ability": "Volt Absorb / Lighting Rod (H)",
@@ -333,12 +333,12 @@
       {
         "num": "010",
         "name": "Apeguin",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/010.png"
       },
       {
         "num": "011",
         "name": "Apevolt",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/011.png"
       }
     ],
     "pokemonTypes": [
@@ -348,8 +348,8 @@
   {
     "num": "012",
     "name": "Veekress",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/012.png",
+    "shiny": "images/catalog/012_s.png",
     "altForm": "",
     "category": "Bird Pokémon",
     "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
@@ -360,17 +360,17 @@
       {
         "num": "012",
         "name": "Veekress",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/012.png"
       },
       {
         "num": "013",
         "name": "Karakress",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/013.png"
       },
       {
         "num": "014",
         "name": "Gavykress",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/014.png"
       }
     ],
     "pokemonTypes": [
@@ -381,8 +381,8 @@
   {
     "num": "013",
     "name": "Karakress",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/013.png",
+    "shiny": "images/catalog/013_s.png",
     "altForm": "",
     "category": "Hawk Pokémon",
     "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
@@ -393,17 +393,17 @@
       {
         "num": "012",
         "name": "Veekress",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/012.png"
       },
       {
         "num": "013",
         "name": "Karakress",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/013.png"
       },
       {
         "num": "014",
         "name": "Gavykress",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/014.png"
       }
     ],
     "pokemonTypes": [
@@ -414,8 +414,8 @@
   {
     "num": "014",
     "name": "Gavykress",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/014.png",
+    "shiny": "images/catalog/014_s.png",
     "altForm": "",
     "category": "Hawk Pokémon",
     "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
@@ -426,17 +426,17 @@
       {
         "num": "012",
         "name": "Veekress",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/012.png"
       },
       {
         "num": "013",
         "name": "Karakress",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/013.png"
       },
       {
         "num": "014",
         "name": "Gavykress",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/014.png"
       }
     ],
     "pokemonTypes": [
@@ -447,8 +447,8 @@
   {
     "num": "015",
     "name": "Sarurek",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/015.png",
+    "shiny": "images/catalog/015_s.png",
     "altForm": "",
     "category": "Opossum Pokémon",
     "ability": "Reckless (1) / Rattled (2) / Emergency Exit (H)",
@@ -459,12 +459,12 @@
       {
         "num": "015",
         "name": "Sarurek",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/015.png"
       },
       {
         "num": "016",
         "name": "Sareguro",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/016.png"
       }
     ],
     "pokemonTypes": [
@@ -475,8 +475,8 @@
   {
     "num": "016",
     "name": "Sareguro",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/016.png",
+    "shiny": "images/catalog/016_s.png",
     "altForm": "",
     "category": "Opossum Pokémon",
     "ability": "Reckless (1) / Rattled (2) / Emergency Exit (H)",
@@ -487,12 +487,12 @@
       {
         "num": "015",
         "name": "Sarurek",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/015.png"
       },
       {
         "num": "016",
         "name": "Sareguro",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/016.png"
       }
     ],
     "pokemonTypes": [
@@ -503,8 +503,8 @@
   {
     "num": "017",
     "name": "Pichu (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/017.png",
+    "shiny": "images/catalog/017_s.png",
     "altForm": "",
     "category": "Mouse Pokémon",
     "ability": "Lightning Rod (1) / Cheek Pouch (2) / Static (H)",
@@ -515,17 +515,17 @@
       {
         "num": "017",
         "name": "Pichu (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/017.png"
       },
       {
         "num": "018",
         "name": "Pikachu (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/018.png"
       },
       {
         "num": "019",
         "name": "Kaichu (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/019.png"
       }
     ],
     "pokemonTypes": [
@@ -536,8 +536,8 @@
   {
     "num": "018",
     "name": "Pikachu (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/018.png",
+    "shiny": "images/catalog/018_s.png",
     "altForm": "",
     "category": "Mouse Pokémon",
     "ability": "Lightning Rod (1) / Cheek Pouch (2) / Static (H)",
@@ -548,17 +548,17 @@
       {
         "num": "017",
         "name": "Pichu (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/017.png"
       },
       {
         "num": "018",
         "name": "Pikachu (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/018.png"
       },
       {
         "num": "019",
         "name": "Kaichu (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/019.png"
       }
     ],
     "pokemonTypes": [
@@ -569,8 +569,8 @@
   {
     "num": "019",
     "name": "Kaichu (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/019.png",
+    "shiny": "images/catalog/019_s.png",
     "altForm": "",
     "category": "Thunder Pokémon",
     "ability": "Lightning Rod (1) / Iron Fist (2) / Motor Drive (H)",
@@ -581,17 +581,17 @@
       {
         "num": "017",
         "name": "Pichu (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/017.png"
       },
       {
         "num": "018",
         "name": "Pikachu (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/018.png"
       },
       {
         "num": "019",
         "name": "Kaichu (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/019.png"
       }
     ],
     "pokemonTypes": [
@@ -602,7 +602,7 @@
   {
     "num": "020",
     "name": "Cajubi",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/020.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Caju Pokémon",
@@ -614,12 +614,12 @@
       {
         "num": "020",
         "name": "Cajubi",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/020.png"
       },
       {
         "num": "021",
         "name": "Macaraju",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/021.png"
       }
     ],
     "pokemonTypes": [
@@ -629,8 +629,8 @@
   {
     "num": "021",
     "name": "Macaraju",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/021.png",
+    "shiny": "images/catalog/021_s.png",
     "altForm": "",
     "category": "Aracaju Pokémon",
     "ability": "Harvest (1) / Flower Veil (2) / Chlorophyll (H)",
@@ -641,12 +641,12 @@
       {
         "num": "020",
         "name": "Cajubi",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/020.png"
       },
       {
         "num": "021",
         "name": "Macaraju",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/021.png"
       }
     ],
     "pokemonTypes": [
@@ -657,8 +657,8 @@
   {
     "num": "022",
     "name": "Bellsprout",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/022.png",
+    "shiny": "images/catalog/022_s.png",
     "altForm": "",
     "category": "Flower Pokémon",
     "ability": null,
@@ -669,17 +669,17 @@
       {
         "num": "022",
         "name": "Bellsprout",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/022.png"
       },
       {
         "num": "023",
         "name": "Weepinbell (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/023.png"
       },
       {
         "num": "024",
         "name": "Toxxibell",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/024.png"
       }
     ],
     "pokemonTypes": [
@@ -689,8 +689,8 @@
   {
     "num": "023",
     "name": "Weepinbell (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/023.png",
+    "shiny": "images/catalog/023_s.png",
     "altForm": "",
     "category": "Toxic Flower Pokémon",
     "ability": "Chlorophyll (1) / Liquid Ooze (2) / Solar Power (H)",
@@ -701,17 +701,17 @@
       {
         "num": "022",
         "name": "Bellsprout",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/022.png"
       },
       {
         "num": "023",
         "name": "Weepinbell (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/023.png"
       },
       {
         "num": "024",
         "name": "Toxxibell",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/024.png"
       }
     ],
     "pokemonTypes": [
@@ -721,8 +721,8 @@
   {
     "num": "024",
     "name": "Toxxibell",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/024.png",
+    "shiny": "images/catalog/024_s.png",
     "altForm": "",
     "category": "Toxic Flower Pokémon",
     "ability": "Chlorophyll (1) / Liquid Ooze (2) / Solar Power (H)",
@@ -733,17 +733,17 @@
       {
         "num": "022",
         "name": "Bellsprout",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/022.png"
       },
       {
         "num": "023",
         "name": "Weepinbell (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/023.png"
       },
       {
         "num": "024",
         "name": "Toxxibell",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/024.png"
       }
     ],
     "pokemonTypes": [
@@ -753,7 +753,7 @@
   {
     "num": "025",
     "name": "Garcienna",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/025.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Mean Bird Pokémon",
@@ -770,8 +770,8 @@
   {
     "num": "026",
     "name": "Quaturin",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/026.png",
+    "shiny": "images/catalog/026_s.png",
     "altForm": "",
     "category": "Duck (Marreco) Pokémon",
     "ability": "Big Pecks (1) / Serene Grace (2) / Oblivious (H)",
@@ -782,12 +782,12 @@
       {
         "num": "026",
         "name": "Quaturin",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/026.png"
       },
       {
         "num": "027",
         "name": "Guacysne",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/027.png"
       }
     ],
     "pokemonTypes": [
@@ -797,7 +797,7 @@
   {
     "num": "027",
     "name": "Guacysne",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/027.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Carrier Pokémon",
@@ -809,12 +809,12 @@
       {
         "num": "026",
         "name": "Quaturin",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/026.png"
       },
       {
         "num": "027",
         "name": "Guacysne",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/027.png"
       }
     ],
     "pokemonTypes": [
@@ -824,7 +824,7 @@
   {
     "num": "028",
     "name": "Startick",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/028.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Red Star Pokémon",
@@ -836,17 +836,17 @@
       {
         "num": "028",
         "name": "Startick",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/028.png"
       },
       {
         "num": "029",
         "name": "Aramaron",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/029.png"
       },
       {
         "num": "030",
         "name": "Jaunspion",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/030.png"
       }
     ],
     "pokemonTypes": [
@@ -856,7 +856,7 @@
   {
     "num": "029",
     "name": "Aramaron",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/029.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -868,17 +868,17 @@
       {
         "num": "028",
         "name": "Startick",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/028.png"
       },
       {
         "num": "029",
         "name": "Aramaron",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/029.png"
       },
       {
         "num": "030",
         "name": "Jaunspion",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/030.png"
       }
     ],
     "pokemonTypes": [
@@ -889,7 +889,7 @@
   {
     "num": "030",
     "name": "Jaunspion",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/030.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Stinger Pokémon",
@@ -901,17 +901,17 @@
       {
         "num": "028",
         "name": "Startick",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/028.png"
       },
       {
         "num": "029",
         "name": "Aramaron",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/029.png"
       },
       {
         "num": "030",
         "name": "Jaunspion",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/030.png"
       }
     ],
     "pokemonTypes": [
@@ -922,7 +922,7 @@
   {
     "num": "031",
     "name": "Corochi",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/031.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Barata",
@@ -934,12 +934,12 @@
       {
         "num": "031",
         "name": "Corochi",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/031.png"
       },
       {
         "num": "032",
         "name": "Cacorochi",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/032.png"
       }
     ],
     "pokemonTypes": [
@@ -950,7 +950,7 @@
   {
     "num": "032",
     "name": "Cacorochi",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/032.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -962,12 +962,12 @@
       {
         "num": "031",
         "name": "Corochi",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/031.png"
       },
       {
         "num": "032",
         "name": "Cacorochi",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/032.png"
       }
     ],
     "pokemonTypes": [
@@ -978,7 +978,7 @@
   {
     "num": "033",
     "name": "Budsly",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/033.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -990,12 +990,12 @@
       {
         "num": "033",
         "name": "Budsly",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/033.png"
       },
       {
         "num": "034",
         "name": "Trulywoodo",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/034.png"
       },
       {
         "num": "035",
@@ -1010,7 +1010,7 @@
   {
     "num": "034",
     "name": "Trulywoodo",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/034.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Mangabeira Pokémon",
@@ -1022,12 +1022,12 @@
       {
         "num": "033",
         "name": "Budsly",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/033.png"
       },
       {
         "num": "034",
         "name": "Trulywoodo",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/034.png"
       },
       {
         "num": "035",
@@ -1054,12 +1054,12 @@
       {
         "num": "033",
         "name": "Budsly",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/033.png"
       },
       {
         "num": "034",
         "name": "Trulywoodo",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/034.png"
       },
       {
         "num": "035",
@@ -1075,8 +1075,8 @@
   {
     "num": "036",
     "name": "Taguarin",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/036.png",
+    "shiny": "images/catalog/036_s.png",
     "altForm": "",
     "category": null,
     "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
@@ -1091,8 +1091,8 @@
   {
     "num": "037",
     "name": "Kaypini",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/037.png",
+    "shiny": "images/catalog/037_s.png",
     "altForm": "",
     "category": null,
     "ability": "Unaware (1) / Thick Fat (2) / Water Veil (H)",
@@ -1103,12 +1103,12 @@
       {
         "num": "037",
         "name": "Kaypini",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/037.png"
       },
       {
         "num": "038",
         "name": "Kappyfae",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/038.png"
       }
     ],
     "pokemonTypes": [
@@ -1118,8 +1118,8 @@
   {
     "num": "038",
     "name": "Kappyfae",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/038.png",
+    "shiny": "images/catalog/038_s.png",
     "altForm": "",
     "category": "Capivara Pokémon",
     "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
@@ -1130,12 +1130,12 @@
       {
         "num": "037",
         "name": "Kaypini",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/037.png"
       },
       {
         "num": "038",
         "name": "Kappyfae",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/038.png"
       }
     ],
     "pokemonTypes": [
@@ -1188,7 +1188,7 @@
   {
     "num": "042",
     "name": "Sirenby",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/042.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Peixe boi (Manatee) Pokémon",
@@ -1200,12 +1200,12 @@
       {
         "num": "042",
         "name": "Sirenby",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/042.png"
       },
       {
         "num": "043",
         "name": "Sirenia",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/043.png"
       }
     ],
     "pokemonTypes": [
@@ -1215,8 +1215,8 @@
   {
     "num": "043",
     "name": "Sirenia",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/043.png",
+    "shiny": "images/catalog/043_s.png",
     "altForm": "",
     "category": "Peixe boi (Manatee) Pokémon",
     "ability": "Sap Sipper (1) / Thick Fat (2) / Unaware (H)",
@@ -1227,12 +1227,12 @@
       {
         "num": "042",
         "name": "Sirenby",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/042.png"
       },
       {
         "num": "043",
         "name": "Sirenia",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/043.png"
       }
     ],
     "pokemonTypes": [
@@ -1243,7 +1243,7 @@
   {
     "num": "044",
     "name": "Yakaré",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/044.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Alligator Pokémon",
@@ -1274,8 +1274,8 @@
   {
     "num": "046",
     "name": "Octillery (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/046.png",
+    "shiny": "images/catalog/046_s.png",
     "altForm": "",
     "category": "Octocannon Pokémon",
     "ability": "Mega Launcher (1) / Sniper (2) / Moody (H)",
@@ -1291,7 +1291,7 @@
   {
     "num": "047",
     "name": "Mantyke",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/047.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Kite Pokémon",
@@ -1303,17 +1303,17 @@
       {
         "num": "047",
         "name": "Mantyke",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/047.png"
       },
       {
         "num": "048",
         "name": "Mantine",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/048.png"
       },
       {
         "num": "049",
         "name": "Mankyte",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/049.png"
       }
     ],
     "pokemonTypes": [
@@ -1324,7 +1324,7 @@
   {
     "num": "048",
     "name": "Mantine",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/048.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Kite Pokémon",
@@ -1336,17 +1336,17 @@
       {
         "num": "047",
         "name": "Mantyke",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/047.png"
       },
       {
         "num": "048",
         "name": "Mantine",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/048.png"
       },
       {
         "num": "049",
         "name": "Mankyte",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/049.png"
       }
     ],
     "pokemonTypes": [
@@ -1357,7 +1357,7 @@
   {
     "num": "049",
     "name": "Mankyte",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/049.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Kite Pokémon",
@@ -1369,17 +1369,17 @@
       {
         "num": "047",
         "name": "Mantyke",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/047.png"
       },
       {
         "num": "048",
         "name": "Mantine",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/048.png"
       },
       {
         "num": "049",
         "name": "Mankyte",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/049.png"
       }
     ],
     "pokemonTypes": [
@@ -1390,7 +1390,7 @@
   {
     "num": "050",
     "name": "Shrimbudy",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/050.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Shrimp Pokémon",
@@ -1402,12 +1402,12 @@
       {
         "num": "050",
         "name": "Shrimbudy",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/050.png"
       },
       {
         "num": "051",
         "name": "Shrimryu",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/051.png"
       }
     ],
     "pokemonTypes": [
@@ -1418,7 +1418,7 @@
   {
     "num": "051",
     "name": "Shrimryu",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/051.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Pitu Lobster Pokémon",
@@ -1430,12 +1430,12 @@
       {
         "num": "050",
         "name": "Shrimbudy",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/050.png"
       },
       {
         "num": "051",
         "name": "Shrimryu",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/051.png"
       }
     ],
     "pokemonTypes": [
@@ -1446,7 +1446,7 @@
   {
     "num": "052",
     "name": "Horsea",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/052.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Dragon Pokémon",
@@ -1458,17 +1458,17 @@
       {
         "num": "052",
         "name": "Horsea",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/052.png"
       },
       {
         "num": "053",
         "name": "Seadra (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/053.png"
       },
       {
         "num": "054",
         "name": "Dracean",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/054.png"
       }
     ],
     "pokemonTypes": [
@@ -1478,8 +1478,8 @@
   {
     "num": "053",
     "name": "Seadra (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/053.png",
+    "shiny": "images/catalog/053_s.png",
     "altForm": "",
     "category": "Dragon Pokémon",
     "ability": "Swift Swim (1) / Poison Point (2) / Multiscale (H)",
@@ -1490,17 +1490,17 @@
       {
         "num": "052",
         "name": "Horsea",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/052.png"
       },
       {
         "num": "053",
         "name": "Seadra (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/053.png"
       },
       {
         "num": "054",
         "name": "Dracean",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/054.png"
       }
     ],
     "pokemonTypes": [
@@ -1511,7 +1511,7 @@
   {
     "num": "054",
     "name": "Dracean",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/054.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Dragon Pokémon",
@@ -1523,17 +1523,17 @@
       {
         "num": "052",
         "name": "Horsea",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/052.png"
       },
       {
         "num": "053",
         "name": "Seadra (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/053.png"
       },
       {
         "num": "054",
         "name": "Dracean",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/054.png"
       }
     ],
     "pokemonTypes": [
@@ -1544,7 +1544,7 @@
   {
     "num": "055",
     "name": "Tamaruga",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/055.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Turtle",
@@ -1556,12 +1556,12 @@
       {
         "num": "055",
         "name": "Tamaruga",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/055.png"
       },
       {
         "num": "056",
         "name": "Courapagos",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/056.png"
       }
     ],
     "pokemonTypes": [
@@ -1571,7 +1571,7 @@
   {
     "num": "056",
     "name": "Courapagos",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/056.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Hard Shell Pokémon",
@@ -1583,12 +1583,12 @@
       {
         "num": "055",
         "name": "Tamaruga",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/055.png"
       },
       {
         "num": "056",
         "name": "Courapagos",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/056.png"
       }
     ],
     "pokemonTypes": [
@@ -1599,7 +1599,7 @@
   {
     "num": "057",
     "name": "Tentacool (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/057.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Jellyfish Pokémon",
@@ -1611,12 +1611,12 @@
       {
         "num": "057",
         "name": "Tentacool (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/057.png"
       },
       {
         "num": "058",
         "name": "Karakruel",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/058.png"
       }
     ],
     "pokemonTypes": [
@@ -1627,7 +1627,7 @@
   {
     "num": "058",
     "name": "Karakruel",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/058.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Jellyfish Pokémon",
@@ -1639,12 +1639,12 @@
       {
         "num": "057",
         "name": "Tentacool (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/057.png"
       },
       {
         "num": "058",
         "name": "Karakruel",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/058.png"
       }
     ],
     "pokemonTypes": [
@@ -1689,7 +1689,7 @@
   {
     "num": "061",
     "name": "Ankushak",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/061.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Ancor Pokémon",
@@ -1706,7 +1706,7 @@
   {
     "num": "062",
     "name": "Soutalma",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/062.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Mourning Pokémon",
@@ -1751,7 +1751,7 @@
   {
     "num": "065",
     "name": "Cumbullus",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/065.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Cloud Pokémon",
@@ -1763,17 +1763,17 @@
       {
         "num": "065",
         "name": "Cumbullus",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/065.png"
       },
       {
         "num": "066",
         "name": "Nuvecian",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/066.png"
       },
       {
         "num": "067",
         "name": "Sollaris",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/067.png"
       }
     ],
     "pokemonTypes": [
@@ -1783,7 +1783,7 @@
   {
     "num": "066",
     "name": "Nuvecian",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/066.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Stormy Cloud Pokémon",
@@ -1795,17 +1795,17 @@
       {
         "num": "065",
         "name": "Cumbullus",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/065.png"
       },
       {
         "num": "066",
         "name": "Nuvecian",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/066.png"
       },
       {
         "num": "067",
         "name": "Sollaris",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/067.png"
       }
     ],
     "pokemonTypes": [
@@ -1816,7 +1816,7 @@
   {
     "num": "067",
     "name": "Sollaris",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/067.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Sunny Cloud Pokémon",
@@ -1828,17 +1828,17 @@
       {
         "num": "065",
         "name": "Cumbullus",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/065.png"
       },
       {
         "num": "066",
         "name": "Nuvecian",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/066.png"
       },
       {
         "num": "067",
         "name": "Sollaris",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/067.png"
       }
     ],
     "pokemonTypes": [
@@ -1863,7 +1863,7 @@
   {
     "num": "069",
     "name": "Murimizu",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/069.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Vessel Pokémon",
@@ -1875,12 +1875,12 @@
       {
         "num": "069",
         "name": "Murimizu",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/069.png"
       },
       {
         "num": "070",
         "name": "Mizuclay",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/070.png"
       }
     ],
     "pokemonTypes": [
@@ -1890,7 +1890,7 @@
   {
     "num": "070",
     "name": "Mizuclay",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/070.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Elemental Pokémon",
@@ -1902,12 +1902,12 @@
       {
         "num": "069",
         "name": "Murimizu",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/069.png"
       },
       {
         "num": "070",
         "name": "Mizuclay",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/070.png"
       }
     ],
     "pokemonTypes": [
@@ -1917,7 +1917,7 @@
   {
     "num": "071",
     "name": "Babritta",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/071.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Pebble Pokémon",
@@ -1929,17 +1929,17 @@
       {
         "num": "071",
         "name": "Babritta",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/071.png"
       },
       {
         "num": "072",
         "name": "Paralellita",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/072.png"
       },
       {
         "num": "073",
         "name": "Pavegment",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/073.png"
       }
     ],
     "pokemonTypes": [
@@ -1949,7 +1949,7 @@
   {
     "num": "072",
     "name": "Paralellita",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/072.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Street Rock Pokémon",
@@ -1961,17 +1961,17 @@
       {
         "num": "071",
         "name": "Babritta",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/071.png"
       },
       {
         "num": "072",
         "name": "Paralellita",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/072.png"
       },
       {
         "num": "073",
         "name": "Pavegment",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/073.png"
       }
     ],
     "pokemonTypes": [
@@ -1981,7 +1981,7 @@
   {
     "num": "073",
     "name": "Pavegment",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/073.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Street Rock Pokémon",
@@ -1993,17 +1993,17 @@
       {
         "num": "071",
         "name": "Babritta",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/071.png"
       },
       {
         "num": "072",
         "name": "Paralellita",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/072.png"
       },
       {
         "num": "073",
         "name": "Pavegment",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/073.png"
       }
     ],
     "pokemonTypes": [
@@ -2014,7 +2014,7 @@
   {
     "num": "074",
     "name": "Drifloon (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/074.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Ballon Pokémon",
@@ -2026,12 +2026,12 @@
       {
         "num": "074",
         "name": "Drifloon (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/074.png"
       },
       {
         "num": "075",
         "name": "Drifblim (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/075.png"
       }
     ],
     "pokemonTypes": [
@@ -2042,7 +2042,7 @@
   {
     "num": "075",
     "name": "Drifblim (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/075.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "images/pkmn-img/placeholder.png",
     "category": "Ballon Pokémon",
@@ -2054,12 +2054,12 @@
       {
         "num": "074",
         "name": "Drifloon (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/074.png"
       },
       {
         "num": "075",
         "name": "Drifblim (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/075.png"
       }
     ],
     "pokemonTypes": [
@@ -2087,7 +2087,7 @@
   {
     "num": "076",
     "name": "Eevee (Partner)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/076.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2099,7 +2099,7 @@
       {
         "num": "076",
         "name": "Eevee (Partner)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/076.png"
       },
       {
         "num": "077",
@@ -2109,17 +2109,17 @@
       {
         "num": "078",
         "name": "Spectreon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/078.png"
       },
       {
         "num": "079",
         "name": "Dracareon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/079.png"
       },
       {
         "num": "080",
         "name": "Omyneon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/080.png"
       }
     ],
     "pokemonTypes": []
@@ -2139,7 +2139,7 @@
       {
         "num": "076",
         "name": "Eevee (Partner)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/076.png"
       },
       {
         "num": "077",
@@ -2149,17 +2149,17 @@
       {
         "num": "078",
         "name": "Spectreon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/078.png"
       },
       {
         "num": "079",
         "name": "Dracareon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/079.png"
       },
       {
         "num": "080",
         "name": "Omyneon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/080.png"
       }
     ],
     "pokemonTypes": [
@@ -2169,7 +2169,7 @@
   {
     "num": "078",
     "name": "Spectreon",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/078.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2181,7 +2181,7 @@
       {
         "num": "076",
         "name": "Eevee (Partner)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/076.png"
       },
       {
         "num": "077",
@@ -2191,17 +2191,17 @@
       {
         "num": "078",
         "name": "Spectreon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/078.png"
       },
       {
         "num": "079",
         "name": "Dracareon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/079.png"
       },
       {
         "num": "080",
         "name": "Omyneon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/080.png"
       }
     ],
     "pokemonTypes": [
@@ -2211,7 +2211,7 @@
   {
     "num": "079",
     "name": "Dracareon",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/079.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2223,7 +2223,7 @@
       {
         "num": "076",
         "name": "Eevee (Partner)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/076.png"
       },
       {
         "num": "077",
@@ -2233,17 +2233,17 @@
       {
         "num": "078",
         "name": "Spectreon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/078.png"
       },
       {
         "num": "079",
         "name": "Dracareon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/079.png"
       },
       {
         "num": "080",
         "name": "Omyneon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/080.png"
       }
     ],
     "pokemonTypes": [
@@ -2253,7 +2253,7 @@
   {
     "num": "080",
     "name": "Omyneon",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/080.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2265,7 +2265,7 @@
       {
         "num": "076",
         "name": "Eevee (Partner)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/076.png"
       },
       {
         "num": "077",
@@ -2275,17 +2275,17 @@
       {
         "num": "078",
         "name": "Spectreon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/078.png"
       },
       {
         "num": "079",
         "name": "Dracareon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/079.png"
       },
       {
         "num": "080",
         "name": "Omyneon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/080.png"
       }
     ],
     "pokemonTypes": [
@@ -2295,7 +2295,7 @@
   {
     "num": "081",
     "name": "Azurill",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/081.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Polka Dot",
@@ -2307,17 +2307,17 @@
       {
         "num": "081",
         "name": "Azurill",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/081.png"
       },
       {
         "num": "082",
         "name": "Marill (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/082.png"
       },
       {
         "num": "083",
         "name": "Pinkurill",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/083.png"
       }
     ],
     "pokemonTypes": [
@@ -2328,7 +2328,7 @@
   {
     "num": "082",
     "name": "Marill (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/082.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2340,17 +2340,17 @@
       {
         "num": "081",
         "name": "Azurill",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/081.png"
       },
       {
         "num": "082",
         "name": "Marill (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/082.png"
       },
       {
         "num": "083",
         "name": "Pinkurill",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/083.png"
       }
     ],
     "pokemonTypes": [
@@ -2361,7 +2361,7 @@
   {
     "num": "083",
     "name": "Pinkurill",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/083.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2373,17 +2373,17 @@
       {
         "num": "081",
         "name": "Azurill",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/081.png"
       },
       {
         "num": "082",
         "name": "Marill (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/082.png"
       },
       {
         "num": "083",
         "name": "Pinkurill",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/083.png"
       }
     ],
     "pokemonTypes": [
@@ -2478,7 +2478,7 @@
   {
     "num": "090",
     "name": "Eriré",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/090.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Entity Pokémon",
@@ -2490,17 +2490,17 @@
       {
         "num": "090",
         "name": "Eriré",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/090.png"
       },
       {
         "num": "091",
         "name": "Erixá",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/091.png"
       },
       {
         "num": "092",
         "name": "Oxirá",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/092.png"
       }
     ],
     "pokemonTypes": [
@@ -2510,7 +2510,7 @@
   {
     "num": "091",
     "name": "Erixá",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/091.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Entity Pokémon",
@@ -2522,17 +2522,17 @@
       {
         "num": "090",
         "name": "Eriré",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/090.png"
       },
       {
         "num": "091",
         "name": "Erixá",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/091.png"
       },
       {
         "num": "092",
         "name": "Oxirá",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/092.png"
       }
     ],
     "pokemonTypes": [
@@ -2542,7 +2542,7 @@
   {
     "num": "092",
     "name": "Oxirá",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/092.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Entity Pokémon",
@@ -2554,17 +2554,17 @@
       {
         "num": "090",
         "name": "Eriré",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/090.png"
       },
       {
         "num": "091",
         "name": "Erixá",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/091.png"
       },
       {
         "num": "092",
         "name": "Oxirá",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/092.png"
       }
     ],
     "pokemonTypes": [
@@ -2629,7 +2629,7 @@
   {
     "num": "095",
     "name": "Rosagarta",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/095.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Larva Pokémon",
@@ -2641,17 +2641,17 @@
       {
         "num": "095",
         "name": "Rosagarta",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/095.png"
       },
       {
         "num": "096",
         "name": "Hesalyda",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/096.png"
       },
       {
         "num": "097",
         "name": "Fluttyrosa",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/097.png"
       }
     ],
     "pokemonTypes": [
@@ -2661,7 +2661,7 @@
   {
     "num": "096",
     "name": "Hesalyda",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/096.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Chrysalis Pokémon",
@@ -2673,17 +2673,17 @@
       {
         "num": "095",
         "name": "Rosagarta",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/095.png"
       },
       {
         "num": "096",
         "name": "Hesalyda",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/096.png"
       },
       {
         "num": "097",
         "name": "Fluttyrosa",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/097.png"
       }
     ],
     "pokemonTypes": [
@@ -2694,7 +2694,7 @@
   {
     "num": "097",
     "name": "Fluttyrosa",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/097.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Mariposa Pokémon",
@@ -2706,17 +2706,17 @@
       {
         "num": "095",
         "name": "Rosagarta",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/095.png"
       },
       {
         "num": "096",
         "name": "Hesalyda",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/096.png"
       },
       {
         "num": "097",
         "name": "Fluttyrosa",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/097.png"
       }
     ],
     "pokemonTypes": [
@@ -2760,8 +2760,8 @@
   {
     "num": "100",
     "name": "Cottonbee",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/100.png",
+    "shiny": "images/catalog/100_s.png",
     "altForm": "",
     "category": "Bicho da Seda / Abelha / Algodão",
     "ability": "Rough Skin (1) / Dry Skin (2) / Flame Body (H)",
@@ -2777,7 +2777,7 @@
   {
     "num": "101",
     "name": "Prettyflora",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/101.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Flower Seed Pokémon",
@@ -2789,12 +2789,12 @@
       {
         "num": "101",
         "name": "Prettyflora",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/101.png"
       },
       {
         "num": "102",
         "name": "Fleutterina",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/102.png"
       }
     ],
     "pokemonTypes": [
@@ -2804,8 +2804,8 @@
   {
     "num": "102",
     "name": "Fleutterina",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/102.png",
+    "shiny": "images/catalog/102_s.png",
     "altForm": "",
     "category": "Common Wild flower",
     "ability": "Flower Gift (1) / Aroma Veil (2) / Flower Veil (H)",
@@ -2816,12 +2816,12 @@
       {
         "num": "101",
         "name": "Prettyflora",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/101.png"
       },
       {
         "num": "102",
         "name": "Fleutterina",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/102.png"
       }
     ],
     "pokemonTypes": [
@@ -2832,7 +2832,7 @@
   {
     "num": "103",
     "name": "Cacttaru",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/103.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Fruit Pokémon",
@@ -2844,12 +2844,12 @@
       {
         "num": "103",
         "name": "Cacttaru",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/103.png"
       },
       {
         "num": "104",
         "name": "Mancacttaru",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/104.png"
       }
     ],
     "pokemonTypes": [
@@ -2859,8 +2859,8 @@
   {
     "num": "104",
     "name": "Mancacttaru",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/104.png",
+    "shiny": "images/catalog/104_s.png",
     "altForm": "",
     "category": "Cactus Flower Pokémon",
     "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
@@ -2871,12 +2871,12 @@
       {
         "num": "103",
         "name": "Cacttaru",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/103.png"
       },
       {
         "num": "104",
         "name": "Mancacttaru",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/104.png"
       }
     ],
     "pokemonTypes": [
@@ -2915,8 +2915,8 @@
   {
     "num": "107",
     "name": "Foliggarto",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/107.png",
+    "shiny": "images/catalog/107_s.png",
     "altForm": "",
     "category": "Leaf Lizard Pokémon",
     "ability": "Rough Skin (1) / Dry Skin (2) / Shed Skin (H)",
@@ -2927,7 +2927,7 @@
       {
         "num": "107",
         "name": "Foliggarto",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/107.png"
       },
       {
         "num": "108",
@@ -2954,7 +2954,7 @@
       {
         "num": "107",
         "name": "Foliggarto",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/107.png"
       },
       {
         "num": "108",
@@ -2998,8 +2998,8 @@
   {
     "num": "111",
     "name": "Scyther (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/111.png",
+    "shiny": "images/catalog/111_s.png",
     "altForm": "",
     "category": "Mantis Pokémon",
     "ability": "Merciless / Poison Touch (H)",
@@ -3015,8 +3015,8 @@
   {
     "num": "112",
     "name": "Drakantis",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/112.png",
+    "shiny": "images/catalog/112_s.png",
     "altForm": "",
     "category": "Maw Pokémon",
     "ability": "Rough Skin (1) / Dry Skin (2) / Flame Body (H)",
@@ -3032,7 +3032,7 @@
   {
     "num": "113",
     "name": "Mirinduá",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/113.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Anteater Pokémon",
@@ -3044,12 +3044,12 @@
       {
         "num": "113",
         "name": "Mirinduá",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/113.png"
       },
       {
         "num": "114",
         "name": "Tamadunya",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/114.png"
       }
     ],
     "pokemonTypes": [
@@ -3060,8 +3060,8 @@
   {
     "num": "114",
     "name": "Tamadunya",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/114.png",
+    "shiny": "images/catalog/114_s.png",
     "altForm": "",
     "category": "Anteater Pokémon",
     "ability": "Gluttony (1) / Tough Claws (2) / Toxic Boost (H)",
@@ -3072,12 +3072,12 @@
       {
         "num": "113",
         "name": "Mirinduá",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/113.png"
       },
       {
         "num": "114",
         "name": "Tamadunya",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/114.png"
       }
     ],
     "pokemonTypes": [
@@ -3143,7 +3143,7 @@
   {
     "num": "117",
     "name": "Calfling",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/117.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Calf Pokémon",
@@ -3155,22 +3155,22 @@
       {
         "num": "117",
         "name": "Calfling",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/117.png"
       },
       {
         "num": "118",
         "name": "Miltank (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/118.png"
       },
       {
         "num": "119",
         "name": "Tauros (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/119.png"
       },
       {
         "num": "120",
         "name": "Nellauros",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/120.png"
       }
     ],
     "pokemonTypes": [
@@ -3180,7 +3180,7 @@
   {
     "num": "118",
     "name": "Miltank (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/118.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Milk Cow Pokémon",
@@ -3192,22 +3192,22 @@
       {
         "num": "117",
         "name": "Calfling",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/117.png"
       },
       {
         "num": "118",
         "name": "Miltank (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/118.png"
       },
       {
         "num": "119",
         "name": "Tauros (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/119.png"
       },
       {
         "num": "120",
         "name": "Nellauros",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/120.png"
       }
     ],
     "pokemonTypes": [
@@ -3218,7 +3218,7 @@
   {
     "num": "119",
     "name": "Tauros (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/119.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Farm Bull Pokémon",
@@ -3230,22 +3230,22 @@
       {
         "num": "117",
         "name": "Calfling",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/117.png"
       },
       {
         "num": "118",
         "name": "Miltank (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/118.png"
       },
       {
         "num": "119",
         "name": "Tauros (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/119.png"
       },
       {
         "num": "120",
         "name": "Nellauros",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/120.png"
       }
     ],
     "pokemonTypes": [
@@ -3256,8 +3256,8 @@
   {
     "num": "120",
     "name": "Nellauros",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/120.png",
+    "shiny": "images/catalog/120_s.png",
     "altForm": "",
     "category": "Rodeo Bull Pokémon",
     "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
@@ -3268,22 +3268,22 @@
       {
         "num": "117",
         "name": "Calfling",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/117.png"
       },
       {
         "num": "118",
         "name": "Miltank (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/118.png"
       },
       {
         "num": "119",
         "name": "Tauros (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/119.png"
       },
       {
         "num": "120",
         "name": "Nellauros",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/120.png"
       }
     ],
     "pokemonTypes": [
@@ -3364,7 +3364,7 @@
   {
     "num": "125",
     "name": "Hogghonk",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/125.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -3378,7 +3378,7 @@
   {
     "num": "126",
     "name": "Omiguara",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/126.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Apparition Pokémon",
@@ -3395,7 +3395,7 @@
   {
     "num": "127",
     "name": "Owscurus",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/127.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Apparition Pokémon",
@@ -3412,7 +3412,7 @@
   {
     "num": "128",
     "name": "Skarranka",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/128.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Apparition Pokémon",
@@ -3446,7 +3446,7 @@
   {
     "num": "130",
     "name": "Larvitar (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/130.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Rough Skin",
@@ -3458,17 +3458,17 @@
       {
         "num": "130",
         "name": "Larvitar (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/130.png"
       },
       {
         "num": "131",
         "name": "Chrisalytar",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/131.png"
       },
       {
         "num": "132",
         "name": "Indomitar",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/132.png"
       }
     ],
     "pokemonTypes": [
@@ -3479,7 +3479,7 @@
   {
     "num": "131",
     "name": "Chrisalytar",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/131.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Chrysalis Pokémon",
@@ -3491,17 +3491,17 @@
       {
         "num": "130",
         "name": "Larvitar (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/130.png"
       },
       {
         "num": "131",
         "name": "Chrisalytar",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/131.png"
       },
       {
         "num": "132",
         "name": "Indomitar",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/132.png"
       }
     ],
     "pokemonTypes": [
@@ -3512,7 +3512,7 @@
   {
     "num": "132",
     "name": "Indomitar",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/132.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Indominable Pokémon",
@@ -3524,17 +3524,17 @@
       {
         "num": "130",
         "name": "Larvitar (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/130.png"
       },
       {
         "num": "131",
         "name": "Chrisalytar",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/131.png"
       },
       {
         "num": "132",
         "name": "Indomitar",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/132.png"
       }
     ],
     "pokemonTypes": [
@@ -3545,7 +3545,7 @@
   {
     "num": "133",
     "name": "Teiurin",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/133.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Lizard Pokémon",
@@ -3557,17 +3557,17 @@
       {
         "num": "133",
         "name": "Teiurin",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/133.png"
       },
       {
         "num": "134",
         "name": "Teirudon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/134.png"
       },
       {
         "num": "135",
         "name": "Kalarudon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/135.png"
       }
     ],
     "pokemonTypes": [
@@ -3577,7 +3577,7 @@
   {
     "num": "134",
     "name": "Teirudon",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/134.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Lizard Pokémon",
@@ -3589,17 +3589,17 @@
       {
         "num": "133",
         "name": "Teiurin",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/133.png"
       },
       {
         "num": "134",
         "name": "Teirudon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/134.png"
       },
       {
         "num": "135",
         "name": "Kalarudon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/135.png"
       }
     ],
     "pokemonTypes": [
@@ -3609,7 +3609,7 @@
   {
     "num": "135",
     "name": "Kalarudon",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/135.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Lizard Pokémon",
@@ -3621,17 +3621,17 @@
       {
         "num": "133",
         "name": "Teiurin",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/133.png"
       },
       {
         "num": "134",
         "name": "Teirudon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/134.png"
       },
       {
         "num": "135",
         "name": "Kalarudon",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/135.png"
       }
     ],
     "pokemonTypes": [
@@ -3641,7 +3641,7 @@
   {
     "num": "136",
     "name": "Bagslite",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/136.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -3653,17 +3653,17 @@
       {
         "num": "136",
         "name": "Bagslite",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/136.png"
       },
       {
         "num": "137",
         "name": "Popsillite",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/137.png"
       },
       {
         "num": "138",
         "name": "Popsplate",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/138.png"
       }
     ],
     "pokemonTypes": [
@@ -3673,7 +3673,7 @@
   {
     "num": "137",
     "name": "Popsillite",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/137.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -3685,17 +3685,17 @@
       {
         "num": "136",
         "name": "Bagslite",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/136.png"
       },
       {
         "num": "137",
         "name": "Popsillite",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/137.png"
       },
       {
         "num": "138",
         "name": "Popsplate",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/138.png"
       }
     ],
     "pokemonTypes": [
@@ -3705,7 +3705,7 @@
   {
     "num": "138",
     "name": "Popsplate",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/138.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -3717,17 +3717,17 @@
       {
         "num": "136",
         "name": "Bagslite",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/136.png"
       },
       {
         "num": "137",
         "name": "Popsillite",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/137.png"
       },
       {
         "num": "138",
         "name": "Popsplate",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/138.png"
       }
     ],
     "pokemonTypes": [
@@ -3737,7 +3737,7 @@
   {
     "num": "139",
     "name": "Munchlax (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/139.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Snowcave Pokémon",
@@ -3749,12 +3749,12 @@
       {
         "num": "139",
         "name": "Munchlax (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/139.png"
       },
       {
         "num": "140",
         "name": "Snorlax (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/140.png"
       }
     ],
     "pokemonTypes": [
@@ -3764,7 +3764,7 @@
   {
     "num": "140",
     "name": "Snorlax (Regional)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/140.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Snowcave Pokémon",
@@ -3776,12 +3776,12 @@
       {
         "num": "139",
         "name": "Munchlax (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/139.png"
       },
       {
         "num": "140",
         "name": "Snorlax (Regional)",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/140.png"
       }
     ],
     "pokemonTypes": [
@@ -3792,8 +3792,8 @@
   {
     "num": "141",
     "name": "Cuterhyno",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/141.png",
+    "shiny": "images/catalog/141_s.png",
     "altForm": "",
     "category": "Tiny Sword Pokémon",
     "ability": "Intimidate (1) / Rock Head (2) / Sharpness (H)",
@@ -3804,7 +3804,7 @@
       {
         "num": "141",
         "name": "Cuterhyno",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/141.png"
       },
       {
         "num": "142",
@@ -3832,7 +3832,7 @@
       {
         "num": "141",
         "name": "Cuterhyno",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/141.png"
       },
       {
         "num": "142",
@@ -3848,8 +3848,8 @@
   {
     "num": "143",
     "name": "Tutarmado",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/143.png",
+    "shiny": "images/catalog/143_s.png",
     "altForm": "",
     "category": "Armored Pokémon",
     "ability": "Battle Armor (1) / Sturdy (2) / Iron Head (H)",
@@ -3860,12 +3860,12 @@
       {
         "num": "143",
         "name": "Tutarmado",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/143.png"
       },
       {
         "num": "144",
         "name": "Armadonto",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/144.png"
       }
     ],
     "pokemonTypes": [
@@ -3876,8 +3876,8 @@
   {
     "num": "144",
     "name": "Armadonto",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/144.png",
+    "shiny": "images/catalog/144_s.png",
     "altForm": "",
     "category": "Fortress Pokémon",
     "ability": "Battle Armor (1) / Sturdy (2) / Iron Head (H)",
@@ -3888,12 +3888,12 @@
       {
         "num": "143",
         "name": "Tutarmado",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/143.png"
       },
       {
         "num": "144",
         "name": "Armadonto",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/144.png"
       }
     ],
     "pokemonTypes": [
@@ -3937,7 +3937,7 @@
   {
     "num": "147",
     "name": "Magiking",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/147.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Paradox Pokémon",
@@ -3954,8 +3954,8 @@
   {
     "num": "148",
     "name": "Eon Flame",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/148.png",
+    "shiny": "images/catalog/148_s.png",
     "altForm": "",
     "category": "Paradox Pokémon",
     "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
@@ -3971,8 +3971,8 @@
   {
     "num": "149",
     "name": "Iron Jet",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/149.png",
+    "shiny": "images/catalog/149_s.png",
     "altForm": "",
     "category": "Paradox Pokémon",
     "ability": null,
@@ -3988,8 +3988,8 @@
   {
     "num": "150",
     "name": "Iron Blessing",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/150.png",
+    "shiny": "images/catalog/150_s.png",
     "altForm": "",
     "category": "Paradox Pokémon",
     "ability": null,
@@ -4022,8 +4022,8 @@
   {
     "num": "152",
     "name": "Blazing Wyrm",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/152.png",
+    "shiny": "images/catalog/152_s.png",
     "altForm": "",
     "category": "Paradox Charizard",
     "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
@@ -4056,7 +4056,7 @@
   {
     "num": "154",
     "name": "Turaigua",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/154.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Thunder Pokémon",
@@ -4072,7 +4072,7 @@
   {
     "num": "155",
     "name": "Taentã",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/155.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Flame Pokémon",
@@ -4088,7 +4088,7 @@
   {
     "num": "156",
     "name": "Yobiune",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/156.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "River Pokémon",
@@ -4104,7 +4104,7 @@
   {
     "num": "157",
     "name": "Netuno",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/157.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -4121,7 +4121,7 @@
   {
     "num": "158",
     "name": "Venus",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/158.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -4138,7 +4138,7 @@
   {
     "num": "159",
     "name": "Marte",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/159.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -4155,7 +4155,7 @@
   {
     "num": "160",
     "name": "Grassibex",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/160.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Abundance Pokemon",
@@ -4172,7 +4172,7 @@
   {
     "num": "161",
     "name": "Phanterrion",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/161.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Drought Pokémon",
@@ -4189,9 +4189,9 @@
   {
     "num": "162",
     "name": "Stray Dog (Mortal Form)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/162.png",
     "shiny": "images/pkmn-img/placeholder.png",
-    "altForm": "images/pkmn-img/placeholder.png",
+    "altForm": "images/catalog/162_e.png",
     "category": null,
     "ability": "Eternal Soul",
     "height": null,
@@ -4222,9 +4222,9 @@
   {
     "num": "163",
     "name": "Stray Cat (Mortal Form)",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/163.png",
     "shiny": "images/pkmn-img/placeholder.png",
-    "altForm": "images/pkmn-img/placeholder.png",
+    "altForm": "images/catalog/163_e.png",
     "category": null,
     "ability": "Eternal Soul",
     "height": null,
@@ -4289,7 +4289,7 @@
   {
     "num": "166",
     "name": "Wysflame",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/166.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Wisp Pokémon",

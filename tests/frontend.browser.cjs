@@ -39,7 +39,7 @@ async function main() {
     assert.equal(await page.locator('.summary-table dt').allTextContents().then((items) => items.join(',')), 'Name,Type,Category,Abilities,Height,Weight');
     await page.getByRole('button', { name: 'Shiny appearance', exact: true }).click();
     await imageReady();
-    assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith('placeholder.png'));
+    assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith('001_s.png'));
     await page.getByRole('button', { name: 'Previous Pokémon', exact: true }).click();
     await page.getByRole('heading', { name: 'Wysflame', exact: true }).waitFor();
     assert.equal(await page.getByRole('button', { name: 'Original appearance', exact: true }).getAttribute('aria-pressed'), 'true');
@@ -57,10 +57,13 @@ async function main() {
     assert.equal(await page.locator('.variant-button').count(), 4);
     await noOverflow();
     await page.screenshot({ path: '/tmp/fakedex-desktop-variants.png', fullPage: true, animations: 'disabled' });
+    await page.getByRole('button', { name: 'Eternal Form appearance', exact: true }).click();
+    await imageReady();
+    assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith('162_e.png'));
     await page.goto(base + '#pokemon/163');
     await page.getByRole('button', { name: 'Eternal Form appearance', exact: true }).click();
     await imageReady();
-    assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith('placeholder.png'));
+    assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith('163_e.png'));
     await page.getByRole('heading', { name: 'Stray Cat (Eternal Form)', exact: true }).waitFor();
     assert.deepEqual(await page.locator('.summary-table dd').nth(1).locator('img').evaluateAll((images) => images.map((image) => image.alt)), ['psychic', 'dark']);
     await page.goto(base + '#pokemon/026');

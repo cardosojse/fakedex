@@ -13,13 +13,14 @@ npm run dev
 
 Abra o endereço mostrado pelo Vite. A ficha inicial fica em `/#pokemon/001`; o catálogo em `/#catalog`. O endereço antigo `fakedex.html` também abre o catálogo. Busca por nome ou número e filtro por tipo estão disponíveis no catálogo.
 
-Na ficha, as setas acima e abaixo da Pokébola mudam de espécie. As teclas direcionais também permitem navegar quando o foco está fora dos controles. Os ícones na faixa verde selecionam a aparência original, shiny e, quando cadastradas, alternativa e alternativa shiny. No catálogo atual, todas exibem temporariamente o placeholder. As miniaturas de evolução abrem a espécie correspondente.
+Na ficha, as setas acima e abaixo da Pokébola mudam de espécie. As teclas direcionais também permitem navegar quando o foco está fora dos controles. Os ícones na faixa verde selecionam a aparência original, shiny e, quando cadastradas, alternativa e alternativa shiny. As aparências sem uma imagem compatível exibem o placeholder. As miniaturas de evolução abrem a espécie correspondente.
 
 ## Dados e imagens
 
 - `pokemons.json`: única fonte de dados do catálogo, importada e verificada pelo TypeScript.
-- `public/images/pkmn-img/`: ilustrações originais e formas alternativas.
-- `public/images/pkmn-img-shiny/`: ilustrações shiny.
+- `public/images/catalog/`: imagens atuais importadas do ZIP, identificadas pelo número regional e pelos sufixos `_s` (shiny) e `_e` (alternativa).
+- `public/images/pkmn-img/placeholder.png`: imagem para aparências ainda sem arquivo.
+- `public/images/pkmn-img/` e `public/images/pkmn-img-shiny/`: arquivos antigos preservados.
 - `public/images/pkmn-type/`: ícones dos tipos.
 - `src/types.ts`: formato dos objetos.
 - `src/image-bounds.json`: enquadramento visual das imagens com margens transparentes, sem alterar os arquivos originais.
@@ -33,7 +34,9 @@ O PDF pula 095 e imprime 096 tanto em Rosagarta quanto em Hesalyda: o catálogo 
 
 As divergências do próprio documento foram preservadas e registradas no relatório de origem: a lista explícita “Habilidades” tem prioridade sobre notas no título; a habilidade `T (2)` de Ankushak permanece pendente de definição. Os nomes conceituais ainda não finalizados foram mantidos, sem inventar nomes oficiais.
 
-Todas as imagens de espécies, variantes e evoluções apontam temporariamente para `images/pkmn-img/placeholder.png`. Os arquivos antigos permanecem disponíveis, mas não são usados pelo catálogo atual. Os emblemas dos tipos continuam usando suas imagens específicas.
+O arquivo `IMAGENS INDIVIDUAIS.zip` forneceu 126 imagens originais, 45 shiny e 2 alternativas compatíveis com a numeração atual. A importação prioriza `ARTE FINAL`, depois os arquivos principais; da pasta `SHINY`, usa somente os arquivos cuja espécie foi conferida com a posição atual. Não foram remapeadas imagens com numeração antiga, nem usadas artes beta ou nomes ambíguos. O arquivo `scripts/catalog-images.json` registra as origens, hashes e imagens omitidas.
+
+As aparências restantes mantêm `images/pkmn-img/placeholder.png`. As imagens nas cadeias evolutivas acompanham a imagem original de cada espécie. Os arquivos antigos permanecem disponíveis e os emblemas dos tipos continuam usando suas imagens específicas.
 
 Para adicionar imagens posteriormente, substitua `img` e `shiny` no objeto. Nas quatro espécies com variantes documentadas, use também `altForm` e `altFormShiny`; `forms` guarda apenas os dados específicos da forma. Atualize `evolution[].img` quando incluir ilustrações nas cadeias evolutivas.
 

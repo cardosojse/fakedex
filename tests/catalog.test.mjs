@@ -17,7 +17,9 @@ test('the complete catalog has unique species numbers and valid evolution refere
     assert.ok(pokemon.pokemonTypes.length <= 2);
     for (const stage of pokemon.evolution) {
       assert.ok(ids.has(stage.num), `Unknown evolution ${stage.num}`);
-      assert.equal(stage.name, pokemons.find((entry) => entry.num === stage.num).name);
+      const target = pokemons.find((entry) => entry.num === stage.num);
+      assert.equal(stage.name, target.name);
+      assert.equal(stage.img, target.img);
     }
   }
 });

@@ -5,7 +5,6 @@ import { readFileSync } from 'node:fs';
 const data = JSON.parse(readFileSync(new URL('../pokemons.json', import.meta.url), 'utf8'));
 const source = JSON.parse(readFileSync(new URL('../scripts/catalog-source.json', import.meta.url), 'utf8'));
 const byNum = (num) => data.find((pokemon) => pokemon.num === num);
-const placeholder = 'images/pkmn-img/placeholder.png';
 
 test('the PDF catalog covers the 166 positions without losing duplicate-number forms', () => {
   assert.deepEqual(data.map((pokemon) => pokemon.num), Array.from({ length: 166 }, (_, i) => String(i + 1).padStart(3, '0')));
@@ -18,17 +17,6 @@ test('the PDF catalog covers the 166 positions without losing duplicate-number f
   for (const entry of source.entries) {
     const pokemon = byNum(entry.num);
     assert.ok([pokemon.name, ...(pokemon.forms ?? []).map((form) => form.name)].includes(entry.name));
-  }
-});
-
-test('images for every species, shiny, alternate and evolution use the placeholder', () => {
-  for (const pokemon of data) {
-    assert.equal(pokemon.img, placeholder);
-    assert.equal(pokemon.shiny, placeholder);
-    if (pokemon.altForm) assert.equal(pokemon.altForm, placeholder);
-    if (pokemon.altFormShiny) assert.equal(pokemon.altFormShiny, placeholder);
-    assert.equal(Boolean(pokemon.altForm), Boolean(pokemon.forms?.length));
-    for (const stage of pokemon.evolution) assert.equal(stage.img, placeholder);
   }
 });
 
