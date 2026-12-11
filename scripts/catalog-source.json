@@ -1,0 +1,1591 @@
+{
+  "source": "CONCEITO + DEX ENTRY-1.pdf",
+  "pages": 30,
+  "speciesCount": 166,
+  "formCount": 4,
+  "numberingCorrections": [
+    {
+      "name": "Rosagarta",
+      "sourceNumber": "096",
+      "catalogNumber": "095",
+      "page": 16,
+      "reason": "The PDF skips 095 and repeats 096; retain Rosagarta before Hesalyda."
+    }
+  ],
+  "fieldsMissingFromSource": {
+    "ability": [
+      "022",
+      "039",
+      "040",
+      "041",
+      "045",
+      "047",
+      "048",
+      "052",
+      "063",
+      "064",
+      "068",
+      "081",
+      "084",
+      "085",
+      "086",
+      "087",
+      "088",
+      "089",
+      "105",
+      "106",
+      "109",
+      "110",
+      "121",
+      "122",
+      "123",
+      "124",
+      "147",
+      "149",
+      "150",
+      "151",
+      "153"
+    ],
+    "height": [
+      "001",
+      "002",
+      "003",
+      "004",
+      "005",
+      "006",
+      "007",
+      "008",
+      "009",
+      "012",
+      "013",
+      "014",
+      "015",
+      "016",
+      "017",
+      "018",
+      "019",
+      "020",
+      "021",
+      "022",
+      "023",
+      "024",
+      "025",
+      "033",
+      "034",
+      "035",
+      "036",
+      "037",
+      "038",
+      "039",
+      "040",
+      "041",
+      "042",
+      "043",
+      "044",
+      "045",
+      "046",
+      "047",
+      "048",
+      "049",
+      "050",
+      "051",
+      "052",
+      "053",
+      "054",
+      "055",
+      "056",
+      "057",
+      "058",
+      "063",
+      "064",
+      "065",
+      "066",
+      "067",
+      "068",
+      "069",
+      "070",
+      "071",
+      "072",
+      "073",
+      "074",
+      "075",
+      "076",
+      "077",
+      "078",
+      "079",
+      "080",
+      "081",
+      "082",
+      "083",
+      "084",
+      "085",
+      "086",
+      "087",
+      "088",
+      "089",
+      "090",
+      "091",
+      "092",
+      "093",
+      "094",
+      "095",
+      "096",
+      "097",
+      "098",
+      "099",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "112",
+      "113",
+      "114",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "130",
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139",
+      "140",
+      "145",
+      "146",
+      "147",
+      "148",
+      "149",
+      "150",
+      "151",
+      "152",
+      "153",
+      "154",
+      "155",
+      "156",
+      "157",
+      "158",
+      "159",
+      "160",
+      "161",
+      "162",
+      "163",
+      "164",
+      "165",
+      "166"
+    ],
+    "weight": [
+      "001",
+      "002",
+      "003",
+      "004",
+      "005",
+      "006",
+      "007",
+      "008",
+      "009",
+      "012",
+      "013",
+      "014",
+      "015",
+      "016",
+      "017",
+      "018",
+      "019",
+      "020",
+      "021",
+      "022",
+      "023",
+      "024",
+      "025",
+      "033",
+      "034",
+      "035",
+      "036",
+      "037",
+      "038",
+      "039",
+      "040",
+      "041",
+      "042",
+      "043",
+      "044",
+      "045",
+      "046",
+      "047",
+      "048",
+      "049",
+      "050",
+      "051",
+      "052",
+      "053",
+      "054",
+      "055",
+      "056",
+      "057",
+      "058",
+      "063",
+      "064",
+      "065",
+      "066",
+      "067",
+      "068",
+      "069",
+      "070",
+      "071",
+      "072",
+      "073",
+      "074",
+      "075",
+      "076",
+      "077",
+      "078",
+      "079",
+      "080",
+      "081",
+      "082",
+      "083",
+      "084",
+      "085",
+      "086",
+      "087",
+      "088",
+      "089",
+      "090",
+      "091",
+      "092",
+      "093",
+      "094",
+      "095",
+      "096",
+      "097",
+      "098",
+      "099",
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "112",
+      "113",
+      "114",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "130",
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139",
+      "140",
+      "145",
+      "146",
+      "147",
+      "148",
+      "149",
+      "150",
+      "151",
+      "152",
+      "153",
+      "154",
+      "155",
+      "156",
+      "157",
+      "158",
+      "159",
+      "160",
+      "161",
+      "162",
+      "163",
+      "164",
+      "165",
+      "166"
+    ],
+    "category": [
+      "029",
+      "032",
+      "033",
+      "036",
+      "037",
+      "039",
+      "040",
+      "041",
+      "045",
+      "063",
+      "064",
+      "068",
+      "076",
+      "077",
+      "078",
+      "079",
+      "080",
+      "082",
+      "083",
+      "084",
+      "085",
+      "086",
+      "087",
+      "088",
+      "089",
+      "098",
+      "105",
+      "106",
+      "109",
+      "110",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "136",
+      "137",
+      "138",
+      "157",
+      "158",
+      "159",
+      "162",
+      "163",
+      "164",
+      "165"
+    ],
+    "description": [
+      "001",
+      "002",
+      "003",
+      "004",
+      "005",
+      "006",
+      "007",
+      "008",
+      "009",
+      "010",
+      "011",
+      "012",
+      "013",
+      "014",
+      "015",
+      "016",
+      "017",
+      "018",
+      "019",
+      "020",
+      "021",
+      "022",
+      "023",
+      "024",
+      "025",
+      "028",
+      "029",
+      "030",
+      "031",
+      "032",
+      "033",
+      "034",
+      "035",
+      "036",
+      "039",
+      "040",
+      "041",
+      "042",
+      "043",
+      "044",
+      "045",
+      "046",
+      "047",
+      "048",
+      "049",
+      "050",
+      "051",
+      "052",
+      "053",
+      "054",
+      "055",
+      "056",
+      "057",
+      "058",
+      "060",
+      "061",
+      "063",
+      "064",
+      "065",
+      "066",
+      "067",
+      "068",
+      "069",
+      "070",
+      "071",
+      "072",
+      "073",
+      "074",
+      "075",
+      "076",
+      "077",
+      "078",
+      "079",
+      "080",
+      "081",
+      "082",
+      "083",
+      "084",
+      "085",
+      "086",
+      "087",
+      "088",
+      "089",
+      "090",
+      "091",
+      "092",
+      "093",
+      "095",
+      "096",
+      "097",
+      "098",
+      "099",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "110",
+      "111",
+      "112",
+      "113",
+      "114",
+      "117",
+      "118",
+      "119",
+      "120",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125",
+      "130",
+      "131",
+      "132",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "138",
+      "139",
+      "140",
+      "147",
+      "148",
+      "149",
+      "150",
+      "151",
+      "152",
+      "153",
+      "154",
+      "155",
+      "156",
+      "157",
+      "158",
+      "159",
+      "160",
+      "161",
+      "162",
+      "163",
+      "164",
+      "165",
+      "166"
+    ],
+    "pokemonTypes": [
+      "039",
+      "040",
+      "041",
+      "045",
+      "063",
+      "064",
+      "068",
+      "076",
+      "084",
+      "085",
+      "086",
+      "087",
+      "088",
+      "089",
+      "105",
+      "106",
+      "109",
+      "110",
+      "121",
+      "122",
+      "123",
+      "124",
+      "125"
+    ]
+  },
+  "notes": [
+    "Missing values remain null (or an empty types array); no external Pokédex data was added.",
+    "Rosagarta is numbered 096 in the PDF, as is Hesalyda; assigned Rosagarta to the missing 095 slot in document order.",
+    "Duplicate numbers 075, 124, 162 and 163 describe forms of one species, not new species.",
+    "Title annotations Bem te vi, Baratão, Caterpillar and the type/concept notes for Ave dragão and Lagarto do sertão are not species names.",
+    "Provisional source names are retained for 035, 098, 099, 108, 162 and 163.",
+    "Taguarin title says Flash Fire but Habilidades lists Big Pecks / Moxie / Super Luck; the explicit Habilidades field was retained.",
+    "Ave dragão title says Serene Grace but Habilidades lists Big Pecks / Moxie / Super Luck; the explicit Habilidades field was retained.",
+    "Ankushak second ability is written as T (2); retained verbatim pending author clarification.",
+    "Source spellings Sangygast, Lighting Rod and the incomplete Multiscale (H annotation were retained."
+  ],
+  "entries": [
+    {
+      "num": "001",
+      "sourceNumber": "001",
+      "name": "Coattinny",
+      "page": 1
+    },
+    {
+      "num": "002",
+      "sourceNumber": "002",
+      "name": "Coatthief",
+      "page": 1
+    },
+    {
+      "num": "003",
+      "sourceNumber": "003",
+      "name": "Saquacyn",
+      "page": 1
+    },
+    {
+      "num": "004",
+      "sourceNumber": "004",
+      "name": "Embrito",
+      "page": 1
+    },
+    {
+      "num": "005",
+      "sourceNumber": "005",
+      "name": "Flampipe",
+      "page": 1
+    },
+    {
+      "num": "006",
+      "sourceNumber": "006",
+      "name": "Motoraam",
+      "page": 1
+    },
+    {
+      "num": "007",
+      "sourceNumber": "007",
+      "name": "Guamirin",
+      "page": 2
+    },
+    {
+      "num": "008",
+      "sourceNumber": "008",
+      "name": "Guaiamuri",
+      "page": 2
+    },
+    {
+      "num": "009",
+      "sourceNumber": "009",
+      "name": "Pataiamum",
+      "page": 2
+    },
+    {
+      "num": "010",
+      "sourceNumber": "010",
+      "name": "Apeguin",
+      "page": 2
+    },
+    {
+      "num": "011",
+      "sourceNumber": "011",
+      "name": "Apevolt",
+      "page": 2
+    },
+    {
+      "num": "012",
+      "sourceNumber": "012",
+      "name": "Veekress",
+      "page": 3
+    },
+    {
+      "num": "013",
+      "sourceNumber": "013",
+      "name": "Karakress",
+      "page": 3
+    },
+    {
+      "num": "014",
+      "sourceNumber": "014",
+      "name": "Gavykress",
+      "page": 3
+    },
+    {
+      "num": "015",
+      "sourceNumber": "015",
+      "name": "Sarurek",
+      "page": 3
+    },
+    {
+      "num": "016",
+      "sourceNumber": "016",
+      "name": "Sareguro",
+      "page": 3
+    },
+    {
+      "num": "017",
+      "sourceNumber": "017",
+      "name": "Pichu (Regional)",
+      "page": 4
+    },
+    {
+      "num": "018",
+      "sourceNumber": "018",
+      "name": "Pikachu (Regional)",
+      "page": 4
+    },
+    {
+      "num": "019",
+      "sourceNumber": "019",
+      "name": "Kaichu (Regional)",
+      "page": 4
+    },
+    {
+      "num": "020",
+      "sourceNumber": "020",
+      "name": "Cajubi",
+      "page": 4
+    },
+    {
+      "num": "021",
+      "sourceNumber": "021",
+      "name": "Macaraju",
+      "page": 4
+    },
+    {
+      "num": "022",
+      "sourceNumber": "022",
+      "name": "Bellsprout",
+      "page": 4
+    },
+    {
+      "num": "023",
+      "sourceNumber": "023",
+      "name": "Weepinbell (Regional)",
+      "page": 4
+    },
+    {
+      "num": "024",
+      "sourceNumber": "024",
+      "name": "Toxxibell",
+      "page": 5
+    },
+    {
+      "num": "025",
+      "sourceNumber": "025",
+      "name": "Garcienna",
+      "page": 5
+    },
+    {
+      "num": "026",
+      "sourceNumber": "026",
+      "name": "Quaturin",
+      "page": 5
+    },
+    {
+      "num": "027",
+      "sourceNumber": "027",
+      "name": "Guacysne",
+      "page": 5
+    },
+    {
+      "num": "028",
+      "sourceNumber": "028",
+      "name": "Startick",
+      "page": 6
+    },
+    {
+      "num": "029",
+      "sourceNumber": "029",
+      "name": "Aramaron",
+      "page": 6
+    },
+    {
+      "num": "030",
+      "sourceNumber": "030",
+      "name": "Jaunspion",
+      "page": 6
+    },
+    {
+      "num": "031",
+      "sourceNumber": "031",
+      "name": "Corochi",
+      "page": 6
+    },
+    {
+      "num": "032",
+      "sourceNumber": "032",
+      "name": "Cacorochi",
+      "page": 6
+    },
+    {
+      "num": "033",
+      "sourceNumber": "033",
+      "name": "Budsly",
+      "page": 7
+    },
+    {
+      "num": "034",
+      "sourceNumber": "034",
+      "name": "Trulywoodo",
+      "page": 7
+    },
+    {
+      "num": "035",
+      "sourceNumber": "035",
+      "name": "Evolução do Trulywoodo",
+      "page": 7
+    },
+    {
+      "num": "036",
+      "sourceNumber": "036",
+      "name": "Taguarin",
+      "page": 7
+    },
+    {
+      "num": "037",
+      "sourceNumber": "037",
+      "name": "Kaypini",
+      "page": 7
+    },
+    {
+      "num": "038",
+      "sourceNumber": "038",
+      "name": "Kappyfae",
+      "page": 8
+    },
+    {
+      "num": "039",
+      "sourceNumber": "039",
+      "name": "Goomy",
+      "page": 8
+    },
+    {
+      "num": "040",
+      "sourceNumber": "040",
+      "name": "Sliggoo (Hisui)",
+      "page": 8
+    },
+    {
+      "num": "041",
+      "sourceNumber": "041",
+      "name": "Goodra (Hisui)",
+      "page": 8
+    },
+    {
+      "num": "042",
+      "sourceNumber": "042",
+      "name": "Sirenby",
+      "page": 8
+    },
+    {
+      "num": "043",
+      "sourceNumber": "043",
+      "name": "Sirenia",
+      "page": 8
+    },
+    {
+      "num": "044",
+      "sourceNumber": "044",
+      "name": "Yakaré",
+      "page": 8
+    },
+    {
+      "num": "045",
+      "sourceNumber": "045",
+      "name": "Remoraid",
+      "page": 9
+    },
+    {
+      "num": "046",
+      "sourceNumber": "046",
+      "name": "Octillery (Regional)",
+      "page": 9
+    },
+    {
+      "num": "047",
+      "sourceNumber": "047",
+      "name": "Mantyke",
+      "page": 9
+    },
+    {
+      "num": "048",
+      "sourceNumber": "048",
+      "name": "Mantine",
+      "page": 9
+    },
+    {
+      "num": "049",
+      "sourceNumber": "049",
+      "name": "Mankyte",
+      "page": 9
+    },
+    {
+      "num": "050",
+      "sourceNumber": "050",
+      "name": "Shrimbudy",
+      "page": 9
+    },
+    {
+      "num": "051",
+      "sourceNumber": "051",
+      "name": "Shrimryu",
+      "page": 9
+    },
+    {
+      "num": "052",
+      "sourceNumber": "052",
+      "name": "Horsea",
+      "page": 9
+    },
+    {
+      "num": "053",
+      "sourceNumber": "053",
+      "name": "Seadra (Regional)",
+      "page": 9
+    },
+    {
+      "num": "054",
+      "sourceNumber": "054",
+      "name": "Dracean",
+      "page": 10
+    },
+    {
+      "num": "055",
+      "sourceNumber": "055",
+      "name": "Tamaruga",
+      "page": 10
+    },
+    {
+      "num": "056",
+      "sourceNumber": "056",
+      "name": "Courapagos",
+      "page": 10
+    },
+    {
+      "num": "057",
+      "sourceNumber": "057",
+      "name": "Tentacool (Regional)",
+      "page": 10
+    },
+    {
+      "num": "058",
+      "sourceNumber": "058",
+      "name": "Karakruel",
+      "page": 10
+    },
+    {
+      "num": "059",
+      "sourceNumber": "059",
+      "name": "Goldeen (Regional)",
+      "page": 11
+    },
+    {
+      "num": "060",
+      "sourceNumber": "060",
+      "name": "Lyemperor",
+      "page": 11
+    },
+    {
+      "num": "061",
+      "sourceNumber": "061",
+      "name": "Ankushak",
+      "page": 11
+    },
+    {
+      "num": "062",
+      "sourceNumber": "062",
+      "name": "Soutalma",
+      "page": 11
+    },
+    {
+      "num": "063",
+      "sourceNumber": "063",
+      "name": "Sangygast",
+      "page": 12
+    },
+    {
+      "num": "064",
+      "sourceNumber": "064",
+      "name": "Palossand",
+      "page": 12
+    },
+    {
+      "num": "065",
+      "sourceNumber": "065",
+      "name": "Cumbullus",
+      "page": 12
+    },
+    {
+      "num": "066",
+      "sourceNumber": "066",
+      "name": "Nuvecian",
+      "page": 12
+    },
+    {
+      "num": "067",
+      "sourceNumber": "067",
+      "name": "Sollaris",
+      "page": 12
+    },
+    {
+      "num": "068",
+      "sourceNumber": "068",
+      "name": "Rotom",
+      "page": 12
+    },
+    {
+      "num": "069",
+      "sourceNumber": "069",
+      "name": "Murimizu",
+      "page": 12
+    },
+    {
+      "num": "070",
+      "sourceNumber": "070",
+      "name": "Mizuclay",
+      "page": 12
+    },
+    {
+      "num": "071",
+      "sourceNumber": "071",
+      "name": "Babritta",
+      "page": 13
+    },
+    {
+      "num": "072",
+      "sourceNumber": "072",
+      "name": "Paralellita",
+      "page": 13
+    },
+    {
+      "num": "073",
+      "sourceNumber": "073",
+      "name": "Pavegment",
+      "page": 13
+    },
+    {
+      "num": "074",
+      "sourceNumber": "074",
+      "name": "Drifloon (Regional)",
+      "page": 13
+    },
+    {
+      "num": "075",
+      "sourceNumber": "075",
+      "name": "Drifblim (Regional)",
+      "page": 13
+    },
+    {
+      "num": "075",
+      "sourceNumber": "075",
+      "name": "Drifblim (Regional) Burst Form",
+      "page": 13
+    },
+    {
+      "num": "076",
+      "sourceNumber": "076",
+      "name": "Eevee (Partner)",
+      "page": 14
+    },
+    {
+      "num": "077",
+      "sourceNumber": "077",
+      "name": "Minnereon",
+      "page": 14
+    },
+    {
+      "num": "078",
+      "sourceNumber": "078",
+      "name": "Spectreon",
+      "page": 14
+    },
+    {
+      "num": "079",
+      "sourceNumber": "079",
+      "name": "Dracareon",
+      "page": 14
+    },
+    {
+      "num": "080",
+      "sourceNumber": "080",
+      "name": "Omyneon",
+      "page": 14
+    },
+    {
+      "num": "081",
+      "sourceNumber": "081",
+      "name": "Azurill",
+      "page": 14
+    },
+    {
+      "num": "082",
+      "sourceNumber": "082",
+      "name": "Marill (Regional)",
+      "page": 14
+    },
+    {
+      "num": "083",
+      "sourceNumber": "083",
+      "name": "Pinkurill",
+      "page": 15
+    },
+    {
+      "num": "084",
+      "sourceNumber": "084",
+      "name": "Snubbull",
+      "page": 15
+    },
+    {
+      "num": "085",
+      "sourceNumber": "085",
+      "name": "Granbull",
+      "page": 15
+    },
+    {
+      "num": "086",
+      "sourceNumber": "086",
+      "name": "Tyrogue",
+      "page": 15
+    },
+    {
+      "num": "087",
+      "sourceNumber": "087",
+      "name": "Hitmonlee",
+      "page": 15
+    },
+    {
+      "num": "088",
+      "sourceNumber": "088",
+      "name": "Hitmonchan",
+      "page": 15
+    },
+    {
+      "num": "089",
+      "sourceNumber": "089",
+      "name": "Hitmontop",
+      "page": 15
+    },
+    {
+      "num": "090",
+      "sourceNumber": "090",
+      "name": "Eriré",
+      "page": 15
+    },
+    {
+      "num": "091",
+      "sourceNumber": "091",
+      "name": "Erixá",
+      "page": 15
+    },
+    {
+      "num": "092",
+      "sourceNumber": "092",
+      "name": "Oxirá",
+      "page": 15
+    },
+    {
+      "num": "093",
+      "sourceNumber": "093",
+      "name": "Psyrpent",
+      "page": 16
+    },
+    {
+      "num": "094",
+      "sourceNumber": "094",
+      "name": "Especobra",
+      "page": 16
+    },
+    {
+      "num": "095",
+      "sourceNumber": "096",
+      "name": "Rosagarta",
+      "page": 16
+    },
+    {
+      "num": "096",
+      "sourceNumber": "096",
+      "name": "Hesalyda",
+      "page": 16
+    },
+    {
+      "num": "097",
+      "sourceNumber": "097",
+      "name": "Fluttyrosa",
+      "page": 16
+    },
+    {
+      "num": "098",
+      "sourceNumber": "098",
+      "name": "Ave dragão",
+      "page": 17
+    },
+    {
+      "num": "099",
+      "sourceNumber": "099",
+      "name": "Larva bicho da seda / larva abelha",
+      "page": 17
+    },
+    {
+      "num": "100",
+      "sourceNumber": "100",
+      "name": "Cottonbee",
+      "page": 17
+    },
+    {
+      "num": "101",
+      "sourceNumber": "101",
+      "name": "Prettyflora",
+      "page": 17
+    },
+    {
+      "num": "102",
+      "sourceNumber": "102",
+      "name": "Fleutterina",
+      "page": 17
+    },
+    {
+      "num": "103",
+      "sourceNumber": "103",
+      "name": "Cacttaru",
+      "page": 18
+    },
+    {
+      "num": "104",
+      "sourceNumber": "104",
+      "name": "Mancacttaru",
+      "page": 18
+    },
+    {
+      "num": "105",
+      "sourceNumber": "105",
+      "name": "Bramblin",
+      "page": 18
+    },
+    {
+      "num": "106",
+      "sourceNumber": "106",
+      "name": "Brambleghast",
+      "page": 18
+    },
+    {
+      "num": "107",
+      "sourceNumber": "107",
+      "name": "Foliggarto",
+      "page": 18
+    },
+    {
+      "num": "108",
+      "sourceNumber": "108",
+      "name": "Lagarto do sertão",
+      "page": 18
+    },
+    {
+      "num": "109",
+      "sourceNumber": "109",
+      "name": "Slugma",
+      "page": 18
+    },
+    {
+      "num": "110",
+      "sourceNumber": "110",
+      "name": "Magcargo",
+      "page": 18
+    },
+    {
+      "num": "111",
+      "sourceNumber": "111",
+      "name": "Scyther (Regional)",
+      "page": 18
+    },
+    {
+      "num": "112",
+      "sourceNumber": "112",
+      "name": "Drakantis",
+      "page": 19
+    },
+    {
+      "num": "113",
+      "sourceNumber": "113",
+      "name": "Mirinduá",
+      "page": 19
+    },
+    {
+      "num": "114",
+      "sourceNumber": "114",
+      "name": "Tamadunya",
+      "page": 19
+    },
+    {
+      "num": "115",
+      "sourceNumber": "115",
+      "name": "Lickitung (Regional)",
+      "page": 19
+    },
+    {
+      "num": "116",
+      "sourceNumber": "116",
+      "name": "Teguatung",
+      "page": 19
+    },
+    {
+      "num": "117",
+      "sourceNumber": "117",
+      "name": "Calfling",
+      "page": 20
+    },
+    {
+      "num": "118",
+      "sourceNumber": "118",
+      "name": "Miltank (Regional)",
+      "page": 20
+    },
+    {
+      "num": "119",
+      "sourceNumber": "119",
+      "name": "Tauros (Regional)",
+      "page": 20
+    },
+    {
+      "num": "120",
+      "sourceNumber": "120",
+      "name": "Nellauros",
+      "page": 20
+    },
+    {
+      "num": "121",
+      "sourceNumber": "121",
+      "name": "Mudbray",
+      "page": 20
+    },
+    {
+      "num": "122",
+      "sourceNumber": "122",
+      "name": "Mudsdale",
+      "page": 20
+    },
+    {
+      "num": "123",
+      "sourceNumber": "123",
+      "name": "Lechonk",
+      "page": 20
+    },
+    {
+      "num": "124",
+      "sourceNumber": "124",
+      "name": "Oinkologne (Macho)",
+      "page": 21
+    },
+    {
+      "num": "124",
+      "sourceNumber": "124",
+      "name": "Oinkologne (Fêmea)",
+      "page": 21
+    },
+    {
+      "num": "125",
+      "sourceNumber": "125",
+      "name": "Hogghonk",
+      "page": 21
+    },
+    {
+      "num": "126",
+      "sourceNumber": "126",
+      "name": "Omiguara",
+      "page": 21
+    },
+    {
+      "num": "127",
+      "sourceNumber": "127",
+      "name": "Owscurus",
+      "page": 21
+    },
+    {
+      "num": "128",
+      "sourceNumber": "128",
+      "name": "Skarranka",
+      "page": 21
+    },
+    {
+      "num": "129",
+      "sourceNumber": "129",
+      "name": "Reybumba",
+      "page": 21
+    },
+    {
+      "num": "130",
+      "sourceNumber": "130",
+      "name": "Larvitar (Regional)",
+      "page": 22
+    },
+    {
+      "num": "131",
+      "sourceNumber": "131",
+      "name": "Chrisalytar",
+      "page": 22
+    },
+    {
+      "num": "132",
+      "sourceNumber": "132",
+      "name": "Indomitar",
+      "page": 22
+    },
+    {
+      "num": "133",
+      "sourceNumber": "133",
+      "name": "Teiurin",
+      "page": 22
+    },
+    {
+      "num": "134",
+      "sourceNumber": "134",
+      "name": "Teirudon",
+      "page": 22
+    },
+    {
+      "num": "135",
+      "sourceNumber": "135",
+      "name": "Kalarudon",
+      "page": 23
+    },
+    {
+      "num": "136",
+      "sourceNumber": "136",
+      "name": "Bagslite",
+      "page": 23
+    },
+    {
+      "num": "137",
+      "sourceNumber": "137",
+      "name": "Popsillite",
+      "page": 23
+    },
+    {
+      "num": "138",
+      "sourceNumber": "138",
+      "name": "Popsplate",
+      "page": 23
+    },
+    {
+      "num": "139",
+      "sourceNumber": "139",
+      "name": "Munchlax (Regional)",
+      "page": 23
+    },
+    {
+      "num": "140",
+      "sourceNumber": "140",
+      "name": "Snorlax (Regional)",
+      "page": 24
+    },
+    {
+      "num": "141",
+      "sourceNumber": "141",
+      "name": "Cuterhyno",
+      "page": 24
+    },
+    {
+      "num": "142",
+      "sourceNumber": "142",
+      "name": "Rhynoblade",
+      "page": 24
+    },
+    {
+      "num": "143",
+      "sourceNumber": "143",
+      "name": "Tutarmado",
+      "page": 24
+    },
+    {
+      "num": "144",
+      "sourceNumber": "144",
+      "name": "Armadonto",
+      "page": 25
+    },
+    {
+      "num": "145",
+      "sourceNumber": "145",
+      "name": "Shishitzu",
+      "page": 25
+    },
+    {
+      "num": "146",
+      "sourceNumber": "146",
+      "name": "Shishochow",
+      "page": 25
+    },
+    {
+      "num": "147",
+      "sourceNumber": "147",
+      "name": "Magiking",
+      "page": 25
+    },
+    {
+      "num": "148",
+      "sourceNumber": "148",
+      "name": "Eon Flame",
+      "page": 26
+    },
+    {
+      "num": "149",
+      "sourceNumber": "149",
+      "name": "Iron Jet",
+      "page": 26
+    },
+    {
+      "num": "150",
+      "sourceNumber": "150",
+      "name": "Iron Blessing",
+      "page": 26
+    },
+    {
+      "num": "151",
+      "sourceNumber": "151",
+      "name": "Furious Roots",
+      "page": 26
+    },
+    {
+      "num": "152",
+      "sourceNumber": "152",
+      "name": "Blazing Wyrm",
+      "page": 26
+    },
+    {
+      "num": "153",
+      "sourceNumber": "153",
+      "name": "Adamant Shell",
+      "page": 27
+    },
+    {
+      "num": "154",
+      "sourceNumber": "154",
+      "name": "Turaigua",
+      "page": 27
+    },
+    {
+      "num": "155",
+      "sourceNumber": "155",
+      "name": "Taentã",
+      "page": 27
+    },
+    {
+      "num": "156",
+      "sourceNumber": "156",
+      "name": "Yobiune",
+      "page": 27
+    },
+    {
+      "num": "157",
+      "sourceNumber": "157",
+      "name": "Netuno",
+      "page": 27
+    },
+    {
+      "num": "158",
+      "sourceNumber": "158",
+      "name": "Venus",
+      "page": 28
+    },
+    {
+      "num": "159",
+      "sourceNumber": "159",
+      "name": "Marte",
+      "page": 28
+    },
+    {
+      "num": "160",
+      "sourceNumber": "160",
+      "name": "Grassibex",
+      "page": 28
+    },
+    {
+      "num": "161",
+      "sourceNumber": "161",
+      "name": "Phanterrion",
+      "page": 28
+    },
+    {
+      "num": "162",
+      "sourceNumber": "162",
+      "name": "Stray Dog (Mortal Form)",
+      "page": 28
+    },
+    {
+      "num": "162",
+      "sourceNumber": "162",
+      "name": "Stray Dog (Eternal Form)",
+      "page": 28
+    },
+    {
+      "num": "163",
+      "sourceNumber": "163",
+      "name": "Stray Cat (Mortal Form)",
+      "page": 29
+    },
+    {
+      "num": "163",
+      "sourceNumber": "163",
+      "name": "Stray Cat (Eternal Form)",
+      "page": 29
+    },
+    {
+      "num": "164",
+      "sourceNumber": "164",
+      "name": "Goguazul",
+      "page": 29
+    },
+    {
+      "num": "165",
+      "sourceNumber": "165",
+      "name": "Comaryna",
+      "page": 29
+    },
+    {
+      "num": "166",
+      "sourceNumber": "166",
+      "name": "Wysflame",
+      "page": 29
+    }
+  ]
+}

@@ -1,12 +1,54 @@
 # Fakedex
 
-![Badge em Desenvolvimento](http://img.shields.io/static/v1?label=STATUS&message=DEVELOPMENT&color=GREEN&style=for-the-badge)
+Catálogo estático de 166 Pokémon da região de Serigy, feito com React, TypeScript, Tailwind CSS e Vite. Não depende da API Java, de banco de dados ou de serviços externos para funcionar.
 
-## About
+## Desenvolvimento
 
-I've decided to remake my first [project](https://cardosojse.github.io/old-fakedex) to discover how much I got better at coding.
-The subject that I most learned and made progress was on how to manipulate data structure. And the design got a lot better too!
+Use Node.js 22.12+ ou 24 LTS e npm.
 
-## How to access
+```bash
+npm ci
+npm run dev
+```
 
-You can [access my project](https://cardosojse.github.io/fakedex) or [clone](https://github.com/cardosojse/fakedex) thru GitHub.
+Abra o endereço mostrado pelo Vite. A ficha inicial fica em `/#pokemon/001`; o catálogo em `/#catalog`. O endereço antigo `fakedex.html` também abre o catálogo. Busca por nome ou número e filtro por tipo estão disponíveis no catálogo.
+
+Na ficha, as setas acima e abaixo da Pokébola mudam de espécie. As teclas direcionais também permitem navegar quando o foco está fora dos controles. Os ícones na faixa verde selecionam a aparência original, shiny e, quando cadastradas, alternativa e alternativa shiny. No catálogo atual, todas exibem temporariamente o placeholder. As miniaturas de evolução abrem a espécie correspondente.
+
+## Dados e imagens
+
+- `pokemons.json`: única fonte de dados do catálogo, importada e verificada pelo TypeScript.
+- `public/images/pkmn-img/`: ilustrações originais e formas alternativas.
+- `public/images/pkmn-img-shiny/`: ilustrações shiny.
+- `public/images/pkmn-type/`: ícones dos tipos.
+- `src/types.ts`: formato dos objetos.
+- `src/image-bounds.json`: enquadramento visual das imagens com margens transparentes, sem alterar os arquivos originais.
+- `src/styles.css`: paleta, tema Tailwind e composição responsiva.
+
+Os dados seguem o documento de referência `CONCEITO + DEX ENTRY-1.pdf`, com 166 posições regionais. Nomes, categorias, habilidades (incluindo as ocultas), medidas, tipos e os 20 textos `FLAVOR` foram transcritos do PDF. Não foram acrescentados stats, movesets ou informações de fontes externas.
+
+Campos não preenchidos no PDF são `null`; tipos não definidos são `[]`. A interface mostra “Not specified” nesses casos e exibe a descrição somente quando existe. As observações e as páginas de origem estão em `scripts/catalog-source.json`.
+
+O PDF pula 095 e imprime 096 tanto em Rosagarta quanto em Hesalyda: o catálogo usa Rosagarta em 095 e Hesalyda em 096, preservando a ordem. Entradas repetidas de Drifblim (075), Oinkologne (124), Stray Dog (162) e Stray Cat (163) são formas alternativas da mesma espécie. As informações específicas de forma ficam em `forms`, e o sumário acompanha a variante selecionada.
+
+As divergências do próprio documento foram preservadas e registradas no relatório de origem: a lista explícita “Habilidades” tem prioridade sobre notas no título; a habilidade `T (2)` de Ankushak permanece pendente de definição. Os nomes conceituais ainda não finalizados foram mantidos, sem inventar nomes oficiais.
+
+Todas as imagens de espécies, variantes e evoluções apontam temporariamente para `images/pkmn-img/placeholder.png`. Os arquivos antigos permanecem disponíveis, mas não são usados pelo catálogo atual. Os emblemas dos tipos continuam usando suas imagens específicas.
+
+Para adicionar imagens posteriormente, substitua `img` e `shiny` no objeto. Nas quatro espécies com variantes documentadas, use também `altForm` e `altFormShiny`; `forms` guarda apenas os dados específicos da forma. Atualize `evolution[].img` quando incluir ilustrações nas cadeias evolutivas.
+
+Para atualizar uma espécie, edite seu objeto no JSON e coloque os arquivos na pasta correspondente em `public/images`. Os caminhos no JSON começam com `images/`, sem `/` inicial e sem `public/`. Atualizações exigem novo build e publicação. Se trocar ou adicionar ilustrações, execute `python3 scripts/image-bounds.py` (requer Pillow) para atualizar o enquadramento; arquivos novos sem metadados continuam funcionando com enquadramento padrão.
+
+## Verificação e publicação
+
+```bash
+npm test
+npm run build
+npm run preview
+```
+
+`npm test` verifica as 166 espécies, as referências de evolução e a existência de todas as imagens. `npm run build` verifica os tipos e gera o site em `dist/`. Publique o conteúdo de `dist/` em uma hospedagem estática; não publique o código-fonte como se fosse o build.
+
+O build usa caminhos relativos e navegação por hash para funcionar também no subdiretório `/fakedex/` do GitHub Pages, sem regras de redirecionamento. O workflow em `.github/workflows/deploy.yml` compila e publica no Pages ao receber um push na `main`. Nas configurações do repositório, selecione **GitHub Actions** como fonte do Pages. Nenhuma publicação é feita apenas ao rodar os comandos localmente.
+
+O teste de navegador opcional está em `tests/frontend.browser.cjs`. Ele exige Playwright e Chromium, e aceita `PLAYWRIGHT_MODULE`, `PLAYWRIGHT_CHROMIUM_EXECUTABLE` e `BASE_URL` para usar instalações existentes.

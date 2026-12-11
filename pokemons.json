@@ -1,1262 +1,4306 @@
 [
-    {
+  {
+    "num": "001",
+    "name": "Coattinny",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Quati Pokémon",
+    "ability": "Overgrow / Infiltrator (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "001",
-        "name": "COATTINY",
-        "img": "images/pkmn-img/001.png",
-        "shiny": "images/pkmn-img-shiny/001_s.png",
-        "category": "Quati Pokemon",
-        "ability": "Overgrow",
-        "height": "Default",
-        "weight": "Default",
-        "evolution": [
-            {
-                "num": "001",
-                "name": "COATTINNY",
-                "img": "images/pkmn-img/001.png"
-            },
-            {
-                "num": "002",
-                "name": "COATTHIEF",
-                "img": "images/pkmn-img/002.png"
-            },
-            {
-                "num": "003",
-                "name": "SAQUACYN",
-                "img": "images/pkmn-img/003.png"
-            }
-        ],  
-        "pokemonTypes": "[types.grass]"
-    },
-    {
+        "name": "Coattinny",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "002",
-        "name": "COATTHIEF",
-        "img": "images/pkmn-img/002.png",
-        "shiny": "images/pkmn-img-shiny/002_s.png",
-        "category": "Quati Pokemon",
-        "ability": "Overgrow",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.grass, types.dark]"
-    },
-    {
+        "name": "Coatthief",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "003",
-        "name": "SAQUACYN",
-        "img": "images/pkmn-img/003.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Hunter Pokemon",
-        "ability": "Overgrow",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.grass, types.dark]"
-    },
-    {
+        "name": "Saquacyn",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png"
+    ]
+  },
+  {
+    "num": "002",
+    "name": "Coatthief",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Quati Pokémon",
+    "ability": "Overgrow / Infiltrator (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "001",
+        "name": "Coattinny",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "002",
+        "name": "Coatthief",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "003",
+        "name": "Saquacyn",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png",
+      "images/pkmn-type/dark.png"
+    ]
+  },
+  {
+    "num": "003",
+    "name": "Saquacyn",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Hunter Pokémon",
+    "ability": "Overgrow / Infiltrator (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "001",
+        "name": "Coattinny",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "002",
+        "name": "Coatthief",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "003",
+        "name": "Saquacyn",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png",
+      "images/pkmn-type/dark.png"
+    ]
+  },
+  {
+    "num": "004",
+    "name": "Embrito",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Fawn Pokémon",
+    "ability": "Blaze / Speed Boost (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "004",
-        "name": "EMBRITO", 
-        "img": "images/pkmn-img/004.png",
-        "shiny": "images/pkmn-img-shiny/004_s.png",
-        "category": "Fawn Pokemon",
-        "ability": "Blaze",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.fire]"
-    },
-    {
+        "name": "Embrito",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "005",
-        "name": "FLAMPIPE",
-        "img": "images/pkmn-img/005.png",
-        "shiny": "images/pkmn-img-shiny/005_s.png",
-        "category": "Fire Goat Pokemon",
-        "ability": "Blaze",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.fire]"
-    },
-    {
+        "name": "Flampipe",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "006",
-        "name": "MOTORAAM",
-        "img": "images/pkmn-img/006.png",
-        "shiny": "images/pkmn-img-shiny/006_s.png",
-        "category": "Fire Goat Pokemon",
-        "ability": "Blaze",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.fire, types.steel]"
-    },
-    {
+        "name": "Motoraam",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fire.png"
+    ]
+  },
+  {
+    "num": "005",
+    "name": "Flampipe",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Fire Goat Pokémon",
+    "ability": "Blaze / Speed Boost (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "004",
+        "name": "Embrito",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "005",
+        "name": "Flampipe",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "006",
+        "name": "Motoraam",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fire.png"
+    ]
+  },
+  {
+    "num": "006",
+    "name": "Motoraam",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Fire Goat Pokémon",
+    "ability": "Blaze / Speed Boost (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "004",
+        "name": "Embrito",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "005",
+        "name": "Flampipe",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "006",
+        "name": "Motoraam",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fire.png",
+      "images/pkmn-type/steel.png"
+    ]
+  },
+  {
+    "num": "007",
+    "name": "Guamirin",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Tiny Crab Pokémon",
+    "ability": "Torrent / Tough Claws (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "007",
-        "name": "GUAMIRIN",
-        "img": "images/pkmn-img/007.png",
-        "shiny": "images/pkmn-img-shiny/007_s.png",
-        "category": "Tiny Crab Pokemon",
-        "ability": "Torrent",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water]"
-    },
-    {
+        "name": "Guamirin",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "008",
-        "name": "GUAIAMURI",
-        "img": "images/pkmn-img/008.png",
-        "shiny": "images/pkmn-img-shiny/008_s.png",
-        "category": "Guaiamum Pokemon",
-        "ability": "Torrent",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water]"
-    },
-    {
+        "name": "Guaiamuri",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "009",
-        "name": "PATAIAMUM",
-        "img": "images/pkmn-img/009.png",
-        "shiny": "images/pkmn-img-shiny/009_s.png",
-        "category": "Guaiamum Pokemon",
-        "ability": "Torrent",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water, types.ground]"
-    },
-    {
+        "name": "Pataiamum",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "008",
+    "name": "Guaiamuri",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Guaiamum Pokémon",
+    "ability": "Torrent / Tough Claws (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "007",
+        "name": "Guamirin",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "008",
+        "name": "Guaiamuri",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "009",
+        "name": "Pataiamum",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "009",
+    "name": "Pataiamum",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Guaiamum Pokémon",
+    "ability": "Torrent / Tough Claws (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "007",
+        "name": "Guamirin",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "008",
+        "name": "Guaiamuri",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "009",
+        "name": "Pataiamum",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/ground.png"
+    ]
+  },
+  {
+    "num": "010",
+    "name": "Apeguin",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Small Monkey Pokémon",
+    "ability": "Pickup / Limber (H)",
+    "height": "0,6 m",
+    "weight": "12 kg",
+    "description": null,
+    "evolution": [
+      {
         "num": "010",
-        "name": "APEGUI",
-        "img": "images/pkmn-img/010.png",
-        "shiny": "images/pkmn-img-shiny/010_s.png",
-        "category": "Small Monkey Pokemon",
-        "ability": "Pickup",
-        "height": "0,6m",
-        "weight": "12kg",
-        "pokemonTypes": "[types.normal]"
-    },
-    {
-        "num": "011", 
-        "name": "APEVOLT",
-        "img": "images/pkmn-img/011.png",
-        "shiny": "images/pkmn-img-shiny/011_s.png",
-        "category": "Golden Pokemon",
-        "ability": "Volt Absorb",
-        "height": "1,2m",
-        "weight": "24kg",
-        "pokemonTypes": "[types.electric]"
-    },
-    {
+        "name": "Apeguin",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "011",
+        "name": "Apevolt",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png"
+    ]
+  },
+  {
+    "num": "011",
+    "name": "Apevolt",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Golden Pokémon",
+    "ability": "Volt Absorb / Lighting Rod (H)",
+    "height": "1,20 m",
+    "weight": "24 kg",
+    "description": null,
+    "evolution": [
+      {
+        "num": "010",
+        "name": "Apeguin",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "011",
+        "name": "Apevolt",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/electric.png"
+    ]
+  },
+  {
+    "num": "012",
+    "name": "Veekress",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Bird Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "012",
-        "name": "VEEKRESS",
-        "img": "images/pkmn-img/012.png",
-        "shiny": "images/pkmn-img-shiny/012_s.png",
-        "category": "Bird Pokemon",
-        "ability": "Big Pecks",
-        "height": "0,3m",
-        "weight": "2kg",
-        "pokemonTypes": "[types.flying, types.normal]"
-    },
-    {
+        "name": "Veekress",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "013",
-        "name": "GAVKRESS",
-        "img": "images/pkmn-img/013.png",
-        "shiny": "images/pkmn-img-shiny/013_s.png",
-        "category": "Hawk Pokemon",
-        "ability": "Big Pecks",
-        "height": "0,7m",
-        "weight": "20kg",
-        "pokemonTypes": "[types.flying, types.fighting]"
-    },
-    { 
+        "name": "Karakress",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "014",
-        "name": "HAWKRESS",
-        "img": "images/pkmn-img/014.png",
-        "shiny": "images/pkmn-img-shiny/014_s.png",
-        "category": "Hawk Pokemon",
-        "ability": "Big Pecks",
-        "height": "1,4m",
-        "weight": "35,8kg",
-        "pokemonTypes": "[types.flying, types.fighting]"
-    },
-    {
+        "name": "Gavykress",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/flying.png",
+      "images/pkmn-type/normal.png"
+    ]
+  },
+  {
+    "num": "013",
+    "name": "Karakress",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Hawk Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "012",
+        "name": "Veekress",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "013",
+        "name": "Karakress",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "014",
+        "name": "Gavykress",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/flying.png",
+      "images/pkmn-type/fighting.png"
+    ]
+  },
+  {
+    "num": "014",
+    "name": "Gavykress",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Hawk Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "012",
+        "name": "Veekress",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "013",
+        "name": "Karakress",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "014",
+        "name": "Gavykress",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/flying.png",
+      "images/pkmn-type/fighting.png"
+    ]
+  },
+  {
+    "num": "015",
+    "name": "Sarurek",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Opossum Pokémon",
+    "ability": "Reckless (1) / Rattled (2) / Emergency Exit (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "015",
-        "name": "SARUREK",
-        "img": "images/pkmn-img/015.png",
-        "shiny": "images/pkmn-img-shiny/015_s.png",
-        "category": "Opossum Pokemon",
-        "ability": "Reckless",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.normal, types.dark]"
-    },
-    {
+        "name": "Sarurek",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "016",
-        "name": "SAREGURO",
-        "img": "images/pkmn-img/016.png",
-        "shiny": "images/pkmn-img-shiny/016_s.png",
-        "category": "Opossum Pokemon",
-        "ability": "Reckless",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.normal, types.dark]"
-    },
-    { 
+        "name": "Sareguro",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png",
+      "images/pkmn-type/dark.png"
+    ]
+  },
+  {
+    "num": "016",
+    "name": "Sareguro",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Opossum Pokémon",
+    "ability": "Reckless (1) / Rattled (2) / Emergency Exit (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "015",
+        "name": "Sarurek",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "016",
+        "name": "Sareguro",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png",
+      "images/pkmn-type/dark.png"
+    ]
+  },
+  {
+    "num": "017",
+    "name": "Pichu (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Mouse Pokémon",
+    "ability": "Lightning Rod (1) / Cheek Pouch (2) / Static (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "017",
-        "name": "PICHU",
-        "img": "images/pkmn-img/017.png",
-        "shiny": "images/pkmn-img-shiny/017_s.png",
-        "category": "Mouse Pokemon",
-        "ability": "Lighting Rod",
-        "height": "0,3m",
-        "weight": "2kg",
-        "pokemonTypes": "[types.electric, types.normal]"
-    },
-    {
+        "name": "Pichu (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "018",
-        "name": "PIKACHU",
-        "img": "images/pkmn-img/018.png",
-        "shiny": "images/pkmn-img-shiny/018_s.png",
-        "category": "Mouse Pokemon",
-        "ability": "Lighting Rod",
-        "height": "0,4m",
-        "weight": "6kg",
-        "pokemonTypes": "[types.electric, types.normal]"
-    },
-    {
+        "name": "Pikachu (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "019",
-        "name": "KAICHU",
-        "img": "images/pkmn-img/019.png",
-        "shiny": "images/pkmn-img-shiny/019_s.png",
-        "category": "Thunder Pokemon",
-        "ability": "Lighting Rod",
-        "height": "1,3m",
-        "weight": "55kg",
-        "pokemonTypes": "[types.electric, types.fighting]"
-    },
-    {
+        "name": "Kaichu (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/electric.png",
+      "images/pkmn-type/normal.png"
+    ]
+  },
+  {
+    "num": "018",
+    "name": "Pikachu (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Mouse Pokémon",
+    "ability": "Lightning Rod (1) / Cheek Pouch (2) / Static (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "017",
+        "name": "Pichu (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "018",
+        "name": "Pikachu (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "019",
+        "name": "Kaichu (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/electric.png",
+      "images/pkmn-type/normal.png"
+    ]
+  },
+  {
+    "num": "019",
+    "name": "Kaichu (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Thunder Pokémon",
+    "ability": "Lightning Rod (1) / Iron Fist (2) / Motor Drive (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "017",
+        "name": "Pichu (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "018",
+        "name": "Pikachu (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "019",
+        "name": "Kaichu (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/electric.png",
+      "images/pkmn-type/fighting.png"
+    ]
+  },
+  {
+    "num": "020",
+    "name": "Cajubi",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Caju Pokémon",
+    "ability": "Harvest (1) / Flower Veil (2) / Chlorophyll (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "020",
-        "name": "CAJUBI",
-        "img": "images/pkmn-img/020.png",
-        "shiny": "images/pkmn-img-shiny/020_s.png",
-        "category": "Caju Pokemon",
-        "ability": "Harvest",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.grass]"
-    },
-    {
+        "name": "Cajubi",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "021",
-        "name": "MACARAJU",
-        "img": "images/pkmn-img/021.png",
-        "shiny": "images/pkmn-img-shiny/021_s.png",
-        "category": "Aracaju Pokemon",
-        "ability": "Harvest",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.grass, types.flying]"
-    },
-    {
+        "name": "Macaraju",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png"
+    ]
+  },
+  {
+    "num": "021",
+    "name": "Macaraju",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Aracaju Pokémon",
+    "ability": "Harvest (1) / Flower Veil (2) / Chlorophyll (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "020",
+        "name": "Cajubi",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "021",
+        "name": "Macaraju",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png",
+      "images/pkmn-type/flying.png"
+    ]
+  },
+  {
+    "num": "022",
+    "name": "Bellsprout",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Flower Pokémon",
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "022",
-        "name": "BELLSPROUT",
-        "img": "images/pkmn-img/022.png",
-        "shiny": "images/pkmn-img-shiny/022_s.png",
-        "category": "Flower Pokemon",
-        "ability": "Chlorophyll",
-        "height": "0,7m",
-        "weight": "4kg",
-        "pokemonTypes": "[types.grass, types.poison]"
-    },
-    {
+        "name": "Bellsprout",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "023",
-        "name": "WEEPINBELL",
-        "img": "images/pkmn-img/023.png",
-        "shiny": "images/pkmn-img-shiny/023_s.png",
-        "category": "Toxic Flower Pokemon",
-        "ability": "Chlorophyll",
-        "height": "1m",
-        "weight": "6,4kg",
-        "pokemonTypes": "[types.poison, types.grass]"
-    },
-    {
+        "name": "Weepinbell (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "024",
-        "name": "TOXXIBELL",
-        "img": "images/pkmn-img/024.png",
-        "shiny": "images/pkmn-img-shiny/024_s.png",
-        "category": "Toxic Flower Pokemon",
-        "ability": "Chlorophyll",
-        "height": "1,62m",
-        "weight": "35,5kg",
-        "pokemonTypes": "[types.poison, types.grass]"
-    },
-    {
-        "num": "025",
-        "name": "JACIENNA",
-        "img": "images/pkmn-img/025.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Water Bird Pokemon",
-        "ability": "Run Away",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water, types.flying]"
-    },
-    {
+        "name": "Toxxibell",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png"
+    ]
+  },
+  {
+    "num": "023",
+    "name": "Weepinbell (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Toxic Flower Pokémon",
+    "ability": "Chlorophyll (1) / Liquid Ooze (2) / Solar Power (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "022",
+        "name": "Bellsprout",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "023",
+        "name": "Weepinbell (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "024",
+        "name": "Toxxibell",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png"
+    ]
+  },
+  {
+    "num": "024",
+    "name": "Toxxibell",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Toxic Flower Pokémon",
+    "ability": "Chlorophyll (1) / Liquid Ooze (2) / Solar Power (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "022",
+        "name": "Bellsprout",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "023",
+        "name": "Weepinbell (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "024",
+        "name": "Toxxibell",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png"
+    ]
+  },
+  {
+    "num": "025",
+    "name": "Garcienna",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Mean Bird Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/flying.png"
+    ]
+  },
+  {
+    "num": "026",
+    "name": "Quaturin",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Duck (Marreco) Pokémon",
+    "ability": "Big Pecks (1) / Serene Grace (2) / Oblivious (H)",
+    "height": "0,4 m",
+    "weight": "0,8 kg",
+    "description": "Ainda não é o melhor em voar, passando a maior parte do tempo em lagoas. Geralmente se agrupam longe dos grupos de Guacysne, devido a serem excluídos por ser comportamento desengonçado e despreocupado.",
+    "evolution": [
+      {
         "num": "026",
-        "name": "GARCIENNA",
-        "img": "images/pkmn-img/026.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Mean Bird Pokemon",
-        "ability": "Intimidate",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.dark, types.flying]"
-    },
-    {
+        "name": "Quaturin",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "027",
-        "name": "DUNDUCLE",
-        "img": "images/pkmn-img/027.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Duck Pokemon",
-        "ability": "Tangled Feet",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.flying]"
-    },
-    {
+        "name": "Guacysne",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/flying.png"
+    ]
+  },
+  {
+    "num": "027",
+    "name": "Guacysne",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Carrier Pokémon",
+    "ability": "Big Pecks (1) / Serene Grace (2) / Oblivious (H)",
+    "height": "1,58 m",
+    "weight": "115,0 kg",
+    "description": "É comum vê-los em parques com lagoas onde nadam sem se incomodar com humanos ou outros Pokémon. Alguns até podem carregar crianças em passeios pelo lago, e aparentemente gostam de mostrar esse comportamento, costumam ser um tanto exibidos.",
+    "evolution": [
+      {
+        "num": "026",
+        "name": "Quaturin",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "027",
+        "name": "Guacysne",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/flying.png"
+    ]
+  },
+  {
+    "num": "028",
+    "name": "Startick",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Red Star Pokémon",
+    "ability": "Poison Point / Poison Touch (H)",
+    "height": "0,2 m",
+    "weight": "0,6 kg",
+    "description": null,
+    "evolution": [
+      {
         "num": "028",
-        "name": "PADDUCLE",
-        "img": "images/pkmn-img/028.png",
-        "shiny": "images/pkmn-img-shiny/028_s.png",
-        "category": "Carrier Pokemon",
-        "ability": "Big Pecks",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.flying]"
-    },
-    {
+        "name": "Startick",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "029",
-        "name": "STARTICK",
-        "img": "images/pkmn-img/029.png",
-        "shiny": "images/pkmn-img-shiny/029_s.png",
-        "category": "Red Star Pokemon",
-        "ability": "Poison Point",
-        "height": "0,1m",
-        "weight": "0,6kg",
-        "pokemonTypes": "[types.poison]"
-    },
-    {
+        "name": "Aramaron",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "030",
-        "name": "ARAMARON",
-        "img": "images/pkmn-img/030.png",
-        "shiny": "images/pkmn-img-shiny/030_s.png",       
-        "category": "Thread Pokemon",
-        "ability": "Merciless",
-        "height": "1,3m",
-        "weight": "47,5kg",
-        "pokemonTypes": "[types.poison, types.psychic]"
-    },
-    {
+        "name": "Jaunspion",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png"
+    ]
+  },
+  {
+    "num": "029",
+    "name": "Aramaron",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Merciless / Berserk (H)",
+    "height": "1,3 m",
+    "weight": "47,5 kg",
+    "description": null,
+    "evolution": [
+      {
+        "num": "028",
+        "name": "Startick",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "029",
+        "name": "Aramaron",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "030",
+        "name": "Jaunspion",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png",
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "030",
+    "name": "Jaunspion",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Stinger Pokémon",
+    "ability": "Merciless / Poison Touch (H)",
+    "height": "1,5 m",
+    "weight": "42,5 kg",
+    "description": null,
+    "evolution": [
+      {
+        "num": "028",
+        "name": "Startick",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "029",
+        "name": "Aramaron",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "030",
+        "name": "Jaunspion",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png",
+      "images/pkmn-type/fighting.png"
+    ]
+  },
+  {
+    "num": "031",
+    "name": "Corochi",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Barata",
+    "ability": "Merciless / Poison Touch (H)",
+    "height": "1,5 m",
+    "weight": "42,5 kg",
+    "description": null,
+    "evolution": [
+      {
         "num": "031",
-        "name": "JUNSPION",
-        "img": "images/pkmn-img/031.png",
-        "shiny": "images/pkmn-img-shiny/031_s.png",       
-        "category": "Stinger Pokemon",
-        "ability": "Merciless",
-        "height": "1,5m",
-        "weight": "42,5kg",
-        "pokemonTypes": "[types.poison, types.fighting]"
-    },
-    {
+        "name": "Corochi",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "032",
-        "name": "COROCHI",
-        "img": "images/pkmn-img/032.png",
-        "shiny": "images/pkmn-img-shiny/032_s.png",       
-        "category": "Roach Pokemon",
-        "ability": "Run Away",
-        "height": "0,2m",
-        "weight": "1kg",
-        "pokemonTypes": "[types.bug, types.normal]"
-    },
-    {
+        "name": "Cacorochi",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/bug.png",
+      "images/pkmn-type/normal.png"
+    ]
+  },
+  {
+    "num": "032",
+    "name": "Cacorochi",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Merciless / Poison Touch (H)",
+    "height": "1,5 m",
+    "weight": "42,5 kg",
+    "description": null,
+    "evolution": [
+      {
+        "num": "031",
+        "name": "Corochi",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "032",
+        "name": "Cacorochi",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/bug.png",
+      "images/pkmn-type/ground.png"
+    ]
+  },
+  {
+    "num": "033",
+    "name": "Budsly",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "033",
-        "name": "CACOROCHI",
-        "img": "images/pkmn-img/033.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",       
-        "category": "Super Roach Pokemon",
-        "ability": "Toxic Boost",
-        "height": "1,5m",
-        "weight": "65kg",
-        "pokemonTypes": "[types.bug, types.ground]"
-    },
-    {
+        "name": "Budsly",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "034",
-        "name": "BUDSLY",
-        "img": "images/pkmn-img/034.png",
-        "shiny": "images/pkmn-img-shiny/034_s.png",       
-        "category": "Bud Pokemon",
-        "ability": "Leaf Guard",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.grass]"
-    },
-    {
+        "name": "Trulywoodo",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "035",
-        "name": "TRULYWOODO",
-        "img": "images/pkmn-img/035.png",
-        "shiny": "images/pkmn-img-shiny/035_s.png",       
-        "category": "Gardner Pokemon",
-        "ability": "Green Thumb",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.grass]"
-    },
-    {
-        "num": "036",
-        "name": "TAGUARIN",
-        "img": "images/pkmn-img/036.png",
-        "shiny": "images/pkmn-img-shiny/036_s.png",       
-        "category": "Ocelot Pokemon",
-        "ability": "Run Away",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.fire]"
-    },
-    {
+        "name": "Evolução do Trulywoodo",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png"
+    ]
+  },
+  {
+    "num": "034",
+    "name": "Trulywoodo",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Mangabeira Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "033",
+        "name": "Budsly",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "034",
+        "name": "Trulywoodo",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "035",
+        "name": "Evolução do Trulywoodo",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png"
+    ]
+  },
+  {
+    "num": "035",
+    "name": "Evolução do Trulywoodo",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Mangabeira Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "033",
+        "name": "Budsly",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "034",
+        "name": "Trulywoodo",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "035",
+        "name": "Evolução do Trulywoodo",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png",
+      "images/pkmn-type/ground.png"
+    ]
+  },
+  {
+    "num": "036",
+    "name": "Taguarin",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/fire.png"
+    ]
+  },
+  {
+    "num": "037",
+    "name": "Kaypini",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Unaware (1) / Thick Fat (2) / Water Veil (H)",
+    "height": null,
+    "weight": null,
+    "description": "Passa o dia inteiro boiando em rios e lagoas, sem se preocupar com nada. Outros Pokémon costumam sentar em cima dela para descansar, e ela nem percebe. Dizem que quem abraça um Kaypini fica calmo por um dia inteiro.",
+    "evolution": [
+      {
         "num": "037",
-        "name": "SIRENBY",
-        "img": "images/pkmn-img/037.png",
-        "shiny": "images/pkmn-img-shiny/037_s.png",       
-        "category": "Manatee Pokemon",
-        "ability": "Sap Sipper",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water]"
-    },
-    {
+        "name": "Kaypini",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "038",
-        "name": "SIRENIA",
-        "img": "images/pkmn-img/038.png",
-        "shiny": "images/pkmn-img-shiny/038_s.png",       
-        "category": "Manatee Pokemon",
-        "ability": "Sap Sipper",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water, types.ice]"
-    },
-    {
-        "num": "039",
-        "name": "SMIRGATOR",
-        "img": "images/pkmn-img/039.png",
-        "shiny": "images/pkmn-img-shiny/039_s.png",       
-        "category": "Alligator Pokemon",
-        "ability": "Intimidate",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water, types.dark]"
-    },
-    {
-        "num": "040",
-        "name": "MANTYKE",
-        "img": "images/pkmn-img/040.png",
-        "shiny": "images/pkmn-img-shiny/040_s.png",       
-        "category": "Kite Pokemon",
-        "ability": "Swift Swim",
-        "height": "1m",
-        "weight": "65kg",
-        "pokemonTypes": "[types.water, types.flying]"
-    },
-    {
-        "num": "041",
-        "name": "MANTINE",
-        "img": "images/pkmn-img/041.png",
-        "shiny": "images/pkmn-img-shiny/041_s.png",       
-        "category": "Kite Pokemon",
-        "ability": "Swift Swim",
-        "height": "2,1m",
-        "weight": "220kg",
-        "pokemonTypes": "[types.water, types.flying]"
-    },
-    {
+        "name": "Kappyfae",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png"
+    ]
+  },
+  {
+    "num": "038",
+    "name": "Kappyfae",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Capivara Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": "Conhecidos por viver em calma a todo momento. Sua presença acalma Pokémon selvagens agressivos ao seu redor, e sua pelagem brilha levemente sob a luz da lua. Treinadores as procuram como companhia para aliviar o estresse.",
+    "evolution": [
+      {
+        "num": "037",
+        "name": "Kaypini",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "038",
+        "name": "Kappyfae",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png",
+      "images/pkmn-type/fairy.png"
+    ]
+  },
+  {
+    "num": "039",
+    "name": "Goomy",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "040",
+    "name": "Sliggoo (Hisui)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "041",
+    "name": "Goodra (Hisui)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "042",
+    "name": "Sirenby",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Peixe boi (Manatee) Pokémon",
+    "ability": "Sap Sipper (1) / Thick Fat (2) / Unaware (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "042",
-        "name": "MANKYTE",
-        "img": "images/pkmn-img/042.png",
-        "shiny": "images/pkmn-img-shiny/042_s.png",       
-        "category": "Kite Pokemon",
-        "ability": "Swift Swim",
-        "height": "5m",
-        "weight": "850kg",
-        "pokemonTypes": "[types.water, types.flying]"
-    },
-    {
+        "name": "Sirenby",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "043",
-        "name": "SHRIMBODY",
-        "img": "images/pkmn-img/043.png",
-        "shiny": "images/pkmn-img-shiny/043_s.png",       
-        "category": "Shrimp Pokemon",
-        "ability": "Weak Armor",
-        "height": "0,3",
-        "weight": "5kg",
-        "pokemonTypes": "[types.ground, types.water]"
-    },
-    {
-        "num": "044",
-        "name": "SHRIMRYU",
-        "img": "images/pkmn-img/044.png",
-        "shiny": "images/pkmn-img-shiny/044_s.png",       
-        "category": "Pitu Shrimp Pokemon",
-        "ability": "Shell Armor",
-        "height": "1,5m",
-        "weight": "50,3kg",
-        "pokemonTypes": "[types.dragon, types.water]"
-    },
-    {
-        "num": "045",
-        "name": "HORSEA",
-        "img": "images/pkmn-img/045.png",
-        "shiny": "images/pkmn-img-shiny/045_s.png",       
-        "category": "Dragon Pokemon",
-        "ability": "Swift Swim",
-        "height": "0,4m",
-        "weight": "8kg",
-        "pokemonTypes": "[types.dragon, types.water]"
-    },
-    {
-        "num": "046",
-        "name": "SEADRA",
-        "img": "images/pkmn-img/046.png",
-        "shiny": "images/pkmn-img-shiny/046_s.png",       
-        "category": "Dragon Pokemon",
-        "ability": "Swift Swim",
-        "height": "1,2m",
-        "weight": "25kg",
-        "pokemonTypes": "[types.dragon, types.water]"
-    },
-    {
+        "name": "Sirenia",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "043",
+    "name": "Sirenia",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Peixe boi (Manatee) Pokémon",
+    "ability": "Sap Sipper (1) / Thick Fat (2) / Unaware (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "042",
+        "name": "Sirenby",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "043",
+        "name": "Sirenia",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/ice.png"
+    ]
+  },
+  {
+    "num": "044",
+    "name": "Yakaré",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Alligator Pokémon",
+    "ability": "Intimidate (1) / Anger Point (2) / Sheer Force (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/dark.png"
+    ]
+  },
+  {
+    "num": "045",
+    "name": "Remoraid",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "046",
+    "name": "Octillery (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Octocannon Pokémon",
+    "ability": "Mega Launcher (1) / Sniper (2) / Moody (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/fire.png"
+    ]
+  },
+  {
+    "num": "047",
+    "name": "Mantyke",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Kite Pokémon",
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "047",
-        "name": "DRACEAN",
-        "img": "images/pkmn-img/047.png",
-        "shiny": "images/pkmn-img-shiny/047_s.png",       
-        "category": "Dragon Pokemon",
-        "ability": "Swift Swim",
-        "height": "2,3m",
-        "weight": "180kg",
-        "pokemonTypes": "[types.dragon, types.dark]"
-    },
-    {
+        "name": "Mantyke",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "048",
-        "name": "TAMARTLE",
-        "img": "images/pkmn-img/048.png",
-        "shiny": "images/pkmn-img-shiny/048_s.png",       
-        "category": "Turtle Pokemon",
-        "ability": "Sturdy",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water]"
-    },
-    {
+        "name": "Mantine",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "049",
-        "name": "COURAPAGOS",
-        "img": "images/pkmn-img/049.png",
-        "shiny": "images/pkmn-img-shiny/049_s.png",       
-        "category": "Hard Shell Pokemon",
-        "ability": "Sturdy",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.steel, types.water]"
-    },
-    {
+        "name": "Mankyte",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/flying.png"
+    ]
+  },
+  {
+    "num": "048",
+    "name": "Mantine",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Kite Pokémon",
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "047",
+        "name": "Mantyke",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "048",
+        "name": "Mantine",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "049",
+        "name": "Mankyte",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/flying.png"
+    ]
+  },
+  {
+    "num": "049",
+    "name": "Mankyte",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Kite Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "047",
+        "name": "Mantyke",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "048",
+        "name": "Mantine",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "049",
+        "name": "Mankyte",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/flying.png"
+    ]
+  },
+  {
+    "num": "050",
+    "name": "Shrimbudy",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Shrimp Pokémon",
+    "ability": "Weak Armor (1) / Shell Armor(2) / Rattled (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "050",
-        "name": "TENTACOOL",
-        "img": "images/pkmn-img/050.png",
-        "shiny": "images/pkmn-img-shiny/050_s.png",       
-        "category": "Jellyfish Pokemon",
-        "ability": "Poison Point",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.poison, types.electric]"
-    },
-    {
+        "name": "Shrimbudy",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "051",
-        "name": "TENTAOWAR",
-        "img": "images/pkmn-img/051.png",
-        "shiny": "images/pkmn-img-shiny/051_s.png",       
-        "category": "Jellyfish Pokemon",
-        "ability": "Poison Point",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.poison, types.electric]"
-    },
-    {
+        "name": "Shrimryu",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/ground.png",
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "051",
+    "name": "Shrimryu",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Pitu Lobster Pokémon",
+    "ability": "Weak Armor (1) / Shell Armor(2) / Mega Launcher (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "050",
+        "name": "Shrimbudy",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "051",
+        "name": "Shrimryu",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/dragon.png",
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "052",
+    "name": "Horsea",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Dragon Pokémon",
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "052",
-        "name": "ANKUSHAK",
-        "img": "images/pkmn-img/052.png",
-        "shiny": "images/pkmn-img-shiny/052_s.png",       
-        "category": "Ancor Pokemon",
-        "ability": "Strong Jaw",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water, types.steel]"
-    },
-    {
+        "name": "Horsea",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "053",
-        "name": "CUMBULLUS",
-        "img": "images/pkmn-img/053.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",       
-        "category": "Cloud Pokemon",
-        "ability": "Cloud Nine",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.fairy]"
-    },
-    {
+        "name": "Seadra (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "054",
-        "name": "NUVECIAN",
-        "img": "images/pkmn-img/054.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",       
-        "category": "Stormy Cloud Pokemon",
-        "ability": "Wind Power",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.fairy, types.electric]"
-    },
-    {
+        "name": "Dracean",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "053",
+    "name": "Seadra (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Dragon Pokémon",
+    "ability": "Swift Swim (1) / Poison Point (2) / Multiscale (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "052",
+        "name": "Horsea",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "053",
+        "name": "Seadra (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "054",
+        "name": "Dracean",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/dragon.png",
+      "images/pkmn-type/poison.png"
+    ]
+  },
+  {
+    "num": "054",
+    "name": "Dracean",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Dragon Pokémon",
+    "ability": "Swift Swim (1) / Poison Touch (2) / Multiscale (H",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "052",
+        "name": "Horsea",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "053",
+        "name": "Seadra (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "054",
+        "name": "Dracean",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/dragon.png",
+      "images/pkmn-type/poison.png"
+    ]
+  },
+  {
+    "num": "055",
+    "name": "Tamaruga",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Turtle",
+    "ability": "Sturdy (1) / Shell Armor (2) / Filter (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "055",
-        "name": "STRATERIM",
-        "img": "images/pkmn-img/055.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",       
-        "category": "Sunny Cloud Pokemon",
-        "ability": "Wind Power",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.fairy, types.fire]"
-    },
-    {
+        "name": "Tamaruga",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "056",
-        "name": "EEVEE",
-        "img": "images/pkmn-img/056.png",
-        "shiny": "images/pkmn-img-shiny/056_s.png",       
-        "category": "Evolution Pokemon",
-        "ability": "Run Away",
-        "height": "0,4m",
-        "weight": "6,5kg",
-        "pokemonTypes": "[types.normal]"
-    },
-    {
+        "name": "Courapagos",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "056",
+    "name": "Courapagos",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Hard Shell Pokémon",
+    "ability": "Sturdy (1) / Shell Armor (2) / Filter (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "055",
+        "name": "Tamaruga",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "056",
+        "name": "Courapagos",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/steel.png",
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "057",
+    "name": "Tentacool (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Jellyfish Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "057",
-        "name": "ACEREON",
-        "img": "images/pkmn-img/057.png",
-        "shiny": "images/pkmn-img-shiny/057_s.png",       
-        "category": "Armor Pokemon",
-        "ability": "Battle Armor",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.steel]"
-    },
-    {
+        "name": "Tentacool (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "058",
-        "name": "SPECTREON",
-        "img": "images/pkmn-img/058.png",
-        "shiny": "images/pkmn-img-shiny/058_s.png",
-        "category": "Melancolic Pokemon",
-        "ability": "Insomnia",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.ghost]"
-    },
-    {
-        "num": "059",
-        "name": "DRACAREON",
-        "img": "images/pkmn-img/059.png",
-        "shiny": "images/pkmn-img-shiny/059_s.png",
-        "category": "Scally Pokemon",
-        "ability": "Shed Skin",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.dragon]"
-    },
-    {
-        "num": "060",
-        "name": "OMYNEON",
-        "img": "images/pkmn-img/060.png",
-        "shiny": "images/pkmn-img-shiny/060_s.png",
-        "category": "Miracle Pokemon",
-        "ability": "Adaptability",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.normal]"
-    },
-    {
-        "num": "061",
-        "name": "MURIMIZU",
-        "img": "images/pkmn-img/061.png",
-        "shiny": "images/pkmn-img-shiny/061_s.png",
-        "category": "Vessel Pokemon",
-        "ability": "Water Veil",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water]"
-    },
-    {
-        "num": "062",
-        "name": "MIZUCLAY",
-        "img": "images/pkmn-img/062.png",
-        "shiny": "images/pkmn-img-shiny/062_s.png",
-        "category": "Vessel Pokemon",
-        "ability": "Water Absorb",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water]"
-    },
-    {
-        "num": "063",
-        "name": "AZURILL",
-        "img": "images/pkmn-img/063.png",
-        "shiny": "images/pkmn-img-shiny/063_s.png",
-        "category": "Polka Dot Pokemon",
-        "ability": "Thick Fat",
-        "height": "0,2m",
-        "weight": "2kg",
-        "pokemonTypes": "[types.normal, types.fairy]"
-    },
-    {
-        "num": "064",
-        "name": "MARILL",
-        "img": "images/pkmn-img/064.png",
-        "shiny": "images/pkmn-img-shiny/064_s.png",
-        "category": "Punching Pokemon",
-        "ability": "Iron Fist",
-        "height": "0,6m",
-        "weight": "10kg",
-        "pokemonTypes": "[types.fighting, types.fairy]"
-    },
-    {
+        "name": "Karakruel",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png",
+      "images/pkmn-type/electric.png"
+    ]
+  },
+  {
+    "num": "058",
+    "name": "Karakruel",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Jellyfish Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "057",
+        "name": "Tentacool (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "058",
+        "name": "Karakruel",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png",
+      "images/pkmn-type/electric.png"
+    ]
+  },
+  {
+    "num": "059",
+    "name": "Goldeen (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Lionfish Pokémon",
+    "ability": "Intimidate (1) / Poison Point (2) / Merciless (H)",
+    "height": "0,6 m",
+    "weight": "15,0 kg",
+    "description": "Apesar de não ser nativa de Serigy, essa variante de Goldeen, solta por criadores de aquários, se adaptou bem aos mares tropicais da região. Suas barbatanas já carregam veneno, tem temperado mais irritativo que a variante já conhecida, como de uma criança birrenta.",
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png",
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "060",
+    "name": "Lyemperor",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Lionfish Pokémon",
+    "ability": "Intimidate (1) / Poison Point (2) / Merciless (H)",
+    "height": "1,3 m",
+    "weight": "38,0 kg",
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png",
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "061",
+    "name": "Ankushak",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Ancor Pokémon",
+    "ability": "Strong Jaw (1) / T (2) / Magic Bounce (H)",
+    "height": "2,40 m",
+    "weight": "310,0 kg",
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/steel.png"
+    ]
+  },
+  {
+    "num": "062",
+    "name": "Soutalma",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Mourning Pokémon",
+    "ability": "Cursed Body (1) / Water Veil (2) / Perish Body (H)",
+    "height": "1,80 m",
+    "weight": "22,0 kg",
+    "description": "Pode ser visto à noite nas águas rasas das praias na costa da região, seu grito parece lamentar as almas daqueles que morreram no mar e foram levados até a praia. Seu olhar traz um calafrio como de uma corrente marinha gelada.",
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/ghost.png",
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "063",
+    "name": "Sangygast",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "064",
+    "name": "Palossand",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "065",
+    "name": "Cumbullus",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Cloud Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "065",
-        "name": "PINKURILL",
-        "img": "images/pkmn-img/065.png",
-        "shiny": "images/pkmn-img-shiny/065_s.png",
-        "category": "Punching Pokemon",
-        "ability": "Iron Fist",
-        "height": "1m",
-        "weight": "35kg",
-        "pokemonTypes": "[types.fighting, types.fairy]"
-    },
-    {
+        "name": "Cumbullus",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "066",
-        "name": "BRIEBBLE",
-        "img": "images/pkmn-img/066.png",
-        "shiny": "images/pkmn-img-shiny/066_s.png",
-        "category": "Pebble Pokemon",
-        "ability": "Sturdy",
-        "height": "0,3m",
-        "weight": "3kg",
-        "pokemonTypes": "[types.rock]"
-    },
-    {
+        "name": "Nuvecian",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "067",
-        "name": "ITABRITTA",
-        "img": "images/pkmn-img/067.png",
-        "shiny": "images/pkmn-img-shiny/067_s.png",
-        "category": "Rock Pokemon",
-        "ability": "Sturdy",
-        "height": "0,6m",
-        "weight": "7kg",
-        "pokemonTypes": "[types.rock]"
-    },
-    {
-        "num": "068",
-        "name": "PAVEGMENT",
-        "img": "images/pkmn-img/068.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Street Rock Pokemon",
-        "ability": "Sturdy",
-        "height": "1,3m",
-        "weight": "65kg",
-        "pokemonTypes": "[types.rock, types.poison]"
-    },
-    {
+        "name": "Sollaris",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fairy.png"
+    ]
+  },
+  {
+    "num": "066",
+    "name": "Nuvecian",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Stormy Cloud Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "065",
+        "name": "Cumbullus",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "066",
+        "name": "Nuvecian",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "067",
+        "name": "Sollaris",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fairy.png",
+      "images/pkmn-type/electric.png"
+    ]
+  },
+  {
+    "num": "067",
+    "name": "Sollaris",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Sunny Cloud Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "065",
+        "name": "Cumbullus",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "066",
+        "name": "Nuvecian",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "067",
+        "name": "Sollaris",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fairy.png",
+      "images/pkmn-type/fire.png"
+    ]
+  },
+  {
+    "num": "068",
+    "name": "Rotom",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "069",
+    "name": "Murimizu",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Vessel Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "069",
-        "name": "DRIFLOON",
-        "img": "images/pkmn-img/069.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Ballon Pokemon",
-        "ability": "Flare Boost",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.ghost, types.fire]"
-    },
-    {
+        "name": "Murimizu",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "070",
-        "name": "DRIFBLIM",
-        "img": "images/pkmn-img/070.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Ballon Pokemon",
-        "ability": "Flare Boost",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.ghost, types.fire]"
-    },
-    {
+        "name": "Mizuclay",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "070",
+    "name": "Mizuclay",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Elemental Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "069",
+        "name": "Murimizu",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "070",
+        "name": "Mizuclay",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "071",
+    "name": "Babritta",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Pebble Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "071",
-        "name": "ERIRÉ",
-        "img": "images/pkmn-img/071.png",
-        "shiny": "images/pkmn-img-shiny/071_s.png",
-        "category": "Entity Pokemon",
-        "ability": "Anticipation",
-        "height": "0,3m",
-        "weight": "2kg",
-        "pokemonTypes": "[types.psychic]"
-    },
-    {
+        "name": "Babritta",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "072",
-        "name": "ERIXÁ",
-        "img": "images/pkmn-img/072.png",
-        "shiny": "images/pkmn-img-shiny/072_s.png",
-        "category": "Entity Pokemon",
-        "ability": "Anticipation",
-        "height": "0,7m",
-        "weight": "10kg",
-        "pokemonTypes": "[types.psychic]"
-    },
-    {
+        "name": "Paralellita",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "073",
-        "name": "OXIRÁ",
-        "img": "images/pkmn-img/073.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Entity Pokemon",
-        "ability": "Justified",
-        "height": "1,5m",
-        "weight": "65kg",
-        "pokemonTypes": "[types.psychic, types.fighting]"
-    },
-    {
+        "name": "Pavegment",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/rock.png"
+    ]
+  },
+  {
+    "num": "072",
+    "name": "Paralellita",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Street Rock Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "071",
+        "name": "Babritta",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "072",
+        "name": "Paralellita",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "073",
+        "name": "Pavegment",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/rock.png"
+    ]
+  },
+  {
+    "num": "073",
+    "name": "Pavegment",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Street Rock Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "071",
+        "name": "Babritta",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "072",
+        "name": "Paralellita",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "073",
+        "name": "Pavegment",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/rock.png",
+      "images/pkmn-type/poison.png"
+    ]
+  },
+  {
+    "num": "074",
+    "name": "Drifloon (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Ballon Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "074",
-        "name": "ROSAGARTA",
-        "img": "images/pkmn-img/074.png",
-        "shiny": "images/pkmn-img-shiny/074_s.png",
-        "category": "Larva Pokemon",
-        "ability": "Shed Skin",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.bug]"
-    },
-    {
+        "name": "Drifloon (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "075",
-        "name": "HESALYDA",
-        "img": "images/pkmn-img/075.png",
-        "shiny": "images/pkmn-img-shiny/075_s.png",
-        "category": "Chrysalis Pokemon",
-        "ability": "Shed Skin",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.bug]"
-    },
-    {
+        "name": "Drifblim (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/ghost.png",
+      "images/pkmn-type/fire.png"
+    ]
+  },
+  {
+    "num": "075",
+    "name": "Drifblim (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "images/pkmn-img/placeholder.png",
+    "category": "Ballon Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "074",
+        "name": "Drifloon (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "075",
+        "name": "Drifblim (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/ghost.png",
+      "images/pkmn-type/fire.png"
+    ],
+    "altFormShiny": "images/pkmn-img/placeholder.png",
+    "forms": [
+      {
+        "id": "alternate",
+        "label": "Burst Form",
+        "name": "Drifblim (Regional) Burst Form",
+        "category": "Ballon Pokémon",
+        "ability": null,
+        "height": null,
+        "weight": null,
+        "description": null,
+        "pokemonTypes": [
+          "images/pkmn-type/ghost.png",
+          "images/pkmn-type/fire.png"
+        ]
+      }
+    ]
+  },
+  {
+    "num": "076",
+    "name": "Eevee (Partner)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Adaptability (1) / Run Away (2) / Anticipation (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "076",
-        "name": "FLUTTYROSA",
-        "img": "images/pkmn-img/076.png",
-        "shiny": "images/pkmn-img-shiny/076_s.png",
-        "category": "Mariposa Pokemon",
-        "ability": "Dazzling",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.bug, types.psychic]"
-    },
-    {
+        "name": "Eevee (Partner)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "077",
-        "name": "GYMNER",
-        "img": "images/pkmn-img/077.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Flower Seed Pokemon",
-        "ability": "Cute Charm",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.grass]"
-    },
-    {
+        "name": "Minnereon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "078",
-        "name": "GYMMERINA",
-        "img": "images/pkmn-img/078.png",
-        "shiny": "images/pkmn-img-shiny/078_s.png",
-        "category": "Flower Pokemon",
-        "ability": "Flower Veil",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.grass, types.fairy]"
-    },
-    {
+        "name": "Spectreon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "079",
-        "name": "CACTTARU",
-        "img": "images/pkmn-img/079.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Fruit Pokemon",
-        "ability": "Iron Barbs",
-        "height": "0,3m",
-        "weight": "1,5kg",
-        "pokemonTypes": "[types.grass]"
-    },
-    {
+        "name": "Dracareon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "080",
-        "name": "MANKATTARU",
-        "img": "images/pkmn-img/080.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Cactus Pokemon",
-        "ability": "Iron Barbs",
-        "height": "0,6m",
-        "weight": "15kg",
-        "pokemonTypes": "[types.grass, types.psychic]"
-    },
-    {
+        "name": "Omyneon",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": []
+  },
+  {
+    "num": "077",
+    "name": "Minnereon",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Solid Rock / Sturdy (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "076",
+        "name": "Eevee (Partner)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "077",
+        "name": "Minnereon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "078",
+        "name": "Spectreon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "079",
+        "name": "Dracareon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "080",
+        "name": "Omyneon",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/rock.png"
+    ]
+  },
+  {
+    "num": "078",
+    "name": "Spectreon",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Insomnia / Cursed Body (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "076",
+        "name": "Eevee (Partner)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "077",
+        "name": "Minnereon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "078",
+        "name": "Spectreon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "079",
+        "name": "Dracareon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "080",
+        "name": "Omyneon",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/ghost.png"
+    ]
+  },
+  {
+    "num": "079",
+    "name": "Dracareon",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Shed Skin / Multiscale (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "076",
+        "name": "Eevee (Partner)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "077",
+        "name": "Minnereon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "078",
+        "name": "Spectreon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "079",
+        "name": "Dracareon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "080",
+        "name": "Omyneon",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/dragon.png"
+    ]
+  },
+  {
+    "num": "080",
+    "name": "Omyneon",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Adaptability / Stellar Aura (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "076",
+        "name": "Eevee (Partner)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "077",
+        "name": "Minnereon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "078",
+        "name": "Spectreon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "079",
+        "name": "Dracareon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "080",
+        "name": "Omyneon",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png"
+    ]
+  },
+  {
+    "num": "081",
+    "name": "Azurill",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Polka Dot",
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "081",
-        "name": "SCYTHER",
-        "img": "images/pkmn-img/081.png",
-        "shiny": "images/pkmn-img-shiny/081_s.png",
-        "category": "Mantis Pokemon",
-        "ability": "Battle Armor",
-        "height": "1,5m",
-        "weight": "56kg",
-        "pokemonTypes": "[types.bug, types.dragon]"
-    },
-    {
+        "name": "Azurill",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "082",
-        "name": "DRAKANTIS",
-        "img": "images/pkmn-img/082.png",
-        "shiny": "images/pkmn-img-shiny/082_s.png",
-        "category": "Draconic Pokemon",
-        "ability": "Battle Armor",
-        "height": "1,75m",
-        "weight": "87,5kg",
-        "pokemonTypes": "[types.bug, types.dragon]"
-    },
-    {
+        "name": "Marill (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "083",
-        "name": "CALFLING",
-        "img": "images/pkmn-img/083.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Calf Pokemon",
-        "ability": "Thick Fat",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.normal]"
-    },
-    {
-        "num": "084",
-        "name": "MILTANK",
-        "img": "images/pkmn-img/084.png",
-        "shiny": "images/pkmn-img-shiny/084_s.png",
-        "category": "Milk Cow Pokemon",
-        "ability": "Thick Fat",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.normal, types.ground]"
-    },
-    {
-        "num": "085",
-        "name": "TAURUS",
-        "img": "images/pkmn-img/085.png",
-        "shiny": "images/pkmn-img-shiny/085_s.png",
-        "category": "Farm Bull Pokemon",
-        "ability": "Cud Chew",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.normal, types.ground]"
-    },
-    {
-        "num": "086",
-        "name": "NELLAUROS",
-        "img": "images/pkmn-img/086.png",
-        "shiny": "images/pkmn-img-shiny/086_s.png",
-        "category": "Rodeo Bull Pokemon",
-        "ability": "Cud Chew",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.fighting, types.ground]"
-    },
-    {
-        "num": "087",
-        "name": "DEFAULT",
-        "img": "images/pkmn-img/087.png",
-        "shiny": "images/pkmn-img-shiny/087_s.png",
-        "category": "Apparition Pokemon",
-        "ability": "Night Veil",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.ghost, types.water]"
-    },
-    {
-        "num": "088",
-        "name": "OWSCURUS",
-        "img": "images/pkmn-img/088.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Apparition Pokemon",
-        "ability": "Night Veil",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.ghost, types.flying]"
-    },
-    {
-        "num": "089",
-        "name": "SKARRANKA",
-        "img": "images/pkmn-img/089.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Apparition Pokemon",
-        "ability": "Night Veil",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.ghost, types.dark]"
-    },
-    {
+        "name": "Pinkurill",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png",
+      "images/pkmn-type/fairy.png"
+    ]
+  },
+  {
+    "num": "082",
+    "name": "Marill (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "081",
+        "name": "Azurill",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "082",
+        "name": "Marill (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "083",
+        "name": "Pinkurill",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fighting.png",
+      "images/pkmn-type/fairy.png"
+    ]
+  },
+  {
+    "num": "083",
+    "name": "Pinkurill",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "081",
+        "name": "Azurill",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "082",
+        "name": "Marill (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "083",
+        "name": "Pinkurill",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fighting.png",
+      "images/pkmn-type/fairy.png"
+    ]
+  },
+  {
+    "num": "084",
+    "name": "Snubbull",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "085",
+    "name": "Granbull",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "086",
+    "name": "Tyrogue",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "087",
+    "name": "Hitmonlee",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "088",
+    "name": "Hitmonchan",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "089",
+    "name": "Hitmontop",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "090",
+    "name": "Eriré",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Entity Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "090",
-        "name": "DEFAULT",
-        "img": "images/pkmn-img/placeholder.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Default",
-        "ability": "Default",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.normal]"
-    },
-    {
+        "name": "Eriré",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "091",
-        "name": "LARVITAR",
-        "img": "images/pkmn-img/091.png",
-        "shiny": "images/pkmn-img-shiny/091_s.png",
-        "category": "Rough Skin Pokemon",
-        "ability": "Rough Skin",
-        "height": "0,7m",
-        "weight": "72kg",
-        "pokemonTypes": "[types.dark, types.ground]"
-    },
-    {
+        "name": "Erixá",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "092",
-        "name": "CHRISALYTAR",
-        "img": "images/pkmn-img/092.png",
-        "shiny": "images/pkmn-img-shiny/092_s.png",
-        "category": "Chrysalis Pokemon",
-        "ability": "Rough Skin",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.dark, types.ground]"
-    },
-    {
+        "name": "Oxirá",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "091",
+    "name": "Erixá",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Entity Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "090",
+        "name": "Eriré",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "091",
+        "name": "Erixá",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "092",
+        "name": "Oxirá",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "092",
+    "name": "Oxirá",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Entity Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "090",
+        "name": "Eriré",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "091",
+        "name": "Erixá",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "092",
+        "name": "Oxirá",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/psychic.png",
+      "images/pkmn-type/fighting.png"
+    ]
+  },
+  {
+    "num": "093",
+    "name": "Psyrpent",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "White Snake",
+    "ability": "Wonder Skin / Marvel Scale (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "093",
-        "name": "INDOMITAR",
-        "img": "images/pkmn-img/093.png",
-        "shiny": "images/pkmn-img-shiny/093_s.png",
-        "category": "Indominable Pokemon",
-        "ability": "Rough Skin",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.dark, types.poison]"
-    },
-    {
+        "name": "Psyrpent",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "094",
-        "name": "TEIURIN",
-        "img": "images/pkmn-img/094.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Lizard Pokemon",
-        "ability": "Intimidate",
-        "height": "0,6m",
-        "weight": "8kg",
-        "pokemonTypes": "[types.dragon]"
-    },
-    {
+        "name": "Especobra",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "094",
+    "name": "Especobra",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Rainbow Snake Pokémon",
+    "ability": "Wonder Skin / Shed Skin (2) /Marvel Scale (H)",
+    "height": null,
+    "weight": null,
+    "description": "De olhos sempre fechados, Especobra enxerga além do tempo, vendo passado, presente e futuro simultaneamente através de seus poderes psíquicos. Consegue enxergar o destino traçado em cores, com suas escamas iridescentes refletindo o caminho que cada ser vivo vai seguir.",
+    "evolution": [
+      {
+        "num": "093",
+        "name": "Psyrpent",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "094",
+        "name": "Especobra",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "095",
+    "name": "Rosagarta",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Larva Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "095",
-        "name": "TEIRUDON",
-        "img": "images/pkmn-img/095.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Lizard Pokemon",
-        "ability": "Intimidate",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.dragon]"
-    },
-    {
+        "name": "Rosagarta",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "096",
-        "name": "KALARUDON",
-        "img": "images/pkmn-img/096.png",
-        "shiny": "images/pkmn-img-shiny/096_s.png",
-        "category": "Lizard Pokemon",
-        "ability": "Intimidate",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.dragon]"
-    },
-    {
+        "name": "Hesalyda",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "097",
-        "name": "BAGSLITE",
-        "img": "images/pkmn-img/097.png",
-        "shiny": "images/pkmn-img-shiny/097_s.png",
-        "category": "Icebag Pokemon",
-        "ability": "Ice Body",
-        "height": "0,35m",
-        "weight": "2,5kg",
-        "pokemonTypes": "[types.ice]"
-    },
-    {
-        "num": "098",
-        "name": "POPSILLITE",
-        "img": "images/pkmn-img/098.png",
-        "shiny": "images/pkmn-img-shiny/098_s.png",
-        "category": "Iceplate Pokemon",
-        "ability": "Ice Body",
-        "height": "0,6m",
-        "weight": "12kg",
-        "pokemonTypes": "[types.ice]"
-    },
-    {
-        "num": "099",
-        "name": "POPSPLATE",
-        "img": "images/pkmn-img/099.png",
-        "shiny": "images/pkmn-img-shiny/099_s.png",
-        "category": "Iceplate Pokemon",
-        "ability": "Ice Body",
-        "height": "1,5m",
-        "weight": "62kg",
-        "pokemonTypes": "[types.ice]"
-    },
-    {
-        "num": "100",
-        "name": "MUNCHLAX",
-        "img": "images/pkmn-img/100.png",
-        "shiny": "images/pkmn-img-shiny/100_s.png",
-        "category": "Snowcave Pokemon",
-        "ability": "Snow Cloak",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.ice]"
-    },
-    {
+        "name": "Fluttyrosa",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/bug.png"
+    ]
+  },
+  {
+    "num": "096",
+    "name": "Hesalyda",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Chrysalis Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "095",
+        "name": "Rosagarta",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "096",
+        "name": "Hesalyda",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "097",
+        "name": "Fluttyrosa",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/bug.png",
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "097",
+    "name": "Fluttyrosa",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Mariposa Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "095",
+        "name": "Rosagarta",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "096",
+        "name": "Hesalyda",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "097",
+        "name": "Fluttyrosa",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/bug.png",
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "098",
+    "name": "Ave dragão",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/flying.png",
+      "images/pkmn-type/dragon.png"
+    ]
+  },
+  {
+    "num": "099",
+    "name": "Larva bicho da seda / larva abelha",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Larva Pokémon",
+    "ability": "Rough Skin (1) / Dry Skin (2) / Flame Body (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/bug.png"
+    ]
+  },
+  {
+    "num": "100",
+    "name": "Cottonbee",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Bicho da Seda / Abelha / Algodão",
+    "ability": "Rough Skin (1) / Dry Skin (2) / Flame Body (H)",
+    "height": null,
+    "weight": null,
+    "description": "Apesar de ser solitário com outros de sua espécie, geralmente vive próximos à grupos de Prettyflora e Fleurllet, onde tem um papel importante com seu ciclo evolutivo.",
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/bug.png",
+      "images/pkmn-type/fairy.png"
+    ]
+  },
+  {
+    "num": "101",
+    "name": "Prettyflora",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Flower Seed Pokémon",
+    "ability": "Cute Charm (1) / Aroma Veil (2) / Flower Veil (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "101",
-        "name": "SNORLAX",
-        "img": "images/pkmn-img/101.png",
-        "shiny": "images/pkmn-img-shiny/101_s.png",
-        "category": "Snowcave Pokemon",
-        "ability": "Snow Cloak",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.ice, types.ghost]"
-    },
-    { 
+        "name": "Prettyflora",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "102",
-        "name": "MAGIKING",
-        "img": "images/pkmn-img/102.png",
-        "shiny": "images/pkmn-img-shiny/102_s.png",
-        "category": "Ancestor Pokemon",
-        "ability": "Multiscale",
-        "height": "1,53",
-        "weight": "20,4kg",
-        "pokemonTypes": "[types.water, types.fighting]"
-    },
-    {
+        "name": "Fleutterina",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png"
+    ]
+  },
+  {
+    "num": "102",
+    "name": "Fleutterina",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Common Wild flower",
+    "ability": "Flower Gift (1) / Aroma Veil (2) / Flower Veil (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "101",
+        "name": "Prettyflora",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "102",
+        "name": "Fleutterina",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png",
+      "images/pkmn-type/fairy.png"
+    ]
+  },
+  {
+    "num": "103",
+    "name": "Cacttaru",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Fruit Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "103",
-        "name": "DEFAULT",
-        "img": "images/pkmn-img/103.png",
-        "shiny": "images/pkmn-img-shiny/103_s.png",
-        "category": "Stray Dog Pokemon",
-        "ability": "Eternal Soul",
-        "height": "0,8m",
-        "weight": "35kg",
-        "pokemonTypes": "[types.dark]"
-    },
-    {
+        "name": "Cacttaru",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "104",
-        "name": "DEFAULT",
-        "img": "images/pkmn-img/104.png",
-        "shiny": "images/pkmn-img-shiny/104_s.png",
-        "category": "Stray Cat Pokemon",
-        "ability": "Eternal Soul",
-        "height": "0,5m",
-        "weight": "45kg",
-        "pokemonTypes": "[types.psychic]"
-    },
-    {
-        "num": "105",
-        "name": "GRASSIBEX",
-        "img": "images/pkmn-img/105.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Abundance Pokemon",
-        "ability": "Evergreen",
-        "height": "3m",
-        "weight": "200kg",
-        "pokemonTypes": "[types.grass, types.water]"
-    },
-    {
-        "num": "106",
-        "name": "PHANTERRION",
-        "img": "images/pkmn-img/106.png",
-        "shiny": "images/pkmn-img-shiny/placeholder.png",
-        "category": "Drought Pokemon",
-        "ability": "Desolation",
-        "height": "3,3m",
-        "weight": "275kg",
-        "pokemonTypes": "[types.fire, types.ground]"
-    },
-    {
+        "name": "Mancacttaru",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png"
+    ]
+  },
+  {
+    "num": "104",
+    "name": "Mancacttaru",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Cactus Flower Pokémon",
+    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "103",
+        "name": "Cacttaru",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "104",
+        "name": "Mancacttaru",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png",
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "105",
+    "name": "Bramblin",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "106",
+    "name": "Brambleghast",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "107",
+    "name": "Foliggarto",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Leaf Lizard Pokémon",
+    "ability": "Rough Skin (1) / Dry Skin (2) / Shed Skin (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
         "num": "107",
-        "name": "WYSFLAMY",
-        "img": "images/pkmn-img/107.png",
-        "shiny": "images/pkmn-img-shiny/107_s.png",
-        "category": "Wisp Pokemon",
-        "ability": "Soul Fuel",
-        "height": "0,4m",
-        "weight": "0,1kg",
-        "pokemonTypes": "[types.fire, types.fairy]"
-    },
-    {
+        "name": "Foliggarto",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
         "num": "108",
-        "name": "TURAIGUA",
-        "img": "images/pkmn-img/108.png",
-        "shiny": "images/pkmn-img-shiny/108_s.png",
-        "category": "Thunder Pokemon",
-        "ability": "Lighting Rod",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.electric]"
-    },
-    {
-        "num": "109",
-        "name": "TAENTÃ",
-        "img": "images/pkmn-img/109.png",
-        "shiny": "images/pkmn-img-shiny/109_s.png",
-        "category": "Flame Pokemon",
-        "ability": "Flash Fire",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.fire]"
-    },
-    {
-        "num": 110,
-        "name": "YOBIUNE",
-        "img": "images/pkmn-img/110.png",
-        "shiny": "images/pkmn-img-shiny/110_s.png",
-        "category": "River Pokemon",
-        "ability": "Storm Drain",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water]"
-    },
-    {
-        "num": 111,
-        "name": "DEFAULT",
-        "img": "images/pkmn-img/111.png",
-        "shiny": "images/pkmn-img-shiny/111_s.png",
-        "category": "Default",
-        "ability": "Planetary Body",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.water, types.psychic]"
-    },
-    {
-        "num": 112,
-        "name": "DEFAULT",
-        "img": "images/pkmn-img/112.png",
-        "shiny": "images/pkmn-img-shiny/112_s.png",
-        "category": "Default",
-        "ability": "Planetary Body",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.grass, types.psychic]"
-    },
-    {
-        "num": 113,
-        "name": "DEFAULT",
-        "img": "images/pkmn-img/113.png",
-        "shiny": "images/pkmn-img-shiny/113_s.png",
-        "category": "Default",
-        "ability": "Planetary Body",
-        "height": "Default",
-        "weight": "Default",
-        "pokemonTypes": "[types.ground, types.psychic]"
-    }
+        "name": "Lagarto do sertão",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png"
+    ]
+  },
+  {
+    "num": "108",
+    "name": "Lagarto do sertão",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Arid Lizard Pokémon",
+    "ability": "Rough Skin (1) / Dry Skin (2) / Flame Body (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "107",
+        "name": "Foliggarto",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "108",
+        "name": "Lagarto do sertão",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fire.png",
+      "images/pkmn-type/grass.png"
+    ]
+  },
+  {
+    "num": "109",
+    "name": "Slugma",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "110",
+    "name": "Magcargo",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "111",
+    "name": "Scyther (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Mantis Pokémon",
+    "ability": "Merciless / Poison Touch (H)",
+    "height": "1,5 m",
+    "weight": "42,5 kg",
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/bug.png",
+      "images/pkmn-type/dragon.png"
+    ]
+  },
+  {
+    "num": "112",
+    "name": "Drakantis",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Maw Pokémon",
+    "ability": "Rough Skin (1) / Dry Skin (2) / Flame Body (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/bug.png",
+      "images/pkmn-type/dragon.png"
+    ]
+  },
+  {
+    "num": "113",
+    "name": "Mirinduá",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Anteater Pokémon",
+    "ability": "Gluttony (1) / Tough Claws (2) / Toxic Boost (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "113",
+        "name": "Mirinduá",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "114",
+        "name": "Tamadunya",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fighting.png",
+      "images/pkmn-type/ground.png"
+    ]
+  },
+  {
+    "num": "114",
+    "name": "Tamadunya",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Anteater Pokémon",
+    "ability": "Gluttony (1) / Tough Claws (2) / Toxic Boost (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "113",
+        "name": "Mirinduá",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "114",
+        "name": "Tamadunya",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fighting.png",
+      "images/pkmn-type/ground.png"
+    ]
+  },
+  {
+    "num": "115",
+    "name": "Lickitung (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Toxic Lick Pokémon",
+    "ability": "Poison Touch (1) / Shed Skin (2) / Corrosion (H)",
+    "height": "1,2 m",
+    "weight": "65,5 kg",
+    "description": "A língua deste Lickitung secreta uma substância tóxica. Em Serigy, ele desenvolveu uma peçonha para caçar em regiões áridas, onde presas são escassas e não se pode deixar uma oportunidade escapar.",
+    "evolution": [
+      {
+        "num": "115",
+        "name": "Lickitung (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "116",
+        "name": "Teguatung",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png"
+    ]
+  },
+  {
+    "num": "116",
+    "name": "Teguatung",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Toxic Lick Pokémon",
+    "ability": "Poison Touch (1) / Shed Skin (2) / Corrosion (H)",
+    "height": "1,5 m",
+    "weight": "140,0 kg",
+    "description": "Secreta veneno por sua língua através de suas lambidas, porém sua pele também apresenta as mesmas toxinas.Quando está em época de troca de pele para se livrar de ferimentos evita se expor, devido a fragilidade de sua outrora densa pele.",
+    "evolution": [
+      {
+        "num": "115",
+        "name": "Lickitung (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "116",
+        "name": "Teguatung",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/poison.png",
+      "images/pkmn-type/dragon.png"
+    ]
+  },
+  {
+    "num": "117",
+    "name": "Calfling",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Calf Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "117",
+        "name": "Calfling",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "118",
+        "name": "Miltank (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "119",
+        "name": "Tauros (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "120",
+        "name": "Nellauros",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png"
+    ]
+  },
+  {
+    "num": "118",
+    "name": "Miltank (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Milk Cow Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "117",
+        "name": "Calfling",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "118",
+        "name": "Miltank (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "119",
+        "name": "Tauros (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "120",
+        "name": "Nellauros",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png",
+      "images/pkmn-type/ground.png"
+    ]
+  },
+  {
+    "num": "119",
+    "name": "Tauros (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Farm Bull Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "117",
+        "name": "Calfling",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "118",
+        "name": "Miltank (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "119",
+        "name": "Tauros (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "120",
+        "name": "Nellauros",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png",
+      "images/pkmn-type/ground.png"
+    ]
+  },
+  {
+    "num": "120",
+    "name": "Nellauros",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Rodeo Bull Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "117",
+        "name": "Calfling",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "118",
+        "name": "Miltank (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "119",
+        "name": "Tauros (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "120",
+        "name": "Nellauros",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fighting.png",
+      "images/pkmn-type/ground.png"
+    ]
+  },
+  {
+    "num": "121",
+    "name": "Mudbray",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "122",
+    "name": "Mudsdale",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "123",
+    "name": "Lechonk",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "124",
+    "name": "Oinkologne (Macho)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "images/pkmn-img/placeholder.png",
+    "category": null,
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [],
+    "altFormShiny": "images/pkmn-img/placeholder.png",
+    "forms": [
+      {
+        "id": "alternate",
+        "label": "Fêmea",
+        "name": "Oinkologne (Fêmea)",
+        "category": null,
+        "ability": null,
+        "height": null,
+        "weight": null,
+        "description": null,
+        "pokemonTypes": []
+      }
+    ]
+  },
+  {
+    "num": "125",
+    "name": "Hogghonk",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": []
+  },
+  {
+    "num": "126",
+    "name": "Omiguara",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Apparition Pokémon",
+    "ability": "Night Veil",
+    "height": "1,90 m",
+    "weight": "35,0 kg",
+    "description": "Dizem que pescadores que veem Omiguara no meio do rio em Serigy nunca mais voltam para contar. Ele é o guardião das águas profundas de Serigy, e sua presença faz o rio ficar parado, como se o tempo tivesse se afogado junto.",
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/ghost.png",
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "127",
+    "name": "Owscurus",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Apparition Pokémon",
+    "ability": "Night Veil",
+    "height": "2,10 m",
+    "weight": "25,0 kg",
+    "description": "Habita sozinho o topo da montanha mais alta de Serigy. Se nutre da própria noite e do medo da morte que seu grito espalha, mesmo a quilômetros de distância, anunciando que uma morte está próxima.",
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/ghost.png",
+      "images/pkmn-type/flying.png"
+    ]
+  },
+  {
+    "num": "128",
+    "name": "Skarranka",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Apparition Pokémon",
+    "ability": "Night Veil",
+    "height": "2,20 m",
+    "weight": "210,0 kg",
+    "description": "Praticamente imóvel em sua gruta, Skarranka observa o rio há séculos. Sua carranca não afasta os espíritos, ela os prende. Quem sobe o rio e encara seus olhos, sente o barco ficar pesado, como se o próprio rio não quisesse deixar ele passar.",
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/ghost.png",
+      "images/pkmn-type/dark.png"
+    ]
+  },
+  {
+    "num": "129",
+    "name": "Reybumba",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Apparition Pokémon",
+    "ability": "Night Veil",
+    "height": "1,85 m",
+    "weight": "95,0 kg",
+    "description": "Apenas aparece depois que os outros três são despertados. Ele não guarda um lugar, ele vaga pelos sertões de Serigy, como um cortejo sem fim. Quem cruza com ele no meio do caminho sente o chão tremer, como se um boi furioso estivesse vindo, mesmo sem ouvir nenhum passo.",
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/ghost.png",
+      "images/pkmn-type/fighting.png"
+    ]
+  },
+  {
+    "num": "130",
+    "name": "Larvitar (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Rough Skin",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "130",
+        "name": "Larvitar (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "131",
+        "name": "Chrisalytar",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "132",
+        "name": "Indomitar",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/dark.png",
+      "images/pkmn-type/ground.png"
+    ]
+  },
+  {
+    "num": "131",
+    "name": "Chrisalytar",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Chrysalis Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "130",
+        "name": "Larvitar (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "131",
+        "name": "Chrisalytar",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "132",
+        "name": "Indomitar",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/dark.png",
+      "images/pkmn-type/ground.png"
+    ]
+  },
+  {
+    "num": "132",
+    "name": "Indomitar",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Indominable Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "130",
+        "name": "Larvitar (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "131",
+        "name": "Chrisalytar",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "132",
+        "name": "Indomitar",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/dark.png",
+      "images/pkmn-type/poison.png"
+    ]
+  },
+  {
+    "num": "133",
+    "name": "Teiurin",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Lizard Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "133",
+        "name": "Teiurin",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "134",
+        "name": "Teirudon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "135",
+        "name": "Kalarudon",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/dragon.png"
+    ]
+  },
+  {
+    "num": "134",
+    "name": "Teirudon",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Lizard Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "133",
+        "name": "Teiurin",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "134",
+        "name": "Teirudon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "135",
+        "name": "Kalarudon",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/dragon.png"
+    ]
+  },
+  {
+    "num": "135",
+    "name": "Kalarudon",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Lizard Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "133",
+        "name": "Teiurin",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "134",
+        "name": "Teirudon",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "135",
+        "name": "Kalarudon",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/dragon.png"
+    ]
+  },
+  {
+    "num": "136",
+    "name": "Bagslite",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "136",
+        "name": "Bagslite",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "137",
+        "name": "Popsillite",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "138",
+        "name": "Popsplate",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/ice.png"
+    ]
+  },
+  {
+    "num": "137",
+    "name": "Popsillite",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "136",
+        "name": "Bagslite",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "137",
+        "name": "Popsillite",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "138",
+        "name": "Popsplate",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/ice.png"
+    ]
+  },
+  {
+    "num": "138",
+    "name": "Popsplate",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "136",
+        "name": "Bagslite",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "137",
+        "name": "Popsillite",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "138",
+        "name": "Popsplate",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/ice.png"
+    ]
+  },
+  {
+    "num": "139",
+    "name": "Munchlax (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Snowcave Pokémon",
+    "ability": "Snow Cloak (1) / Gluttony (2) / Fur Coat (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "139",
+        "name": "Munchlax (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "140",
+        "name": "Snorlax (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/ice.png"
+    ]
+  },
+  {
+    "num": "140",
+    "name": "Snorlax (Regional)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Snowcave Pokémon",
+    "ability": "Snow Cloak (1) / Gluttony (2) / Fur Coat (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [
+      {
+        "num": "139",
+        "name": "Munchlax (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "140",
+        "name": "Snorlax (Regional)",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/ice.png",
+      "images/pkmn-type/ghost.png"
+    ]
+  },
+  {
+    "num": "141",
+    "name": "Cuterhyno",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Tiny Sword Pokémon",
+    "ability": "Intimidate (1) / Rock Head (2) / Sharpness (H)",
+    "height": "0,9 m",
+    "weight": "82 kg",
+    "description": "Seu chifre nasce amolecido, mas vai endurecendo conforme o afia esfregando nas rochas todos os dias. Costumam duelar entre si para ver quem tem a lâmina mais afiada. Dizem que seu chifre inspirou a criação das primeiras espadas humanas.",
+    "evolution": [
+      {
+        "num": "141",
+        "name": "Cuterhyno",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "142",
+        "name": "Rhynoblade",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/rock.png",
+      "images/pkmn-type/fighting.png"
+    ]
+  },
+  {
+    "num": "142",
+    "name": "Rhynoblade",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Great Sword Pokémon",
+    "ability": "Intimidate (1) / Rock Head (2) / Sharpness (H)",
+    "height": "2,5 m",
+    "weight": "310 kg",
+    "description": "Seu chifre gigante é mais afiado que qualquer espada já forjada por humanos. Em tempos antigos, guerreiros seguiam as manadas de Rhynoblade para aprender a arte da espada observando seus duelos. Quando ele corre, o som de seu chifre cortando o vento parece o de uma lâmina sendo desembainhada.",
+    "evolution": [
+      {
+        "num": "141",
+        "name": "Cuterhyno",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "142",
+        "name": "Rhynoblade",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/rock.png",
+      "images/pkmn-type/fighting.png"
+    ]
+  },
+  {
+    "num": "143",
+    "name": "Tutarmado",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Armored Pokémon",
+    "ability": "Battle Armor (1) / Sturdy (2) / Iron Head (H)",
+    "height": "0,8 m",
+    "weight": "78 kg",
+    "description": "Nasce com placas de ferro já grudadas no casco. Quando está com medo, ele se enrola e vira uma bola de metal que nem o chifre mais afiado consegue arranhar. Adora cavar túneis em montanhas de minério.",
+    "evolution": [
+      {
+        "num": "143",
+        "name": "Tutarmado",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "144",
+        "name": "Armadonto",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/rock.png",
+      "images/pkmn-type/steel.png"
+    ]
+  },
+  {
+    "num": "144",
+    "name": "Armadonto",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Fortress Pokémon",
+    "ability": "Battle Armor (1) / Sturdy (2) / Iron Head (H)",
+    "height": "2,4 m",
+    "weight": "680 kg",
+    "description": "Repelia predadores com sua carapaça que evoluiu para uma armadura completa, com ombreiras e um elmo natural. Dizem que antigas civilizações copiavam o formato de seu casco para forjar escudos de guerra. Ele só sai da sua posição de defesa para proteger seus filhotes.",
+    "evolution": [
+      {
+        "num": "143",
+        "name": "Tutarmado",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "144",
+        "name": "Armadonto",
+        "img": "images/pkmn-img/placeholder.png"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/rock.png",
+      "images/pkmn-type/steel.png"
+    ]
+  },
+  {
+    "num": "145",
+    "name": "Shishitzu",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Companion Pokémon",
+    "ability": "Slush Rush (1) / Intimidate (2) / Guard Dog (H)",
+    "height": null,
+    "weight": null,
+    "description": "Sua popularidade vem crescendo rapidamente entre treinadores nos últimos anos devido a sua personalidade leal, sendo oficialmente adicionado à Dex regional a pouco tempo. As fêmeas sempre tem filhotes gêmeos, os recém nascidos compartilham um grande vínculo, estando sempre justos.",
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/ice.png"
+    ]
+  },
+  {
+    "num": "146",
+    "name": "Shishochow",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Guard Dog Pokémon",
+    "ability": "Slush Rush (1) / Intimidate (2) / Guard Dog (H)",
+    "height": null,
+    "weight": null,
+    "description": "Inicialmente importado para ser usado como guardião de locais importantes devido a ser territorial, acabou ganhando popularidade entre treinadores por sua lealdade e companheirismo. Em sua região de origem costuma ser usado para puxar trenós.",
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/ice.png",
+      "images/pkmn-type/fire.png"
+    ]
+  },
+  {
+    "num": "147",
+    "name": "Magiking",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Paradox Pokémon",
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/fighting.png",
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "148",
+    "name": "Eon Flame",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Paradox Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/fire.png",
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "149",
+    "name": "Iron Jet",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Paradox Pokémon",
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/dragon.png"
+    ]
+  },
+  {
+    "num": "150",
+    "name": "Iron Blessing",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Paradox Pokémon",
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/fairy.png",
+      "images/pkmn-type/normal.png"
+    ]
+  },
+  {
+    "num": "151",
+    "name": "Furious Roots",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Paradox Pokémon",
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/ground.png",
+      "images/pkmn-type/grass.png"
+    ]
+  },
+  {
+    "num": "152",
+    "name": "Blazing Wyrm",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Paradox Charizard",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/dragon.png",
+      "images/pkmn-type/fire.png"
+    ]
+  },
+  {
+    "num": "153",
+    "name": "Adamant Shell",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Paradox Pokémon",
+    "ability": null,
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/steel.png",
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "154",
+    "name": "Turaigua",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Thunder Pokémon",
+    "ability": "Lighting Rod",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/electric.png"
+    ]
+  },
+  {
+    "num": "155",
+    "name": "Taentã",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Flame Pokémon",
+    "ability": "Flash Fire",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/fire.png"
+    ]
+  },
+  {
+    "num": "156",
+    "name": "Yobiune",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "River Pokémon",
+    "ability": "Storm Drain",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "157",
+    "name": "Netuno",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Planetary Body",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "158",
+    "name": "Venus",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Planetary Body",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png",
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "159",
+    "name": "Marte",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Planetary Body",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/ground.png",
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "160",
+    "name": "Grassibex",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Abundance Pokemon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png",
+      "images/pkmn-type/water.png"
+    ]
+  },
+  {
+    "num": "161",
+    "name": "Phanterrion",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Drought Pokémon",
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/fire.png",
+      "images/pkmn-type/ground.png"
+    ]
+  },
+  {
+    "num": "162",
+    "name": "Stray Dog (Mortal Form)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "images/pkmn-img/placeholder.png",
+    "category": null,
+    "ability": "Eternal Soul",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/dark.png"
+    ],
+    "altFormShiny": "images/pkmn-img/placeholder.png",
+    "forms": [
+      {
+        "id": "alternate",
+        "label": "Eternal Form",
+        "name": "Stray Dog (Eternal Form)",
+        "category": null,
+        "ability": "Eternal Soul",
+        "height": null,
+        "weight": null,
+        "description": null,
+        "pokemonTypes": [
+          "images/pkmn-type/dark.png",
+          "images/pkmn-type/psychic.png"
+        ]
+      }
+    ]
+  },
+  {
+    "num": "163",
+    "name": "Stray Cat (Mortal Form)",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "images/pkmn-img/placeholder.png",
+    "category": null,
+    "ability": "Eternal Soul",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/psychic.png"
+    ],
+    "altFormShiny": "images/pkmn-img/placeholder.png",
+    "forms": [
+      {
+        "id": "alternate",
+        "label": "Eternal Form",
+        "name": "Stray Cat (Eternal Form)",
+        "category": null,
+        "ability": "Eternal Soul",
+        "height": null,
+        "weight": null,
+        "description": null,
+        "pokemonTypes": [
+          "images/pkmn-type/psychic.png",
+          "images/pkmn-type/dark.png"
+        ]
+      }
+    ]
+  },
+  {
+    "num": "164",
+    "name": "Goguazul",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/flying.png",
+      "images/pkmn-type/psychic.png"
+    ]
+  },
+  {
+    "num": "165",
+    "name": "Comaryna",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": null,
+    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png",
+      "images/pkmn-type/fairy.png"
+    ]
+  },
+  {
+    "num": "166",
+    "name": "Wysflame",
+    "img": "images/pkmn-img/placeholder.png",
+    "shiny": "images/pkmn-img/placeholder.png",
+    "altForm": "",
+    "category": "Wisp Pokémon",
+    "ability": "Soul Fuel",
+    "height": null,
+    "weight": null,
+    "description": null,
+    "evolution": [],
+    "pokemonTypes": [
+      "images/pkmn-type/fire.png",
+      "images/pkmn-type/fairy.png"
+    ]
+  }
 ]
