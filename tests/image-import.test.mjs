@@ -9,16 +9,17 @@ const placeholder = 'images/pkmn-img/placeholder.png';
 const byNum = (num) => data.find((pokemon) => pokemon.num === num);
 
 test('imported images retain archive bytes and the current species number', () => {
-  assert.deepEqual(imported.counts, { img: 126, shiny: 45, altForm: 2, altFormShiny: 0 });
+  assert.deepEqual(imported.counts, { img: 129, shiny: 109, altForm: 2, altFormShiny: 2 });
   const selected = new Set();
   for (const entry of imported.entries) {
     assert.equal(byNum(entry.num)[entry.field], entry.path);
     const filename = entry.source.split('/').pop();
-    const match = filename.match(/^(\d+)(?:_(s|e|es|se))?\.png$/i);
+    const match = filename.match(/^(\d+)(?:_(s|e|es|se|e_s))?\.png$/i);
     assert.ok(match, entry.source);
     assert.equal(match[1].padStart(3, '0'), entry.num, 'Legacy image numbers must not be remapped');
-    const expectedField = { s: 'shiny', e: 'altForm', es: 'altFormShiny', se: 'altFormShiny' }[match[2]] ?? 'img';
+    const expectedField = { s: 'shiny', e: 'altForm', es: 'altFormShiny', se: 'altFormShiny', e_s: 'altFormShiny' }[match[2]] ?? 'img';
     assert.equal(expectedField, entry.field);
+    assert.ok(imported.archives.includes(entry.archive));
     assert.ok(!entry.source.includes('/ARTE BETA/'));
     const bytes = readFileSync(new URL('../public/' + entry.path, import.meta.url));
     assert.equal(createHash('sha256').update(bytes).digest('hex'), entry.sha256);
@@ -39,9 +40,23 @@ test('missing and mismatched archive variants keep their placeholders', () => {
   assert.equal(byNum('025').shiny, placeholder); // SHINY/025_s belongs to another position.
   assert.equal(byNum('162').altForm, 'images/catalog/162_e.png');
   assert.equal(byNum('163').altForm, 'images/catalog/163_e.png');
-  assert.equal(byNum('162').altFormShiny, placeholder); // 111_es is legacy numbering.
-  assert.equal(byNum('163').altFormShiny, placeholder); // 112_es is legacy numbering.
+  assert.equal(byNum('162').altFormShiny, 'images/catalog/162_es.png');
+  assert.equal(byNum('163').altFormShiny, 'images/catalog/163_es.png');
   assert.equal(byNum('111').shiny, 'images/catalog/111_s.png');
   const scyther = imported.entries.find((entry) => entry.num === '111' && entry.field === 'shiny');
   assert.equal(scyther.source, 'IMAGENS INDIVIDUAIS/ARTE FINAL/111_s.png');
+});
+
+test('corrected archives supply newly numbered shinies and replace updated artwork', () => {
+  for (const num of ['019', '077', '095', '098', '162', '163', '165']) {
+    assert.equal(byNum(num).shiny, `images/catalog/${num}_s.png`);
+  }
+  for (const num of ['077', '098', '120', '141', '165']) {
+    assert.equal(byNum(num).img, `images/catalog/${num}.png`);
+    const entry = imported.entries.find((entry) => entry.num === num && entry.field === 'img');
+    assert.equal(entry.archive, 'drive-download-20261211T234102Z-1-001.zip');
+  }
+  const normalized = imported.entries.find((entry) => entry.num === '019' && entry.field === 'shiny');
+  assert.equal(normalized.source, 'SHINY/19_s.png');
+  assert.equal(normalized.archive, 'SHINY-20261211T234040Z-1-001.zip');
 });
