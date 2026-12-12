@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { displayName, pokemons, variantsFor } from './catalog';
 import { Catalog } from './components/Catalog';
 import { Icon, Pokeball } from './components/Icon';
@@ -16,6 +16,7 @@ function readRoute() {
 export default function App() {
   const [route, setRoute] = useState(readRoute);
   const [variantId, setVariantId] = useState('normal');
+  const pendingVariant = useRef('normal');
   const [query, setQuery] = useState('');
   const [searchOpen, setSearchOpen] = useState(false);
   const isCatalog = route === 'catalog';
@@ -26,18 +27,19 @@ export default function App() {
   const activeForm = variant.id.startsWith('alternate') ? pokemon.forms?.[0] : undefined;
   const displayedPokemon = activeForm ? { ...pokemon, ...activeForm } : pokemon;
 
-  function openPokemon(num: string) {
+  function openPokemon(num: string, nextVariant = 'normal') {
+    pendingVariant.current = window.location.hash === `#pokemon/${num}` ? 'normal' : nextVariant;
     window.location.hash = `pokemon/${num}`;
     setQuery('');
     setSearchOpen(false);
-    setVariantId('normal');
+    setVariantId(nextVariant);
   }
   function movePokemon(direction: number) {
     openPokemon(pokemons[(index + direction + pokemons.length) % pokemons.length].num);
   }
 
   useEffect(() => {
-    const onHashChange = () => { setRoute(readRoute()); setVariantId('normal'); window.scrollTo({ top: 0 }); };
+    const onHashChange = () => { setRoute(readRoute()); setVariantId(pendingVariant.current); pendingVariant.current = 'normal'; window.scrollTo({ top: 0 }); };
     window.addEventListener('hashchange', onHashChange);
     return () => window.removeEventListener('hashchange', onHashChange);
   }, []);
@@ -81,7 +83,7 @@ export default function App() {
           <h1 aria-live="polite">{displayName(displayedPokemon.name)}</h1>
           <span className="identity-number">No. <strong>{pokemon.num}</strong></span>
         </section>
-        <Summary pokemon={displayedPokemon} onSelect={openPokemon} />
+        <Summary pokemon={displayedPokemon} selectedVariant={variant.id} onSelect={openPokemon} />
         <section className="artwork-stage" aria-label={`${displayName(displayedPokemon.name)} illustration`}>
           <div className="stage-grid" aria-hidden="true" />
           <Pokeball className="stage-watermark" />

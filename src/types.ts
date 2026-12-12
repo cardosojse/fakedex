@@ -2,6 +2,9 @@ export interface Evolution {
   num: string;
   name: string;
   img: string;
+  level?: number | null;
+  method?: string | null;
+  evolvesFrom?: string;
 }
 
 export interface PokemonDetails {

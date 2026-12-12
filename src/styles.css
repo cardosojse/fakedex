@@ -68,7 +68,18 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
 .summary-table dd { background: #fffdf0; padding: 16px 24px; font-size: 17px; border-bottom: 2px solid #fff9df; display: flex; align-items: center; }
 .evolution-section { margin-top: 28px; padding-top: 19px; position: relative; }
 .evolution-section::before { content: ''; position: absolute; left: -40px; right: 0; top: 0; height: 5px; background: linear-gradient(110deg, #699582 78%, #91d2a0 78%, #91d2a0 87%, transparent 87%); }
-.evolution-list { padding-top: 2px; }
+.evolution-list { display: flex; align-items: flex-start; justify-content: center; gap: 4px; padding-top: 2px; }
+.evolution-list + .evolution-list { margin-top: 18px; }
+.evolution-connector { flex: 0 0 48px; align-self: flex-start; padding-top: 30px; display: flex; align-items: center; flex-direction: column; text-align: center; color: #435c49; }
+.evolution-arrows { display: flex; flex-direction: column; font-size: 26px; line-height: .8; }
+.evolution-method { font-size: 10px; line-height: 1.4; margin-top: 7px; overflow-wrap: anywhere; }
+.evolution-types { width: 100%; margin-top: 7px; }
+.evolution-types > div { justify-content: center; gap: 4px; }
+.evolution-types .type-badge img { width: 53px; height: auto; }
+.evolution-types .missing-value { font-size: 10px; }
+.evolution-form-group { margin-top: 16px; }
+.evolution-form-heading { font-size: 11px; letter-spacing: .08em; color: #526c5e; margin-bottom: 14px; }
+.evolution-forms .evolution-connector { flex-basis: 76px; }
 .evolution-card { flex: 1; min-width: 0; max-width: 145px; padding: 4px; display: flex; align-items: center; flex-direction: column; }
 .evolution-image { width: 94px; height: 94px; max-width: 100%; aspect-ratio: 1; border-radius: 50%; background: #e8ebd866; border: 1px solid transparent; padding: 10px; transition: background .15s; }
 .evolution-image img { width: 100%; height: 100%; object-fit: contain; }
@@ -169,6 +180,10 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
   .evolution-section::before { left: -24px; }
   .evolution-image { width: 84px; height: 84px; }
   .evolution-name { font-size: 12px; }
+  .evolution-connector { flex-basis: 30px; padding-top: 27px; }
+  .evolution-list { gap: 0; }
+  .evolution-image { height: auto; }
+  .evolution-types .type-badge img { width: 49px; }
   .detail-footer { grid-row: 5; grid-column: 1; padding: 20px 24px; background: linear-gradient(110deg, #699582 0%, #699582 48%, #5b8572 48%, #5b8572 54%, #fff3b3 54%); font-size: 11px; }
   .keyboard-hint { display: none; }
   .detail-footer a { font-size: 11px; margin-left: 0; gap: 7px; }

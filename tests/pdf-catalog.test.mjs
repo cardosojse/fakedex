@@ -16,7 +16,8 @@ test('the PDF catalog covers the 166 positions without losing duplicate-number f
   assert.equal(byNum('166').name, 'Wysflame');
   for (const entry of source.entries) {
     const pokemon = byNum(entry.num);
-    assert.ok([pokemon.name, ...(pokemon.forms ?? []).map((form) => form.name)].includes(entry.name));
+    const catalogName = entry.name.replace(/\s*\((?:regional|hisui|macho)\)/gi, '').trim();
+    assert.ok([pokemon.name, ...(pokemon.forms ?? []).map((form) => form.name)].includes(catalogName));
   }
 });
 

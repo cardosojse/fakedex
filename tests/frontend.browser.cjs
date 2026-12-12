@@ -53,7 +53,7 @@ async function main() {
     await page.goto(base + '#pokemon/162');
     await page.getByRole('button', { name: 'Eternal Form shiny appearance', exact: true }).click();
     await imageReady();
-    assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith('placeholder.png'));
+    assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith('162_es.png'));
     assert.equal(await page.locator('.variant-button').count(), 4);
     await noOverflow();
     await page.screenshot({ path: '/tmp/fakedex-desktop-variants.png', fullPage: true, animations: 'disabled' });
@@ -111,6 +111,32 @@ async function main() {
     await page.getByRole('heading', { name: 'Wysflame', exact: true }).waitFor();
     await imageReady();
     await noOverflow();
+    await page.setViewportSize({ width: 1440, height: 960 });
+    await page.goto(base + '#pokemon/001');
+    const evolution = page.getByRole('region', { name: 'Evolution chain', exact: true });
+    await evolution.getByText('Level 14', { exact: true }).waitFor();
+    await evolution.getByText('Level 32', { exact: true }).waitFor();
+    assert.equal(await evolution.locator('.evolution-connector').count(), 2);
+    assert.deepEqual(await evolution.locator('.evolution-types img').evaluateAll((images) => images.map((image) => image.alt)), ['grass', 'grass', 'dark', 'grass', 'dark']);
+    await evolution.screenshot({ path: '/tmp/fakedex-evolution-desktop.png' });
+    await page.goto(base + '#pokemon/028');
+    assert.equal(await evolution.locator('.evolution-list').count(), 2);
+    await evolution.getByText('Holding Razor Claw', { exact: true }).waitFor();
+    for (const width of [1440, 390, 320]) {
+      await page.setViewportSize({ width, height: 960 });
+      for (const num of ['001', '076', '117', '162']) {
+        await page.goto(base + '#pokemon/' + num);
+        await page.getByRole('region', { name: 'Evolution chain', exact: true }).waitFor();
+        await noOverflow();
+      }
+    }
+    assert.deepEqual(await evolution.locator('.evolution-arrows span').allTextContents(), ['→', '←']);
+    await evolution.getByRole('button', { name: 'View Stray Dog (Eternal Form)', exact: true }).click();
+    await page.getByRole('heading', { name: 'Stray Dog (Eternal Form)', exact: true }).waitFor();
+    assert.equal(await page.getByRole('button', { name: 'Eternal Form appearance', exact: true }).getAttribute('aria-pressed'), 'true');
+    await evolution.getByRole('button', { name: 'View Stray Dog (Mortal Form)', exact: true }).click();
+    await page.getByRole('heading', { name: 'Stray Dog (Mortal Form)', exact: true }).waitFor();
+    await evolution.screenshot({ path: '/tmp/fakedex-evolution-forms-mobile.png' });
     assert.deepEqual(errors, []);
     console.log('Passed: production subdirectory, desktop/mobile (320/390/760/1440px), navigation, wraparound, keyboard, evolutions, forms, variants, search, filters, legacy catalog URL, images and console.');
   } finally {

@@ -19,12 +19,16 @@
       {
         "num": "002",
         "name": "Coatthief",
-        "img": "images/catalog/002.png"
+        "img": "images/catalog/002.png",
+        "evolvesFrom": "001",
+        "level": 14
       },
       {
         "num": "003",
         "name": "Saquacyn",
-        "img": "images/catalog/003.png"
+        "img": "images/catalog/003.png",
+        "evolvesFrom": "002",
+        "level": 32
       }
     ],
     "pokemonTypes": [
@@ -51,12 +55,16 @@
       {
         "num": "002",
         "name": "Coatthief",
-        "img": "images/catalog/002.png"
+        "img": "images/catalog/002.png",
+        "evolvesFrom": "001",
+        "level": 14
       },
       {
         "num": "003",
         "name": "Saquacyn",
-        "img": "images/catalog/003.png"
+        "img": "images/catalog/003.png",
+        "evolvesFrom": "002",
+        "level": 32
       }
     ],
     "pokemonTypes": [
@@ -84,12 +92,16 @@
       {
         "num": "002",
         "name": "Coatthief",
-        "img": "images/catalog/002.png"
+        "img": "images/catalog/002.png",
+        "evolvesFrom": "001",
+        "level": 14
       },
       {
         "num": "003",
         "name": "Saquacyn",
-        "img": "images/catalog/003.png"
+        "img": "images/catalog/003.png",
+        "evolvesFrom": "002",
+        "level": 32
       }
     ],
     "pokemonTypes": [
@@ -117,12 +129,16 @@
       {
         "num": "005",
         "name": "Flampipe",
-        "img": "images/catalog/005.png"
+        "img": "images/catalog/005.png",
+        "evolvesFrom": "004",
+        "level": 14
       },
       {
         "num": "006",
         "name": "Motoraam",
-        "img": "images/catalog/006.png"
+        "img": "images/catalog/006.png",
+        "evolvesFrom": "005",
+        "level": 32
       }
     ],
     "pokemonTypes": [
@@ -149,12 +165,16 @@
       {
         "num": "005",
         "name": "Flampipe",
-        "img": "images/catalog/005.png"
+        "img": "images/catalog/005.png",
+        "evolvesFrom": "004",
+        "level": 14
       },
       {
         "num": "006",
         "name": "Motoraam",
-        "img": "images/catalog/006.png"
+        "img": "images/catalog/006.png",
+        "evolvesFrom": "005",
+        "level": 32
       }
     ],
     "pokemonTypes": [
@@ -181,12 +201,16 @@
       {
         "num": "005",
         "name": "Flampipe",
-        "img": "images/catalog/005.png"
+        "img": "images/catalog/005.png",
+        "evolvesFrom": "004",
+        "level": 14
       },
       {
         "num": "006",
         "name": "Motoraam",
-        "img": "images/catalog/006.png"
+        "img": "images/catalog/006.png",
+        "evolvesFrom": "005",
+        "level": 32
       }
     ],
     "pokemonTypes": [
@@ -214,12 +238,16 @@
       {
         "num": "008",
         "name": "Guaiamuri",
-        "img": "images/catalog/008.png"
+        "img": "images/catalog/008.png",
+        "evolvesFrom": "007",
+        "level": 14
       },
       {
         "num": "009",
         "name": "Pataiamum",
-        "img": "images/catalog/009.png"
+        "img": "images/catalog/009.png",
+        "evolvesFrom": "008",
+        "level": 32
       }
     ],
     "pokemonTypes": [
@@ -246,12 +274,16 @@
       {
         "num": "008",
         "name": "Guaiamuri",
-        "img": "images/catalog/008.png"
+        "img": "images/catalog/008.png",
+        "evolvesFrom": "007",
+        "level": 14
       },
       {
         "num": "009",
         "name": "Pataiamum",
-        "img": "images/catalog/009.png"
+        "img": "images/catalog/009.png",
+        "evolvesFrom": "008",
+        "level": 32
       }
     ],
     "pokemonTypes": [
@@ -278,12 +310,16 @@
       {
         "num": "008",
         "name": "Guaiamuri",
-        "img": "images/catalog/008.png"
+        "img": "images/catalog/008.png",
+        "evolvesFrom": "007",
+        "level": 14
       },
       {
         "num": "009",
         "name": "Pataiamum",
-        "img": "images/catalog/009.png"
+        "img": "images/catalog/009.png",
+        "evolvesFrom": "008",
+        "level": 32
       }
     ],
     "pokemonTypes": [
@@ -311,7 +347,9 @@
       {
         "num": "011",
         "name": "Apevolt",
-        "img": "images/catalog/011.png"
+        "img": "images/catalog/011.png",
+        "evolvesFrom": "010",
+        "method": "Thunder Stone"
       }
     ],
     "pokemonTypes": [
@@ -338,7 +376,9 @@
       {
         "num": "011",
         "name": "Apevolt",
-        "img": "images/catalog/011.png"
+        "img": "images/catalog/011.png",
+        "evolvesFrom": "010",
+        "method": "Thunder Stone"
       }
     ],
     "pokemonTypes": [
@@ -365,12 +405,14 @@
       {
         "num": "013",
         "name": "Karakress",
-        "img": "images/catalog/013.png"
+        "img": "images/catalog/013.png",
+        "evolvesFrom": "012"
       },
       {
         "num": "014",
         "name": "Gavykress",
-        "img": "images/catalog/014.png"
+        "img": "images/catalog/014.png",
+        "evolvesFrom": "013"
       }
     ],
     "pokemonTypes": [
@@ -398,12 +440,14 @@
       {
         "num": "013",
         "name": "Karakress",
-        "img": "images/catalog/013.png"
+        "img": "images/catalog/013.png",
+        "evolvesFrom": "012"
       },
       {
         "num": "014",
         "name": "Gavykress",
-        "img": "images/catalog/014.png"
+        "img": "images/catalog/014.png",
+        "evolvesFrom": "013"
       }
     ],
     "pokemonTypes": [
@@ -431,12 +475,14 @@
       {
         "num": "013",
         "name": "Karakress",
-        "img": "images/catalog/013.png"
+        "img": "images/catalog/013.png",
+        "evolvesFrom": "012"
       },
       {
         "num": "014",
         "name": "Gavykress",
-        "img": "images/catalog/014.png"
+        "img": "images/catalog/014.png",
+        "evolvesFrom": "013"
       }
     ],
     "pokemonTypes": [
@@ -464,7 +510,8 @@
       {
         "num": "016",
         "name": "Sareguro",
-        "img": "images/catalog/016.png"
+        "img": "images/catalog/016.png",
+        "evolvesFrom": "015"
       }
     ],
     "pokemonTypes": [
@@ -492,7 +539,8 @@
       {
         "num": "016",
         "name": "Sareguro",
-        "img": "images/catalog/016.png"
+        "img": "images/catalog/016.png",
+        "evolvesFrom": "015"
       }
     ],
     "pokemonTypes": [
@@ -502,7 +550,7 @@
   },
   {
     "num": "017",
-    "name": "Pichu (Regional)",
+    "name": "Pichu",
     "img": "images/catalog/017.png",
     "shiny": "images/catalog/017_s.png",
     "altForm": "",
@@ -514,18 +562,20 @@
     "evolution": [
       {
         "num": "017",
-        "name": "Pichu (Regional)",
+        "name": "Pichu",
         "img": "images/catalog/017.png"
       },
       {
         "num": "018",
-        "name": "Pikachu (Regional)",
-        "img": "images/catalog/018.png"
+        "name": "Pikachu",
+        "img": "images/catalog/018.png",
+        "evolvesFrom": "017"
       },
       {
         "num": "019",
-        "name": "Kaichu (Regional)",
-        "img": "images/catalog/019.png"
+        "name": "Kaichu",
+        "img": "images/catalog/019.png",
+        "evolvesFrom": "018"
       }
     ],
     "pokemonTypes": [
@@ -535,7 +585,7 @@
   },
   {
     "num": "018",
-    "name": "Pikachu (Regional)",
+    "name": "Pikachu",
     "img": "images/catalog/018.png",
     "shiny": "images/catalog/018_s.png",
     "altForm": "",
@@ -547,18 +597,20 @@
     "evolution": [
       {
         "num": "017",
-        "name": "Pichu (Regional)",
+        "name": "Pichu",
         "img": "images/catalog/017.png"
       },
       {
         "num": "018",
-        "name": "Pikachu (Regional)",
-        "img": "images/catalog/018.png"
+        "name": "Pikachu",
+        "img": "images/catalog/018.png",
+        "evolvesFrom": "017"
       },
       {
         "num": "019",
-        "name": "Kaichu (Regional)",
-        "img": "images/catalog/019.png"
+        "name": "Kaichu",
+        "img": "images/catalog/019.png",
+        "evolvesFrom": "018"
       }
     ],
     "pokemonTypes": [
@@ -568,7 +620,7 @@
   },
   {
     "num": "019",
-    "name": "Kaichu (Regional)",
+    "name": "Kaichu",
     "img": "images/catalog/019.png",
     "shiny": "images/catalog/019_s.png",
     "altForm": "",
@@ -580,18 +632,20 @@
     "evolution": [
       {
         "num": "017",
-        "name": "Pichu (Regional)",
+        "name": "Pichu",
         "img": "images/catalog/017.png"
       },
       {
         "num": "018",
-        "name": "Pikachu (Regional)",
-        "img": "images/catalog/018.png"
+        "name": "Pikachu",
+        "img": "images/catalog/018.png",
+        "evolvesFrom": "017"
       },
       {
         "num": "019",
-        "name": "Kaichu (Regional)",
-        "img": "images/catalog/019.png"
+        "name": "Kaichu",
+        "img": "images/catalog/019.png",
+        "evolvesFrom": "018"
       }
     ],
     "pokemonTypes": [
@@ -619,7 +673,8 @@
       {
         "num": "021",
         "name": "Macaraju",
-        "img": "images/catalog/021.png"
+        "img": "images/catalog/021.png",
+        "evolvesFrom": "020"
       }
     ],
     "pokemonTypes": [
@@ -646,7 +701,8 @@
       {
         "num": "021",
         "name": "Macaraju",
-        "img": "images/catalog/021.png"
+        "img": "images/catalog/021.png",
+        "evolvesFrom": "020"
       }
     ],
     "pokemonTypes": [
@@ -673,13 +729,15 @@
       },
       {
         "num": "023",
-        "name": "Weepinbell (Regional)",
-        "img": "images/catalog/023.png"
+        "name": "Weepinbell",
+        "img": "images/catalog/023.png",
+        "evolvesFrom": "022"
       },
       {
         "num": "024",
         "name": "Toxxibell",
-        "img": "images/catalog/024.png"
+        "img": "images/catalog/024.png",
+        "evolvesFrom": "023"
       }
     ],
     "pokemonTypes": [
@@ -688,7 +746,7 @@
   },
   {
     "num": "023",
-    "name": "Weepinbell (Regional)",
+    "name": "Weepinbell",
     "img": "images/catalog/023.png",
     "shiny": "images/catalog/023_s.png",
     "altForm": "",
@@ -705,13 +763,15 @@
       },
       {
         "num": "023",
-        "name": "Weepinbell (Regional)",
-        "img": "images/catalog/023.png"
+        "name": "Weepinbell",
+        "img": "images/catalog/023.png",
+        "evolvesFrom": "022"
       },
       {
         "num": "024",
         "name": "Toxxibell",
-        "img": "images/catalog/024.png"
+        "img": "images/catalog/024.png",
+        "evolvesFrom": "023"
       }
     ],
     "pokemonTypes": [
@@ -737,13 +797,15 @@
       },
       {
         "num": "023",
-        "name": "Weepinbell (Regional)",
-        "img": "images/catalog/023.png"
+        "name": "Weepinbell",
+        "img": "images/catalog/023.png",
+        "evolvesFrom": "022"
       },
       {
         "num": "024",
         "name": "Toxxibell",
-        "img": "images/catalog/024.png"
+        "img": "images/catalog/024.png",
+        "evolvesFrom": "023"
       }
     ],
     "pokemonTypes": [
@@ -787,7 +849,9 @@
       {
         "num": "027",
         "name": "Guacysne",
-        "img": "images/catalog/027.png"
+        "img": "images/catalog/027.png",
+        "evolvesFrom": "026",
+        "level": 26
       }
     ],
     "pokemonTypes": [
@@ -814,7 +878,9 @@
       {
         "num": "027",
         "name": "Guacysne",
-        "img": "images/catalog/027.png"
+        "img": "images/catalog/027.png",
+        "evolvesFrom": "026",
+        "level": 26
       }
     ],
     "pokemonTypes": [
@@ -841,12 +907,16 @@
       {
         "num": "029",
         "name": "Aramaron",
-        "img": "images/catalog/029.png"
+        "img": "images/catalog/029.png",
+        "evolvesFrom": "028",
+        "method": "Holding Razor Fang"
       },
       {
         "num": "030",
         "name": "Jaunspion",
-        "img": "images/catalog/030.png"
+        "img": "images/catalog/030.png",
+        "evolvesFrom": "028",
+        "method": "Holding Razor Claw"
       }
     ],
     "pokemonTypes": [
@@ -873,12 +943,16 @@
       {
         "num": "029",
         "name": "Aramaron",
-        "img": "images/catalog/029.png"
+        "img": "images/catalog/029.png",
+        "evolvesFrom": "028",
+        "method": "Holding Razor Fang"
       },
       {
         "num": "030",
         "name": "Jaunspion",
-        "img": "images/catalog/030.png"
+        "img": "images/catalog/030.png",
+        "evolvesFrom": "028",
+        "method": "Holding Razor Claw"
       }
     ],
     "pokemonTypes": [
@@ -906,12 +980,16 @@
       {
         "num": "029",
         "name": "Aramaron",
-        "img": "images/catalog/029.png"
+        "img": "images/catalog/029.png",
+        "evolvesFrom": "028",
+        "method": "Holding Razor Fang"
       },
       {
         "num": "030",
         "name": "Jaunspion",
-        "img": "images/catalog/030.png"
+        "img": "images/catalog/030.png",
+        "evolvesFrom": "028",
+        "method": "Holding Razor Claw"
       }
     ],
     "pokemonTypes": [
@@ -939,7 +1017,9 @@
       {
         "num": "032",
         "name": "Cacorochi",
-        "img": "images/catalog/032.png"
+        "img": "images/catalog/032.png",
+        "evolvesFrom": "031",
+        "level": 30
       }
     ],
     "pokemonTypes": [
@@ -967,7 +1047,9 @@
       {
         "num": "032",
         "name": "Cacorochi",
-        "img": "images/catalog/032.png"
+        "img": "images/catalog/032.png",
+        "evolvesFrom": "031",
+        "level": 30
       }
     ],
     "pokemonTypes": [
@@ -995,12 +1077,14 @@
       {
         "num": "034",
         "name": "Trulywoodo",
-        "img": "images/catalog/034.png"
+        "img": "images/catalog/034.png",
+        "evolvesFrom": "033"
       },
       {
         "num": "035",
         "name": "Evolução do Trulywoodo",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "034"
       }
     ],
     "pokemonTypes": [
@@ -1027,12 +1111,14 @@
       {
         "num": "034",
         "name": "Trulywoodo",
-        "img": "images/catalog/034.png"
+        "img": "images/catalog/034.png",
+        "evolvesFrom": "033"
       },
       {
         "num": "035",
         "name": "Evolução do Trulywoodo",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "034"
       }
     ],
     "pokemonTypes": [
@@ -1059,12 +1145,14 @@
       {
         "num": "034",
         "name": "Trulywoodo",
-        "img": "images/catalog/034.png"
+        "img": "images/catalog/034.png",
+        "evolvesFrom": "033"
       },
       {
         "num": "035",
         "name": "Evolução do Trulywoodo",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "034"
       }
     ],
     "pokemonTypes": [
@@ -1108,7 +1196,9 @@
       {
         "num": "038",
         "name": "Kappyfae",
-        "img": "images/catalog/038.png"
+        "img": "images/catalog/038.png",
+        "evolvesFrom": "037",
+        "method": "High friendship"
       }
     ],
     "pokemonTypes": [
@@ -1135,7 +1225,9 @@
       {
         "num": "038",
         "name": "Kappyfae",
-        "img": "images/catalog/038.png"
+        "img": "images/catalog/038.png",
+        "evolvesFrom": "037",
+        "method": "High friendship"
       }
     ],
     "pokemonTypes": [
@@ -1159,7 +1251,7 @@
   },
   {
     "num": "040",
-    "name": "Sliggoo (Hisui)",
+    "name": "Sliggoo",
     "img": "images/pkmn-img/placeholder.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
@@ -1173,7 +1265,7 @@
   },
   {
     "num": "041",
-    "name": "Goodra (Hisui)",
+    "name": "Goodra",
     "img": "images/pkmn-img/placeholder.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
@@ -1205,7 +1297,9 @@
       {
         "num": "043",
         "name": "Sirenia",
-        "img": "images/catalog/043.png"
+        "img": "images/catalog/043.png",
+        "evolvesFrom": "042",
+        "method": "Ice Stone"
       }
     ],
     "pokemonTypes": [
@@ -1232,7 +1326,9 @@
       {
         "num": "043",
         "name": "Sirenia",
-        "img": "images/catalog/043.png"
+        "img": "images/catalog/043.png",
+        "evolvesFrom": "042",
+        "method": "Ice Stone"
       }
     ],
     "pokemonTypes": [
@@ -1273,7 +1369,7 @@
   },
   {
     "num": "046",
-    "name": "Octillery (Regional)",
+    "name": "Octillery",
     "img": "images/catalog/046.png",
     "shiny": "images/catalog/046_s.png",
     "altForm": "",
@@ -1308,12 +1404,14 @@
       {
         "num": "048",
         "name": "Mantine",
-        "img": "images/catalog/048.png"
+        "img": "images/catalog/048.png",
+        "evolvesFrom": "047"
       },
       {
         "num": "049",
         "name": "Mankyte",
-        "img": "images/catalog/049.png"
+        "img": "images/catalog/049.png",
+        "evolvesFrom": "048"
       }
     ],
     "pokemonTypes": [
@@ -1341,12 +1439,14 @@
       {
         "num": "048",
         "name": "Mantine",
-        "img": "images/catalog/048.png"
+        "img": "images/catalog/048.png",
+        "evolvesFrom": "047"
       },
       {
         "num": "049",
         "name": "Mankyte",
-        "img": "images/catalog/049.png"
+        "img": "images/catalog/049.png",
+        "evolvesFrom": "048"
       }
     ],
     "pokemonTypes": [
@@ -1374,12 +1474,14 @@
       {
         "num": "048",
         "name": "Mantine",
-        "img": "images/catalog/048.png"
+        "img": "images/catalog/048.png",
+        "evolvesFrom": "047"
       },
       {
         "num": "049",
         "name": "Mankyte",
-        "img": "images/catalog/049.png"
+        "img": "images/catalog/049.png",
+        "evolvesFrom": "048"
       }
     ],
     "pokemonTypes": [
@@ -1407,7 +1509,8 @@
       {
         "num": "051",
         "name": "Shrimryu",
-        "img": "images/catalog/051.png"
+        "img": "images/catalog/051.png",
+        "evolvesFrom": "050"
       }
     ],
     "pokemonTypes": [
@@ -1435,7 +1538,8 @@
       {
         "num": "051",
         "name": "Shrimryu",
-        "img": "images/catalog/051.png"
+        "img": "images/catalog/051.png",
+        "evolvesFrom": "050"
       }
     ],
     "pokemonTypes": [
@@ -1462,13 +1566,15 @@
       },
       {
         "num": "053",
-        "name": "Seadra (Regional)",
-        "img": "images/catalog/053.png"
+        "name": "Seadra",
+        "img": "images/catalog/053.png",
+        "evolvesFrom": "052"
       },
       {
         "num": "054",
         "name": "Dracean",
-        "img": "images/catalog/054.png"
+        "img": "images/catalog/054.png",
+        "evolvesFrom": "053"
       }
     ],
     "pokemonTypes": [
@@ -1477,7 +1583,7 @@
   },
   {
     "num": "053",
-    "name": "Seadra (Regional)",
+    "name": "Seadra",
     "img": "images/catalog/053.png",
     "shiny": "images/catalog/053_s.png",
     "altForm": "",
@@ -1494,13 +1600,15 @@
       },
       {
         "num": "053",
-        "name": "Seadra (Regional)",
-        "img": "images/catalog/053.png"
+        "name": "Seadra",
+        "img": "images/catalog/053.png",
+        "evolvesFrom": "052"
       },
       {
         "num": "054",
         "name": "Dracean",
-        "img": "images/catalog/054.png"
+        "img": "images/catalog/054.png",
+        "evolvesFrom": "053"
       }
     ],
     "pokemonTypes": [
@@ -1527,13 +1635,15 @@
       },
       {
         "num": "053",
-        "name": "Seadra (Regional)",
-        "img": "images/catalog/053.png"
+        "name": "Seadra",
+        "img": "images/catalog/053.png",
+        "evolvesFrom": "052"
       },
       {
         "num": "054",
         "name": "Dracean",
-        "img": "images/catalog/054.png"
+        "img": "images/catalog/054.png",
+        "evolvesFrom": "053"
       }
     ],
     "pokemonTypes": [
@@ -1561,7 +1671,8 @@
       {
         "num": "056",
         "name": "Courapagos",
-        "img": "images/catalog/056.png"
+        "img": "images/catalog/056.png",
+        "evolvesFrom": "055"
       }
     ],
     "pokemonTypes": [
@@ -1588,7 +1699,8 @@
       {
         "num": "056",
         "name": "Courapagos",
-        "img": "images/catalog/056.png"
+        "img": "images/catalog/056.png",
+        "evolvesFrom": "055"
       }
     ],
     "pokemonTypes": [
@@ -1598,7 +1710,7 @@
   },
   {
     "num": "057",
-    "name": "Tentacool (Regional)",
+    "name": "Tentacool",
     "img": "images/catalog/057.png",
     "shiny": "images/catalog/057_s.png",
     "altForm": "",
@@ -1610,13 +1722,14 @@
     "evolution": [
       {
         "num": "057",
-        "name": "Tentacool (Regional)",
+        "name": "Tentacool",
         "img": "images/catalog/057.png"
       },
       {
         "num": "058",
         "name": "Karakruel",
-        "img": "images/catalog/058.png"
+        "img": "images/catalog/058.png",
+        "evolvesFrom": "057"
       }
     ],
     "pokemonTypes": [
@@ -1638,13 +1751,14 @@
     "evolution": [
       {
         "num": "057",
-        "name": "Tentacool (Regional)",
+        "name": "Tentacool",
         "img": "images/catalog/057.png"
       },
       {
         "num": "058",
         "name": "Karakruel",
-        "img": "images/catalog/058.png"
+        "img": "images/catalog/058.png",
+        "evolvesFrom": "057"
       }
     ],
     "pokemonTypes": [
@@ -1654,7 +1768,7 @@
   },
   {
     "num": "059",
-    "name": "Goldeen (Regional)",
+    "name": "Goldeen",
     "img": "images/pkmn-img/placeholder.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
@@ -1663,7 +1777,20 @@
     "height": "0,6 m",
     "weight": "15,0 kg",
     "description": "Apesar de não ser nativa de Serigy, essa variante de Goldeen, solta por criadores de aquários, se adaptou bem aos mares tropicais da região. Suas barbatanas já carregam veneno, tem temperado mais irritativo que a variante já conhecida, como de uma criança birrenta.",
-    "evolution": [],
+    "evolution": [
+      {
+        "num": "059",
+        "name": "Goldeen",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "060",
+        "name": "Lyemperor",
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "059",
+        "level": 25
+      }
+    ],
     "pokemonTypes": [
       "images/pkmn-type/poison.png",
       "images/pkmn-type/water.png"
@@ -1680,7 +1807,20 @@
     "height": "1,3 m",
     "weight": "38,0 kg",
     "description": null,
-    "evolution": [],
+    "evolution": [
+      {
+        "num": "059",
+        "name": "Goldeen",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "060",
+        "name": "Lyemperor",
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "059",
+        "level": 25
+      }
+    ],
     "pokemonTypes": [
       "images/pkmn-type/poison.png",
       "images/pkmn-type/water.png"
@@ -1768,12 +1908,16 @@
       {
         "num": "066",
         "name": "Nuvecian",
-        "img": "images/catalog/066.png"
+        "img": "images/catalog/066.png",
+        "evolvesFrom": "065",
+        "method": "Level up in rainy weather"
       },
       {
         "num": "067",
         "name": "Sollaris",
-        "img": "images/catalog/067.png"
+        "img": "images/catalog/067.png",
+        "evolvesFrom": "065",
+        "method": "Level up in sunny weather"
       }
     ],
     "pokemonTypes": [
@@ -1800,12 +1944,16 @@
       {
         "num": "066",
         "name": "Nuvecian",
-        "img": "images/catalog/066.png"
+        "img": "images/catalog/066.png",
+        "evolvesFrom": "065",
+        "method": "Level up in rainy weather"
       },
       {
         "num": "067",
         "name": "Sollaris",
-        "img": "images/catalog/067.png"
+        "img": "images/catalog/067.png",
+        "evolvesFrom": "065",
+        "method": "Level up in sunny weather"
       }
     ],
     "pokemonTypes": [
@@ -1833,12 +1981,16 @@
       {
         "num": "066",
         "name": "Nuvecian",
-        "img": "images/catalog/066.png"
+        "img": "images/catalog/066.png",
+        "evolvesFrom": "065",
+        "method": "Level up in rainy weather"
       },
       {
         "num": "067",
         "name": "Sollaris",
-        "img": "images/catalog/067.png"
+        "img": "images/catalog/067.png",
+        "evolvesFrom": "065",
+        "method": "Level up in sunny weather"
       }
     ],
     "pokemonTypes": [
@@ -1880,7 +2032,8 @@
       {
         "num": "070",
         "name": "Mizuclay",
-        "img": "images/catalog/070.png"
+        "img": "images/catalog/070.png",
+        "evolvesFrom": "069"
       }
     ],
     "pokemonTypes": [
@@ -1907,7 +2060,8 @@
       {
         "num": "070",
         "name": "Mizuclay",
-        "img": "images/catalog/070.png"
+        "img": "images/catalog/070.png",
+        "evolvesFrom": "069"
       }
     ],
     "pokemonTypes": [
@@ -1934,12 +2088,15 @@
       {
         "num": "072",
         "name": "Paralellita",
-        "img": "images/catalog/072.png"
+        "img": "images/catalog/072.png",
+        "evolvesFrom": "071",
+        "level": 18
       },
       {
         "num": "073",
         "name": "Pavegment",
-        "img": "images/catalog/073.png"
+        "img": "images/catalog/073.png",
+        "evolvesFrom": "072"
       }
     ],
     "pokemonTypes": [
@@ -1966,12 +2123,15 @@
       {
         "num": "072",
         "name": "Paralellita",
-        "img": "images/catalog/072.png"
+        "img": "images/catalog/072.png",
+        "evolvesFrom": "071",
+        "level": 18
       },
       {
         "num": "073",
         "name": "Pavegment",
-        "img": "images/catalog/073.png"
+        "img": "images/catalog/073.png",
+        "evolvesFrom": "072"
       }
     ],
     "pokemonTypes": [
@@ -1998,12 +2158,15 @@
       {
         "num": "072",
         "name": "Paralellita",
-        "img": "images/catalog/072.png"
+        "img": "images/catalog/072.png",
+        "evolvesFrom": "071",
+        "level": 18
       },
       {
         "num": "073",
         "name": "Pavegment",
-        "img": "images/catalog/073.png"
+        "img": "images/catalog/073.png",
+        "evolvesFrom": "072"
       }
     ],
     "pokemonTypes": [
@@ -2013,7 +2176,7 @@
   },
   {
     "num": "074",
-    "name": "Drifloon (Regional)",
+    "name": "Drifloon",
     "img": "images/catalog/074.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
@@ -2025,13 +2188,15 @@
     "evolution": [
       {
         "num": "074",
-        "name": "Drifloon (Regional)",
+        "name": "Drifloon",
         "img": "images/catalog/074.png"
       },
       {
         "num": "075",
-        "name": "Drifblim (Regional)",
-        "img": "images/catalog/075.png"
+        "name": "Drifblim",
+        "img": "images/catalog/075.png",
+        "evolvesFrom": "074",
+        "level": 28
       }
     ],
     "pokemonTypes": [
@@ -2041,7 +2206,7 @@
   },
   {
     "num": "075",
-    "name": "Drifblim (Regional)",
+    "name": "Drifblim",
     "img": "images/catalog/075.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "images/pkmn-img/placeholder.png",
@@ -2053,13 +2218,15 @@
     "evolution": [
       {
         "num": "074",
-        "name": "Drifloon (Regional)",
+        "name": "Drifloon",
         "img": "images/catalog/074.png"
       },
       {
         "num": "075",
-        "name": "Drifblim (Regional)",
-        "img": "images/catalog/075.png"
+        "name": "Drifblim",
+        "img": "images/catalog/075.png",
+        "evolvesFrom": "074",
+        "level": 28
       }
     ],
     "pokemonTypes": [
@@ -2071,7 +2238,7 @@
       {
         "id": "alternate",
         "label": "Burst Form",
-        "name": "Drifblim (Regional) Burst Form",
+        "name": "Drifblim Burst Form",
         "category": "Ballon Pokémon",
         "ability": null,
         "height": null,
@@ -2104,22 +2271,26 @@
       {
         "num": "077",
         "name": "Minnereon",
-        "img": "images/catalog/077.png"
+        "img": "images/catalog/077.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "078",
         "name": "Spectreon",
-        "img": "images/catalog/078.png"
+        "img": "images/catalog/078.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "079",
         "name": "Dracareon",
-        "img": "images/catalog/079.png"
+        "img": "images/catalog/079.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "080",
         "name": "Omyneon",
-        "img": "images/catalog/080.png"
+        "img": "images/catalog/080.png",
+        "evolvesFrom": "076"
       }
     ],
     "pokemonTypes": []
@@ -2144,22 +2315,26 @@
       {
         "num": "077",
         "name": "Minnereon",
-        "img": "images/catalog/077.png"
+        "img": "images/catalog/077.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "078",
         "name": "Spectreon",
-        "img": "images/catalog/078.png"
+        "img": "images/catalog/078.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "079",
         "name": "Dracareon",
-        "img": "images/catalog/079.png"
+        "img": "images/catalog/079.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "080",
         "name": "Omyneon",
-        "img": "images/catalog/080.png"
+        "img": "images/catalog/080.png",
+        "evolvesFrom": "076"
       }
     ],
     "pokemonTypes": [
@@ -2186,22 +2361,26 @@
       {
         "num": "077",
         "name": "Minnereon",
-        "img": "images/catalog/077.png"
+        "img": "images/catalog/077.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "078",
         "name": "Spectreon",
-        "img": "images/catalog/078.png"
+        "img": "images/catalog/078.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "079",
         "name": "Dracareon",
-        "img": "images/catalog/079.png"
+        "img": "images/catalog/079.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "080",
         "name": "Omyneon",
-        "img": "images/catalog/080.png"
+        "img": "images/catalog/080.png",
+        "evolvesFrom": "076"
       }
     ],
     "pokemonTypes": [
@@ -2228,22 +2407,26 @@
       {
         "num": "077",
         "name": "Minnereon",
-        "img": "images/catalog/077.png"
+        "img": "images/catalog/077.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "078",
         "name": "Spectreon",
-        "img": "images/catalog/078.png"
+        "img": "images/catalog/078.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "079",
         "name": "Dracareon",
-        "img": "images/catalog/079.png"
+        "img": "images/catalog/079.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "080",
         "name": "Omyneon",
-        "img": "images/catalog/080.png"
+        "img": "images/catalog/080.png",
+        "evolvesFrom": "076"
       }
     ],
     "pokemonTypes": [
@@ -2270,22 +2453,26 @@
       {
         "num": "077",
         "name": "Minnereon",
-        "img": "images/catalog/077.png"
+        "img": "images/catalog/077.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "078",
         "name": "Spectreon",
-        "img": "images/catalog/078.png"
+        "img": "images/catalog/078.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "079",
         "name": "Dracareon",
-        "img": "images/catalog/079.png"
+        "img": "images/catalog/079.png",
+        "evolvesFrom": "076"
       },
       {
         "num": "080",
         "name": "Omyneon",
-        "img": "images/catalog/080.png"
+        "img": "images/catalog/080.png",
+        "evolvesFrom": "076"
       }
     ],
     "pokemonTypes": [
@@ -2311,13 +2498,17 @@
       },
       {
         "num": "082",
-        "name": "Marill (Regional)",
-        "img": "images/catalog/082.png"
+        "name": "Marill",
+        "img": "images/catalog/082.png",
+        "evolvesFrom": "081",
+        "method": "High friendship"
       },
       {
         "num": "083",
         "name": "Pinkurill",
-        "img": "images/catalog/083.png"
+        "img": "images/catalog/083.png",
+        "evolvesFrom": "082",
+        "method": "Level up knowing Mach Punch"
       }
     ],
     "pokemonTypes": [
@@ -2327,7 +2518,7 @@
   },
   {
     "num": "082",
-    "name": "Marill (Regional)",
+    "name": "Marill",
     "img": "images/catalog/082.png",
     "shiny": "images/catalog/082_s.png",
     "altForm": "",
@@ -2344,13 +2535,17 @@
       },
       {
         "num": "082",
-        "name": "Marill (Regional)",
-        "img": "images/catalog/082.png"
+        "name": "Marill",
+        "img": "images/catalog/082.png",
+        "evolvesFrom": "081",
+        "method": "High friendship"
       },
       {
         "num": "083",
         "name": "Pinkurill",
-        "img": "images/catalog/083.png"
+        "img": "images/catalog/083.png",
+        "evolvesFrom": "082",
+        "method": "Level up knowing Mach Punch"
       }
     ],
     "pokemonTypes": [
@@ -2377,13 +2572,17 @@
       },
       {
         "num": "082",
-        "name": "Marill (Regional)",
-        "img": "images/catalog/082.png"
+        "name": "Marill",
+        "img": "images/catalog/082.png",
+        "evolvesFrom": "081",
+        "method": "High friendship"
       },
       {
         "num": "083",
         "name": "Pinkurill",
-        "img": "images/catalog/083.png"
+        "img": "images/catalog/083.png",
+        "evolvesFrom": "082",
+        "method": "Level up knowing Mach Punch"
       }
     ],
     "pokemonTypes": [
@@ -2495,12 +2694,15 @@
       {
         "num": "091",
         "name": "Erixá",
-        "img": "images/catalog/091.png"
+        "img": "images/catalog/091.png",
+        "evolvesFrom": "090",
+        "level": 14
       },
       {
         "num": "092",
         "name": "Oxirá",
-        "img": "images/catalog/092.png"
+        "img": "images/catalog/092.png",
+        "evolvesFrom": "091"
       }
     ],
     "pokemonTypes": [
@@ -2527,12 +2729,15 @@
       {
         "num": "091",
         "name": "Erixá",
-        "img": "images/catalog/091.png"
+        "img": "images/catalog/091.png",
+        "evolvesFrom": "090",
+        "level": 14
       },
       {
         "num": "092",
         "name": "Oxirá",
-        "img": "images/catalog/092.png"
+        "img": "images/catalog/092.png",
+        "evolvesFrom": "091"
       }
     ],
     "pokemonTypes": [
@@ -2559,12 +2764,15 @@
       {
         "num": "091",
         "name": "Erixá",
-        "img": "images/catalog/091.png"
+        "img": "images/catalog/091.png",
+        "evolvesFrom": "090",
+        "level": 14
       },
       {
         "num": "092",
         "name": "Oxirá",
-        "img": "images/catalog/092.png"
+        "img": "images/catalog/092.png",
+        "evolvesFrom": "091"
       }
     ],
     "pokemonTypes": [
@@ -2592,7 +2800,9 @@
       {
         "num": "094",
         "name": "Especobra",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "093",
+        "level": 65
       }
     ],
     "pokemonTypes": [
@@ -2619,7 +2829,9 @@
       {
         "num": "094",
         "name": "Especobra",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "093",
+        "level": 65
       }
     ],
     "pokemonTypes": [
@@ -2646,12 +2858,16 @@
       {
         "num": "096",
         "name": "Hesalyda",
-        "img": "images/catalog/096.png"
+        "img": "images/catalog/096.png",
+        "evolvesFrom": "095",
+        "level": 17
       },
       {
         "num": "097",
         "name": "Fluttyrosa",
-        "img": "images/catalog/097.png"
+        "img": "images/catalog/097.png",
+        "evolvesFrom": "096",
+        "level": 34
       }
     ],
     "pokemonTypes": [
@@ -2678,12 +2894,16 @@
       {
         "num": "096",
         "name": "Hesalyda",
-        "img": "images/catalog/096.png"
+        "img": "images/catalog/096.png",
+        "evolvesFrom": "095",
+        "level": 17
       },
       {
         "num": "097",
         "name": "Fluttyrosa",
-        "img": "images/catalog/097.png"
+        "img": "images/catalog/097.png",
+        "evolvesFrom": "096",
+        "level": 34
       }
     ],
     "pokemonTypes": [
@@ -2711,12 +2931,16 @@
       {
         "num": "096",
         "name": "Hesalyda",
-        "img": "images/catalog/096.png"
+        "img": "images/catalog/096.png",
+        "evolvesFrom": "095",
+        "level": 17
       },
       {
         "num": "097",
         "name": "Fluttyrosa",
-        "img": "images/catalog/097.png"
+        "img": "images/catalog/097.png",
+        "evolvesFrom": "096",
+        "level": 34
       }
     ],
     "pokemonTypes": [
@@ -2794,7 +3018,9 @@
       {
         "num": "102",
         "name": "Fleutterina",
-        "img": "images/catalog/102.png"
+        "img": "images/catalog/102.png",
+        "evolvesFrom": "101",
+        "method": "Cottonbee in the party"
       }
     ],
     "pokemonTypes": [
@@ -2821,7 +3047,9 @@
       {
         "num": "102",
         "name": "Fleutterina",
-        "img": "images/catalog/102.png"
+        "img": "images/catalog/102.png",
+        "evolvesFrom": "101",
+        "method": "Cottonbee in the party"
       }
     ],
     "pokemonTypes": [
@@ -2849,7 +3077,8 @@
       {
         "num": "104",
         "name": "Mancacttaru",
-        "img": "images/catalog/104.png"
+        "img": "images/catalog/104.png",
+        "evolvesFrom": "103"
       }
     ],
     "pokemonTypes": [
@@ -2876,7 +3105,8 @@
       {
         "num": "104",
         "name": "Mancacttaru",
-        "img": "images/catalog/104.png"
+        "img": "images/catalog/104.png",
+        "evolvesFrom": "103"
       }
     ],
     "pokemonTypes": [
@@ -2932,7 +3162,9 @@
       {
         "num": "108",
         "name": "Lagarto do sertão",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "107",
+        "method": "Fire Stone"
       }
     ],
     "pokemonTypes": [
@@ -2959,7 +3191,9 @@
       {
         "num": "108",
         "name": "Lagarto do sertão",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "107",
+        "method": "Fire Stone"
       }
     ],
     "pokemonTypes": [
@@ -2997,7 +3231,7 @@
   },
   {
     "num": "111",
-    "name": "Scyther (Regional)",
+    "name": "Scyther",
     "img": "images/catalog/111.png",
     "shiny": "images/catalog/111_s.png",
     "altForm": "",
@@ -3049,7 +3283,8 @@
       {
         "num": "114",
         "name": "Tamadunya",
-        "img": "images/catalog/114.png"
+        "img": "images/catalog/114.png",
+        "evolvesFrom": "113"
       }
     ],
     "pokemonTypes": [
@@ -3077,7 +3312,8 @@
       {
         "num": "114",
         "name": "Tamadunya",
-        "img": "images/catalog/114.png"
+        "img": "images/catalog/114.png",
+        "evolvesFrom": "113"
       }
     ],
     "pokemonTypes": [
@@ -3087,7 +3323,7 @@
   },
   {
     "num": "115",
-    "name": "Lickitung (Regional)",
+    "name": "Lickitung",
     "img": "images/pkmn-img/placeholder.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
@@ -3099,13 +3335,15 @@
     "evolution": [
       {
         "num": "115",
-        "name": "Lickitung (Regional)",
+        "name": "Lickitung",
         "img": "images/pkmn-img/placeholder.png"
       },
       {
         "num": "116",
         "name": "Teguatung",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "115",
+        "method": "Learn Body Slam"
       }
     ],
     "pokemonTypes": [
@@ -3126,13 +3364,15 @@
     "evolution": [
       {
         "num": "115",
-        "name": "Lickitung (Regional)",
+        "name": "Lickitung",
         "img": "images/pkmn-img/placeholder.png"
       },
       {
         "num": "116",
         "name": "Teguatung",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "115",
+        "method": "Learn Body Slam"
       }
     ],
     "pokemonTypes": [
@@ -3159,18 +3399,26 @@
       },
       {
         "num": "118",
-        "name": "Miltank (Regional)",
-        "img": "images/catalog/118.png"
+        "name": "Miltank",
+        "img": "images/catalog/118.png",
+        "evolvesFrom": "117",
+        "level": 30,
+        "method": "Female"
       },
       {
         "num": "119",
-        "name": "Tauros (Regional)",
-        "img": "images/catalog/119.png"
+        "name": "Tauros",
+        "img": "images/catalog/119.png",
+        "evolvesFrom": "117",
+        "level": 30,
+        "method": "Male"
       },
       {
         "num": "120",
         "name": "Nellauros",
-        "img": "images/catalog/120.png"
+        "img": "images/catalog/120.png",
+        "evolvesFrom": "119",
+        "level": 54
       }
     ],
     "pokemonTypes": [
@@ -3179,7 +3427,7 @@
   },
   {
     "num": "118",
-    "name": "Miltank (Regional)",
+    "name": "Miltank",
     "img": "images/catalog/118.png",
     "shiny": "images/catalog/118_s.png",
     "altForm": "",
@@ -3196,18 +3444,26 @@
       },
       {
         "num": "118",
-        "name": "Miltank (Regional)",
-        "img": "images/catalog/118.png"
+        "name": "Miltank",
+        "img": "images/catalog/118.png",
+        "evolvesFrom": "117",
+        "level": 30,
+        "method": "Female"
       },
       {
         "num": "119",
-        "name": "Tauros (Regional)",
-        "img": "images/catalog/119.png"
+        "name": "Tauros",
+        "img": "images/catalog/119.png",
+        "evolvesFrom": "117",
+        "level": 30,
+        "method": "Male"
       },
       {
         "num": "120",
         "name": "Nellauros",
-        "img": "images/catalog/120.png"
+        "img": "images/catalog/120.png",
+        "evolvesFrom": "119",
+        "level": 54
       }
     ],
     "pokemonTypes": [
@@ -3217,7 +3473,7 @@
   },
   {
     "num": "119",
-    "name": "Tauros (Regional)",
+    "name": "Tauros",
     "img": "images/catalog/119.png",
     "shiny": "images/catalog/119_s.png",
     "altForm": "",
@@ -3234,18 +3490,26 @@
       },
       {
         "num": "118",
-        "name": "Miltank (Regional)",
-        "img": "images/catalog/118.png"
+        "name": "Miltank",
+        "img": "images/catalog/118.png",
+        "evolvesFrom": "117",
+        "level": 30,
+        "method": "Female"
       },
       {
         "num": "119",
-        "name": "Tauros (Regional)",
-        "img": "images/catalog/119.png"
+        "name": "Tauros",
+        "img": "images/catalog/119.png",
+        "evolvesFrom": "117",
+        "level": 30,
+        "method": "Male"
       },
       {
         "num": "120",
         "name": "Nellauros",
-        "img": "images/catalog/120.png"
+        "img": "images/catalog/120.png",
+        "evolvesFrom": "119",
+        "level": 54
       }
     ],
     "pokemonTypes": [
@@ -3272,18 +3536,26 @@
       },
       {
         "num": "118",
-        "name": "Miltank (Regional)",
-        "img": "images/catalog/118.png"
+        "name": "Miltank",
+        "img": "images/catalog/118.png",
+        "evolvesFrom": "117",
+        "level": 30,
+        "method": "Female"
       },
       {
         "num": "119",
-        "name": "Tauros (Regional)",
-        "img": "images/catalog/119.png"
+        "name": "Tauros",
+        "img": "images/catalog/119.png",
+        "evolvesFrom": "117",
+        "level": 30,
+        "method": "Male"
       },
       {
         "num": "120",
         "name": "Nellauros",
-        "img": "images/catalog/120.png"
+        "img": "images/catalog/120.png",
+        "evolvesFrom": "119",
+        "level": 54
       }
     ],
     "pokemonTypes": [
@@ -3335,7 +3607,7 @@
   },
   {
     "num": "124",
-    "name": "Oinkologne (Macho)",
+    "name": "Oinkologne",
     "img": "images/pkmn-img/placeholder.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "images/pkmn-img/placeholder.png",
@@ -3445,7 +3717,7 @@
   },
   {
     "num": "130",
-    "name": "Larvitar (Regional)",
+    "name": "Larvitar",
     "img": "images/catalog/130.png",
     "shiny": "images/catalog/130_s.png",
     "altForm": "",
@@ -3457,18 +3729,22 @@
     "evolution": [
       {
         "num": "130",
-        "name": "Larvitar (Regional)",
+        "name": "Larvitar",
         "img": "images/catalog/130.png"
       },
       {
         "num": "131",
         "name": "Chrisalytar",
-        "img": "images/catalog/131.png"
+        "img": "images/catalog/131.png",
+        "evolvesFrom": "130",
+        "level": 35
       },
       {
         "num": "132",
         "name": "Indomitar",
-        "img": "images/catalog/132.png"
+        "img": "images/catalog/132.png",
+        "evolvesFrom": "131",
+        "level": 55
       }
     ],
     "pokemonTypes": [
@@ -3490,18 +3766,22 @@
     "evolution": [
       {
         "num": "130",
-        "name": "Larvitar (Regional)",
+        "name": "Larvitar",
         "img": "images/catalog/130.png"
       },
       {
         "num": "131",
         "name": "Chrisalytar",
-        "img": "images/catalog/131.png"
+        "img": "images/catalog/131.png",
+        "evolvesFrom": "130",
+        "level": 35
       },
       {
         "num": "132",
         "name": "Indomitar",
-        "img": "images/catalog/132.png"
+        "img": "images/catalog/132.png",
+        "evolvesFrom": "131",
+        "level": 55
       }
     ],
     "pokemonTypes": [
@@ -3523,18 +3803,22 @@
     "evolution": [
       {
         "num": "130",
-        "name": "Larvitar (Regional)",
+        "name": "Larvitar",
         "img": "images/catalog/130.png"
       },
       {
         "num": "131",
         "name": "Chrisalytar",
-        "img": "images/catalog/131.png"
+        "img": "images/catalog/131.png",
+        "evolvesFrom": "130",
+        "level": 35
       },
       {
         "num": "132",
         "name": "Indomitar",
-        "img": "images/catalog/132.png"
+        "img": "images/catalog/132.png",
+        "evolvesFrom": "131",
+        "level": 55
       }
     ],
     "pokemonTypes": [
@@ -3562,12 +3846,16 @@
       {
         "num": "134",
         "name": "Teirudon",
-        "img": "images/catalog/134.png"
+        "img": "images/catalog/134.png",
+        "evolvesFrom": "133",
+        "level": 35
       },
       {
         "num": "135",
         "name": "Kalarudon",
-        "img": "images/catalog/135.png"
+        "img": "images/catalog/135.png",
+        "evolvesFrom": "134",
+        "level": 55
       }
     ],
     "pokemonTypes": [
@@ -3594,12 +3882,16 @@
       {
         "num": "134",
         "name": "Teirudon",
-        "img": "images/catalog/134.png"
+        "img": "images/catalog/134.png",
+        "evolvesFrom": "133",
+        "level": 35
       },
       {
         "num": "135",
         "name": "Kalarudon",
-        "img": "images/catalog/135.png"
+        "img": "images/catalog/135.png",
+        "evolvesFrom": "134",
+        "level": 55
       }
     ],
     "pokemonTypes": [
@@ -3626,12 +3918,16 @@
       {
         "num": "134",
         "name": "Teirudon",
-        "img": "images/catalog/134.png"
+        "img": "images/catalog/134.png",
+        "evolvesFrom": "133",
+        "level": 35
       },
       {
         "num": "135",
         "name": "Kalarudon",
-        "img": "images/catalog/135.png"
+        "img": "images/catalog/135.png",
+        "evolvesFrom": "134",
+        "level": 55
       }
     ],
     "pokemonTypes": [
@@ -3658,12 +3954,16 @@
       {
         "num": "137",
         "name": "Popsillite",
-        "img": "images/catalog/137.png"
+        "img": "images/catalog/137.png",
+        "evolvesFrom": "136",
+        "level": 18
       },
       {
         "num": "138",
         "name": "Popsplate",
-        "img": "images/catalog/138.png"
+        "img": "images/catalog/138.png",
+        "evolvesFrom": "137",
+        "level": 40
       }
     ],
     "pokemonTypes": [
@@ -3690,12 +3990,16 @@
       {
         "num": "137",
         "name": "Popsillite",
-        "img": "images/catalog/137.png"
+        "img": "images/catalog/137.png",
+        "evolvesFrom": "136",
+        "level": 18
       },
       {
         "num": "138",
         "name": "Popsplate",
-        "img": "images/catalog/138.png"
+        "img": "images/catalog/138.png",
+        "evolvesFrom": "137",
+        "level": 40
       }
     ],
     "pokemonTypes": [
@@ -3722,12 +4026,16 @@
       {
         "num": "137",
         "name": "Popsillite",
-        "img": "images/catalog/137.png"
+        "img": "images/catalog/137.png",
+        "evolvesFrom": "136",
+        "level": 18
       },
       {
         "num": "138",
         "name": "Popsplate",
-        "img": "images/catalog/138.png"
+        "img": "images/catalog/138.png",
+        "evolvesFrom": "137",
+        "level": 40
       }
     ],
     "pokemonTypes": [
@@ -3736,7 +4044,7 @@
   },
   {
     "num": "139",
-    "name": "Munchlax (Regional)",
+    "name": "Munchlax",
     "img": "images/catalog/139.png",
     "shiny": "images/catalog/139_s.png",
     "altForm": "",
@@ -3748,13 +4056,14 @@
     "evolution": [
       {
         "num": "139",
-        "name": "Munchlax (Regional)",
+        "name": "Munchlax",
         "img": "images/catalog/139.png"
       },
       {
         "num": "140",
-        "name": "Snorlax (Regional)",
-        "img": "images/catalog/140.png"
+        "name": "Snorlax",
+        "img": "images/catalog/140.png",
+        "evolvesFrom": "139"
       }
     ],
     "pokemonTypes": [
@@ -3763,7 +4072,7 @@
   },
   {
     "num": "140",
-    "name": "Snorlax (Regional)",
+    "name": "Snorlax",
     "img": "images/catalog/140.png",
     "shiny": "images/catalog/140_s.png",
     "altForm": "",
@@ -3775,13 +4084,14 @@
     "evolution": [
       {
         "num": "139",
-        "name": "Munchlax (Regional)",
+        "name": "Munchlax",
         "img": "images/catalog/139.png"
       },
       {
         "num": "140",
-        "name": "Snorlax (Regional)",
-        "img": "images/catalog/140.png"
+        "name": "Snorlax",
+        "img": "images/catalog/140.png",
+        "evolvesFrom": "139"
       }
     ],
     "pokemonTypes": [
@@ -3809,7 +4119,9 @@
       {
         "num": "142",
         "name": "Rhynoblade",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "141",
+        "level": 38
       }
     ],
     "pokemonTypes": [
@@ -3837,7 +4149,9 @@
       {
         "num": "142",
         "name": "Rhynoblade",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/pkmn-img/placeholder.png",
+        "evolvesFrom": "141",
+        "level": 38
       }
     ],
     "pokemonTypes": [
@@ -3865,7 +4179,9 @@
       {
         "num": "144",
         "name": "Armadonto",
-        "img": "images/catalog/144.png"
+        "img": "images/catalog/144.png",
+        "evolvesFrom": "143",
+        "level": 38
       }
     ],
     "pokemonTypes": [
@@ -3893,7 +4209,9 @@
       {
         "num": "144",
         "name": "Armadonto",
-        "img": "images/catalog/144.png"
+        "img": "images/catalog/144.png",
+        "evolvesFrom": "143",
+        "level": 38
       }
     ],
     "pokemonTypes": [

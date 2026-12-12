@@ -1,5 +1,5 @@
 import { displayName, pokemons, typeName } from '../catalog';
-import { TypeBadges } from './Summary';
+import { TypeBadges } from './TypeBadges';
 import { useState } from 'react';
 import { PokemonImage } from './PokemonImage';
 
