@@ -24,6 +24,7 @@ export interface PokemonForm extends PokemonDetails {
 
 export interface Pokemon extends PokemonDetails {
   num: string;
+  baseFormLabel?: string;
   img: string;
   shiny: string;
   altForm: string;

@@ -26,6 +26,8 @@ export default function App() {
   const variant = variants.find((item) => item.id === variantId) ?? variants[0];
   const activeForm = variant.id.startsWith('alternate') ? pokemon.forms?.[0] : undefined;
   const displayedPokemon = activeForm ? { ...pokemon, ...activeForm } : pokemon;
+  const formLabel = activeForm?.label ?? pokemon.baseFormLabel;
+  const artworkLabel = formLabel ? `${formLabel}${variant.id.includes('shiny') ? ' · Shiny' : ''}` : `${variant.label} appearance`;
 
   function openPokemon(num: string, nextVariant = 'normal') {
     pendingVariant.current = window.location.hash === `#pokemon/${num}` ? 'normal' : nextVariant;
@@ -89,7 +91,7 @@ export default function App() {
           <Pokeball className="stage-watermark" />
           <span className="stage-index" aria-hidden="true">{pokemon.num}</span>
           <PokemonImage key={`${pokemon.num}-${variant.id}`} className="pokemon-artwork" path={variant.image} label={`${displayName(displayedPokemon.name)} — ${variant.label}`} />
-          <div className="artwork-caption flex items-center gap-2">{variant.id.includes('shiny') && <Icon name="sparkle" />}<span>{variant.label} appearance</span></div>
+          <div className="artwork-caption flex items-center gap-2" aria-live="polite">{variant.id.includes('shiny') && <Icon name="sparkle" />}<span>{artworkLabel}</span></div>
         </section>
         <footer className="detail-footer flex flex-wrap items-center justify-between gap-3">
           <span><span className="footer-dot" />{pokemon.num} <span className="footer-divider">/</span> {pokemons.length} species</span>

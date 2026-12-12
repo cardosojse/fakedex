@@ -3622,8 +3622,8 @@
     "forms": [
       {
         "id": "alternate",
-        "label": "Fêmea",
-        "name": "Oinkologne (Fêmea)",
+        "label": "Alternate",
+        "name": "Oinkologne",
         "category": null,
         "ability": null,
         "height": null,
@@ -4535,7 +4535,8 @@
           "images/pkmn-type/psychic.png"
         ]
       }
-    ]
+    ],
+    "baseFormLabel": "Mortal Form"
   },
   {
     "num": "163",
@@ -4568,7 +4569,8 @@
           "images/pkmn-type/dark.png"
         ]
       }
-    ]
+    ],
+    "baseFormLabel": "Mortal Form"
   },
   {
     "num": "164",

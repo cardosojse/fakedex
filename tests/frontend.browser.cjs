@@ -54,6 +54,7 @@ async function main() {
     await page.getByRole('button', { name: 'Eternal Form shiny appearance', exact: true }).click();
     await imageReady();
     assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith('162_es.png'));
+    assert.equal(await page.locator('.artwork-caption').innerText(), 'Eternal Form · Shiny');
     assert.equal(await page.locator('.variant-button').count(), 4);
     await noOverflow();
     await page.screenshot({ path: '/tmp/fakedex-desktop-variants.png', fullPage: true, animations: 'disabled' });
@@ -136,6 +137,10 @@ async function main() {
     assert.equal(await page.getByRole('button', { name: 'Eternal Form appearance', exact: true }).getAttribute('aria-pressed'), 'true');
     await evolution.getByRole('button', { name: 'View Stray Dog (Mortal Form)', exact: true }).click();
     await page.getByRole('heading', { name: 'Stray Dog (Mortal Form)', exact: true }).waitFor();
+    assert.equal(await page.locator('.artwork-caption').innerText(), 'Mortal Form');
+    await page.getByRole('button', { name: 'Shiny appearance', exact: true }).click();
+    assert.equal(await page.locator('.artwork-caption').innerText(), 'Mortal Form · Shiny');
+    await page.getByRole('button', { name: 'Original appearance', exact: true }).click();
     await evolution.screenshot({ path: '/tmp/fakedex-evolution-forms-mobile.png' });
     assert.deepEqual(errors, []);
     console.log('Passed: production subdirectory, desktop/mobile (320/390/760/1440px), navigation, wraparound, keyboard, evolutions, forms, variants, search, filters, legacy catalog URL, images and console.');
