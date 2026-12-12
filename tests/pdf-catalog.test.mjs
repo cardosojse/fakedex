@@ -14,9 +14,15 @@ test('the PDF catalog covers the 166 positions without losing duplicate-number f
   assert.equal(byNum('095').name, 'Rosagarta');
   assert.equal(byNum('096').name, 'Hesalyda');
   assert.equal(byNum('166').name, 'Wysflame');
+  assert.equal(byNum('098').name, 'Morutindra');
+  assert.equal(byNum('098').category, 'Graceful Pokémon');
+  assert.deepEqual(byNum('098').pokemonTypes, ['images/pkmn-type/flying.png', 'images/pkmn-type/dragon.png']);
+  assert.equal(byNum('075').forms[0].name, 'Drifblim');
+  assert.equal(byNum('075').forms[0].label, 'Burst Form');
   for (const entry of source.entries) {
     const pokemon = byNum(entry.num);
-    const catalogName = entry.name.replace(/\s*\((?:regional|hisui|macho|fêmea)\)/gi, '').trim();
+    const referenceName = entry.num === '098' ? 'Morutindra' : entry.name;
+    const catalogName = referenceName.replace(/\s*\((?:regional|hisui|macho|fêmea|mortal form|eternal form)\)/gi, '').replace(/\s+Burst Form$/, '').trim();
     assert.ok([pokemon.name, ...(pokemon.forms ?? []).map((form) => form.name)].includes(catalogName));
   }
 });

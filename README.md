@@ -28,6 +28,8 @@ Na ficha, as setas acima e abaixo da Pokébola mudam de espécie. As teclas dire
 
 Os dados seguem o documento de referência `CONCEITO + DEX ENTRY-1.pdf`, com 166 posições regionais. Nomes, categorias, habilidades (incluindo as ocultas), medidas, tipos e os 20 textos `FLAVOR` foram transcritos do PDF. Não foram acrescentados stats, movesets ou informações de fontes externas.
 
+As categorias são exibidas em inglês, com tradução dos termos em português e correção de grafia. Por atualização do autor, a posição 098 usa Morutindra, categoria Graceful Pokémon e tipos Flying / Dragon. Os nomes exibidos omitem as indicações regionais, de sexo e de forma; as formas nomeadas continuam identificadas na legenda abaixo da ilustração.
+
 Campos não preenchidos no PDF são `null`; tipos não definidos são `[]`. A interface mostra “Not specified” nesses casos e exibe a descrição somente quando existe. As observações e as páginas de origem estão em `scripts/catalog-source.json`.
 
 O PDF pula 095 e imprime 096 tanto em Rosagarta quanto em Hesalyda: o catálogo usa Rosagarta em 095 e Hesalyda em 096, preservando a ordem. Entradas repetidas de Drifblim (075), Oinkologne (124), Stray Dog (162) e Stray Cat (163) são formas alternativas da mesma espécie. As informações específicas de forma ficam em `forms`, e o sumário acompanha a variante selecionada.

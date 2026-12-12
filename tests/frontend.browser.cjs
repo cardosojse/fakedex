@@ -65,7 +65,7 @@ async function main() {
     await page.getByRole('button', { name: 'Eternal Form appearance', exact: true }).click();
     await imageReady();
     assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith('163_e.png'));
-    await page.getByRole('heading', { name: 'Stray Cat (Eternal Form)', exact: true }).waitFor();
+    await page.getByRole('heading', { name: 'Stray Cat', exact: true }).waitFor();
     assert.deepEqual(await page.locator('.summary-table dd').nth(1).locator('img').evaluateAll((images) => images.map((image) => image.alt)), ['psychic', 'dark']);
     await page.goto(base + '#pokemon/026');
     await page.getByRole('region', { name: 'Pokédex description', exact: true }).waitFor();
@@ -132,11 +132,11 @@ async function main() {
       }
     }
     assert.deepEqual(await evolution.locator('.evolution-arrows span').allTextContents(), ['→', '←']);
-    await evolution.getByRole('button', { name: 'View Stray Dog (Eternal Form)', exact: true }).click();
-    await page.getByRole('heading', { name: 'Stray Dog (Eternal Form)', exact: true }).waitFor();
+    await evolution.getByRole('button', { name: 'View Stray Dog', exact: true }).nth(1).click();
+    await page.getByRole('heading', { name: 'Stray Dog', exact: true }).waitFor();
     assert.equal(await page.getByRole('button', { name: 'Eternal Form appearance', exact: true }).getAttribute('aria-pressed'), 'true');
-    await evolution.getByRole('button', { name: 'View Stray Dog (Mortal Form)', exact: true }).click();
-    await page.getByRole('heading', { name: 'Stray Dog (Mortal Form)', exact: true }).waitFor();
+    await evolution.getByRole('button', { name: 'View Stray Dog', exact: true }).nth(0).click();
+    await page.getByRole('heading', { name: 'Stray Dog', exact: true }).waitFor();
     assert.equal(await page.locator('.artwork-caption').innerText(), 'Mortal Form');
     await page.getByRole('button', { name: 'Shiny appearance', exact: true }).click();
     assert.equal(await page.locator('.artwork-caption').innerText(), 'Mortal Form · Shiny');
