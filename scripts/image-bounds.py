@@ -15,6 +15,10 @@ for path in sorted(paths):
     with Image.open(root / 'public' / path) as original:
         image = original.convert('RGBA')
         box = image.getbbox()
+        # Kalarudon's normal export has faint stray pixels far to the right.
+        # Ignore that export residue when framing, keeping the PNG untouched.
+        if path == 'images/catalog/135.png':
+            box = image.getchannel('A').point(lambda alpha: 255 if alpha > 30 else 0).getbbox()
         if box:
             left, top, right, bottom = box
             bounds[path] = dict(width=image.width, height=image.height, left=left, top=top, right=right, bottom=bottom)

@@ -212,6 +212,7 @@ export default function App() {
             />
             <section
               className="artwork-stage"
+              data-species={pokemon.num}
               aria-label={`${displayName(displayedPokemon.name)} illustration`}
             >
               <div className="stage-grid" aria-hidden="true" />

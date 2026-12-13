@@ -9,7 +9,7 @@ const placeholder = 'images/pkmn-img/placeholder.png';
 const byNum = (num) => data.find((pokemon) => pokemon.num === num);
 
 test('imported images retain archive bytes and the current species number', () => {
-  assert.deepEqual(imported.counts, { img: 133, shiny: 113, altForm: 2, altFormShiny: 2 });
+  assert.deepEqual(imported.counts, { img: 134, shiny: 114, altForm: 2, altFormShiny: 2 });
   const selected = new Set();
   for (const entry of imported.entries) {
     assert.equal(byNum(entry.num)[entry.field], entry.path);

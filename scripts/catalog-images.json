@@ -1,8 +1,8 @@
 {
   "policy": "Updated root artwork and corrected SHINY archive take precedence over previously verified images. Match current species numbers, normalize 19_s to 019_s and _e_s to _es. Preserve verified older art where no replacement was supplied. Do not import beta art or unverified legacy shinies. Directly supplied numbered artwork takes precedence; transparent margins are cropped in display bounds while source PNG bytes are preserved.",
   "counts": {
-    "img": 133,
-    "shiny": 113,
+    "img": 134,
+    "shiny": 114,
     "altForm": 2,
     "altFormShiny": 2
   },
@@ -23,7 +23,6 @@
     "087",
     "088",
     "089",
-    "099",
     "105",
     "106",
     "108",
@@ -69,7 +68,6 @@
     "088",
     "089",
     "092",
-    "099",
     "101",
     "103",
     "105",
@@ -1322,6 +1320,22 @@
       "sha256": "e275333a10a623f0ba96723f2387e3e48547b97bd40818029d96f645e4d50cfd"
     },
     {
+      "num": "099",
+      "field": "img",
+      "path": "images/catalog/099.png",
+      "source": "099.png",
+      "archive": "drive-download-20261213T171415Z-1-001.zip",
+      "sha256": "12770139166c2dfeb3d44d3fbbfad3e01e7f12204fcf180156bd18e886c5d4a2"
+    },
+    {
+      "num": "099",
+      "field": "shiny",
+      "path": "images/catalog/099_s.png",
+      "source": "099_s.png",
+      "archive": "drive-download-20261213T171415Z-1-001.zip",
+      "sha256": "6237052a62416f607228a474e1ddf96298e0d8187858157900b0ebb45a5c4fa7"
+    },
+    {
       "num": "100",
       "field": "img",
       "path": "images/catalog/100.png",
@@ -2441,7 +2455,8 @@
     "SHINY-20261211T234040Z-1-001.zip",
     "drive-download-20261213T131838Z-1-001.zip",
     "drive-download-20261213T131753Z-1-001.zip",
-    "drive-download-20261213T132029Z-1-001.zip"
+    "drive-download-20261213T132029Z-1-001.zip",
+    "drive-download-20261213T171415Z-1-001.zip"
   ],
   "deliveries": [
     "drive-download-20261213T131401Z-1-001"

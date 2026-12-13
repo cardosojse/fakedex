@@ -1223,6 +1223,22 @@
     "right": 2459,
     "bottom": 2092
   },
+  "images/catalog/099.png": {
+    "width": 2532,
+    "height": 1986,
+    "left": 1129,
+    "top": 668,
+    "right": 1412,
+    "bottom": 1170
+  },
+  "images/catalog/099_s.png": {
+    "width": 2532,
+    "height": 1986,
+    "left": 1129,
+    "top": 668,
+    "right": 1412,
+    "bottom": 1170
+  },
   "images/catalog/100.png": {
     "width": 2795,
     "height": 2240,
@@ -1538,9 +1554,9 @@
   "images/catalog/135.png": {
     "width": 2388,
     "height": 1668,
-    "left": 803,
+    "left": 804,
     "top": 441,
-    "right": 2005,
+    "right": 1465,
     "bottom": 1282
   },
   "images/catalog/135_s.png": {

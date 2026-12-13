@@ -2723,6 +2723,19 @@
         "shiny"
       ],
       "framing": "Transparent margins cropped by display bounds; source PNG bytes preserved."
+    },
+    {
+      "archives": [
+        "drive-download-20261213T171415Z-1-001.zip"
+      ],
+      "species": [
+        "099"
+      ],
+      "variants": [
+        "img",
+        "shiny"
+      ],
+      "framing": "Transparent margins cropped by display bounds; source PNG bytes preserved."
     }
   ]
 }

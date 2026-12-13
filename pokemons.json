@@ -2682,7 +2682,7 @@
   },
   {
     "num": "090",
-    "name": "Eriré",
+    "name": "Orirê",
     "img": "images/catalog/090.png",
     "shiny": "images/catalog/090_s.png",
     "altForm": "",
@@ -2717,7 +2717,7 @@
   },
   {
     "num": "091",
-    "name": "Erixá",
+    "name": "Jaguerê",
     "img": "images/catalog/091.png",
     "shiny": "images/catalog/091_s.png",
     "altForm": "",
@@ -2747,7 +2747,8 @@
       }
     ],
     "pokemonTypes": [
-      "images/pkmn-type/psychic.png"
+      "images/pkmn-type/psychic.png",
+      "images/pkmn-type/fighting.png"
     ]
   },
   {
@@ -2961,7 +2962,7 @@
     "shiny": "images/catalog/098_s.png",
     "altForm": "",
     "category": "Graceful Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Serene Grace / Aerilate (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2974,8 +2975,8 @@
   {
     "num": "099",
     "name": "Larbabee",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/099.png",
+    "shiny": "images/catalog/099_s.png",
     "altForm": "",
     "category": "Larva Pokémon",
     "ability": "Sap Sipper / Tinted Lens (H)",
@@ -2986,7 +2987,7 @@
       {
         "num": "099",
         "name": "Larbabee",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/099.png"
       },
       {
         "num": "100",
@@ -3015,7 +3016,7 @@
       {
         "num": "099",
         "name": "Larbabee",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/099.png"
       },
       {
         "num": "100",

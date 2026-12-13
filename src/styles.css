@@ -178,12 +178,15 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
   .summary-table dd { font-size: 15px; padding: 13px 20px; }
   .evolution-section { margin-top: 23px; }
   .evolution-section::before { left: -24px; }
-  .evolution-image { width: 84px; height: 84px; }
   .evolution-name { font-size: 12px; }
-  .evolution-connector { flex-basis: 30px; padding-top: 27px; }
-  .evolution-list { gap: 0; }
-  .evolution-image { height: auto; }
-  .evolution-types .type-badge img { width: 49px; }
+  .evolution-list { flex-direction: column; align-items: center; gap: 12px; }
+  .evolution-list + .evolution-list { margin-top: 28px; padding-top: 24px; border-top: 1px solid #69958235; }
+  .evolution-card { flex: none; width: 100%; max-width: 180px; }
+  .evolution-image { width: 100px; height: 100px; }
+  .evolution-connector, .evolution-forms .evolution-connector { flex: none; align-self: center; width: 180px; max-width: 100%; padding-top: 0; padding-block: 6px; }
+  .evolution-arrows { transform: rotate(90deg); }
+  .evolution-method { margin-top: 12px; font-size: 11px; }
+  .evolution-types .type-badge img { width: 60px; }
   .detail-footer { grid-row: 5; grid-column: 1; padding: 20px 24px; background: linear-gradient(110deg, #699582 0%, #699582 48%, #5b8572 48%, #5b8572 54%, #fff3b3 54%); font-size: 11px; }
   .keyboard-hint { display: none; }
   .detail-footer a { font-size: 11px; margin-left: 0; gap: 7px; }
@@ -213,8 +216,12 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
 .evolution-image .framed-image { width: 100%; height: 100%; }
 .catalog-art .framed-image { width: 100%; height: 100%; padding: 15px; }
 .pokemon-artwork.framed-image { width: 57%; height: 350px; }
+.artwork-stage[data-species="098"] .pokemon-artwork.framed-image,
+.artwork-stage[data-species="144"] .pokemon-artwork.framed-image { width: 80%; height: 420px; }
 @media (max-width: 760px) {
   .pokemon-artwork.framed-image { width: 56%; height: 72%; }
+  .artwork-stage[data-species="098"] .pokemon-artwork.framed-image,
+  .artwork-stage[data-species="144"] .pokemon-artwork.framed-image { width: 82%; height: 76%; }
   .type-badge img { width: 97px; }
   .catalog-card .type-badge img { width: 74px; }
 }
