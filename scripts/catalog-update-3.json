@@ -963,6 +963,11 @@
         "ability": {
           "before": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
           "after": "Anticipation (1) / Justified (2) / Magic Guard (H)"
+        },
+        "name": {
+          "before": "Eriré",
+          "after": "Orirê",
+          "reason": "Name from CONCEITO + DEX ENTRY-3; synchronized in all evolution references."
         }
       }
     },
@@ -994,6 +999,11 @@
         "ability": {
           "before": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
           "after": "Anticipation (1) / Justified (2) / Magic Guard (H)"
+        },
+        "name": {
+          "before": "Erixá",
+          "after": "Jaguerê",
+          "reason": "Name from CONCEITO + DEX ENTRY-3; synchronized in all evolution references."
         }
       }
     },

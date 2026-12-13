@@ -25,7 +25,7 @@ test('the PDF catalog covers the 166 positions without losing duplicate-number f
     const renamed = update.entries.find((change) => change.num === entry.num)?.fields.name?.after;
     const referenceName = renamed ?? (entry.num === '098' ? 'Morutindra' : entry.name);
     const catalogName = referenceName.replace(/\s*\((?:regional|hisui|macho|fêmea|mortal form|eternal form|partner)\)/gi, '').replace(/\s+Burst Form$/, '').trim();
-    assert.ok([pokemon.name, ...(pokemon.forms ?? []).map((form) => form.name)].includes(catalogName));
+    assert.ok([pokemon.name, ...(pokemon.forms ?? []).map((form) => form.name)].includes(catalogName), `${entry.num}: expected documented name ${catalogName}`);
   }
 });
 

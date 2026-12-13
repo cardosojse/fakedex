@@ -9,7 +9,7 @@ const placeholder = 'images/pkmn-img/placeholder.png';
 const byNum = (num) => data.find((pokemon) => pokemon.num === num);
 
 test('imported images retain archive bytes and the current species number', () => {
-  assert.deepEqual(imported.counts, { img: 134, shiny: 114, altForm: 2, altFormShiny: 2 });
+  assert.deepEqual(imported.counts, { img: 134, shiny: 113, altForm: 2, altFormShiny: 2 });
   const selected = new Set();
   for (const entry of imported.entries) {
     assert.equal(byNum(entry.num)[entry.field], entry.path);
@@ -36,6 +36,11 @@ test('imported images retain archive bytes and the current species number', () =
 test('missing and mismatched archive variants keep their placeholders', () => {
   for (const num of imported.missingOriginals) assert.equal(byNum(num).img, placeholder);
   for (const num of imported.missingShinies) assert.equal(byNum(num).shiny, placeholder);
+  for (const num of imported.unavailableShinies) {
+    assert.equal(byNum(num).shiny, '');
+    assert.ok(!imported.entries.some((entry) => entry.num === num && entry.field === 'shiny'));
+  }
+  assert.ok(imported.unavailableShinies.includes('077'));
   assert.equal(byNum('039').shiny, placeholder); // SHINY/039_s is a different species.
   assert.equal(byNum('025').shiny, placeholder); // SHINY/025_s belongs to another position.
   assert.equal(byNum('162').altForm, 'images/catalog/162_e.png');
@@ -48,7 +53,7 @@ test('missing and mismatched archive variants keep their placeholders', () => {
 });
 
 test('corrected archives supply newly numbered shinies and replace updated artwork', () => {
-  for (const num of ['019', '077', '095', '098', '162', '163', '165']) {
+  for (const num of ['019', '095', '098', '162', '163', '165']) {
     assert.equal(byNum(num).shiny, `images/catalog/${num}_s.png`);
   }
   for (const num of ['077', '098', '120', '141', '165']) {

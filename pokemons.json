@@ -2305,7 +2305,7 @@
     "num": "077",
     "name": "Minnereon",
     "img": "images/catalog/077.png",
-    "shiny": "null",
+    "shiny": "",
     "altForm": "",
     "category": "Jewel Pokémon",
     "ability": "Solid Rock / Sturdy (H)",
@@ -2694,12 +2694,12 @@
     "evolution": [
       {
         "num": "090",
-        "name": "Eriré",
+        "name": "Orirê",
         "img": "images/catalog/090.png"
       },
       {
         "num": "091",
-        "name": "Erixá",
+        "name": "Jaguerê",
         "img": "images/catalog/091.png",
         "evolvesFrom": "090",
         "level": 14
@@ -2729,12 +2729,12 @@
     "evolution": [
       {
         "num": "090",
-        "name": "Eriré",
+        "name": "Orirê",
         "img": "images/catalog/090.png"
       },
       {
         "num": "091",
-        "name": "Erixá",
+        "name": "Jaguerê",
         "img": "images/catalog/091.png",
         "evolvesFrom": "090",
         "level": 14
@@ -2765,12 +2765,12 @@
     "evolution": [
       {
         "num": "090",
-        "name": "Eriré",
+        "name": "Orirê",
         "img": "images/catalog/090.png"
       },
       {
         "num": "091",
-        "name": "Erixá",
+        "name": "Jaguerê",
         "img": "images/catalog/091.png",
         "evolvesFrom": "090",
         "level": 14

@@ -26,6 +26,10 @@ test('the complete catalog has unique species numbers and valid evolution refere
 
 test('all original, shiny, alternate, type and evolution images exist locally', () => {
   for (const pokemon of pokemons) {
+    for (const field of ['img', 'shiny']) {
+      if (field === 'shiny' && pokemon[field] === '') continue;
+      assert.match(pokemon[field], /^images\/.+\.png$/, `${pokemon.num}: invalid ${field} path`);
+    }
     const paths = [pokemon.img, pokemon.shiny, pokemon.altForm, pokemon.altFormShiny, ...pokemon.pokemonTypes, ...pokemon.evolution.map((stage) => stage.img)].filter(Boolean);
     for (const path of paths) assert.ok(existsSync(fileURLToPath(new URL(path, root))), `${pokemon.num}: missing ${path}`);
   }

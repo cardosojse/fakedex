@@ -2,7 +2,7 @@
   "policy": "Updated root artwork and corrected SHINY archive take precedence over previously verified images. Match current species numbers, normalize 19_s to 019_s and _e_s to _es. Preserve verified older art where no replacement was supplied. Do not import beta art or unverified legacy shinies. Directly supplied numbered artwork takes precedence; transparent margins are cropped in display bounds while source PNG bytes are preserved.",
   "counts": {
     "img": 134,
-    "shiny": 114,
+    "shiny": 113,
     "altForm": 2,
     "altFormShiny": 2
   },
@@ -1078,14 +1078,6 @@
       "source": "077.png",
       "archive": "drive-download-20261211T234102Z-1-001.zip",
       "sha256": "10bcc72864df71905c777a3712974f0040042f8b0cc464cb4c90951b9f8f2290"
-    },
-    {
-      "num": "077",
-      "field": "shiny",
-      "path": "images/catalog/077_s.png",
-      "source": "SHINY/077_s.png",
-      "archive": "SHINY-20261211T234040Z-1-001.zip",
-      "sha256": "f28e4fd527a9c3a492bba0d08bfc7972b5b418102b74b4253dca7fa9d3b415a7"
     },
     {
       "num": "078",
@@ -2224,11 +2216,6 @@
       "archive": "IMAGENS INDIVIDUAIS-20261211T031735Z-1-001.zip"
     },
     {
-      "source": "IMAGENS INDIVIDUAIS/SHINY/077_s.png",
-      "reason": "Unverified legacy image from the older archive; not imported. Corrected replacements, when supplied, are recorded in entries.",
-      "archive": "IMAGENS INDIVIDUAIS-20261211T031735Z-1-001.zip"
-    },
-    {
       "source": "IMAGENS INDIVIDUAIS/SHINY/042_s.png",
       "reason": "Unverified legacy image from the older archive; not imported. Corrected replacements, when supplied, are recorded in entries.",
       "archive": "IMAGENS INDIVIDUAIS-20261211T031735Z-1-001.zip"
@@ -2460,5 +2447,8 @@
   ],
   "deliveries": [
     "drive-download-20261213T131401Z-1-001"
+  ],
+  "unavailableShinies": [
+    "077"
   ]
 }
