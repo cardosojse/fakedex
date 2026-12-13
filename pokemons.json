@@ -2305,7 +2305,7 @@
     "num": "077",
     "name": "Minnereon",
     "img": "images/catalog/077.png",
-    "shiny": "images/catalog/077_s.png",
+    "shiny": "null",
     "altForm": "",
     "category": "Jewel Pokémon",
     "ability": "Solid Rock / Sturdy (H)",
