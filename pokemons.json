@@ -819,13 +819,13 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Mean Bird Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Intimidate (1) / Keen Eye (2) / Moody (H)",
     "height": null,
     "weight": null,
     "description": null,
     "evolution": [],
     "pokemonTypes": [
-      "images/pkmn-type/water.png",
+      "images/pkmn-type/dark.png",
       "images/pkmn-type/flying.png"
     ]
   },
@@ -929,7 +929,7 @@
     "img": "images/catalog/029.png",
     "shiny": "images/catalog/029_s.png",
     "altForm": "",
-    "category": null,
+    "category": "Thread Pokémon",
     "ability": "Merciless / Berserk (H)",
     "height": "1,3 m",
     "weight": "47,5 kg",
@@ -1003,8 +1003,8 @@
     "img": "images/catalog/031.png",
     "shiny": "images/catalog/031_s.png",
     "altForm": "",
-    "category": "Cockroach Pokémon",
-    "ability": "Merciless / Poison Touch (H)",
+    "category": "Roach Pokémon",
+    "ability": "Defeatist (1) / Wimp Out (2) / Quick Feet (H)",
     "height": "1,5 m",
     "weight": "42,5 kg",
     "description": null,
@@ -1033,8 +1033,8 @@
     "img": "images/catalog/032.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
-    "category": null,
-    "ability": "Merciless / Poison Touch (H)",
+    "category": "Super Cockroach Pokémon",
+    "ability": "Toxic Boost (1) / Defiant (2) / Quick Feet (H)",
     "height": "1,5 m",
     "weight": "42,5 kg",
     "description": null,
@@ -1063,8 +1063,8 @@
     "img": "images/catalog/033.png",
     "shiny": "images/catalog/033_s.png",
     "altForm": "",
-    "category": null,
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "category": "Sprout Pokémon",
+    "ability": "Leaf Guard (1) / Weak Armor (2) / Harvest (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -1098,7 +1098,7 @@
     "shiny": "images/catalog/034_s.png",
     "altForm": "",
     "category": "Mangaba Tree Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Leaf Guard (1) / Green Thumb (2) / Harvest (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -1166,7 +1166,7 @@
     "img": "images/catalog/036.png",
     "shiny": "images/catalog/036_s.png",
     "altForm": "",
-    "category": null,
+    "category": "Ocelot Pokémon",
     "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
     "height": null,
     "weight": null,
@@ -1182,7 +1182,7 @@
     "img": "images/catalog/037.png",
     "shiny": "images/catalog/037_s.png",
     "altForm": "",
-    "category": null,
+    "category": "Capybara Pokémon",
     "ability": "Unaware (1) / Thick Fat (2) / Water Veil (H)",
     "height": null,
     "weight": null,
@@ -1524,7 +1524,7 @@
     "img": "images/catalog/051.png",
     "shiny": "images/catalog/051_s.png",
     "altForm": "",
-    "category": "Freshwater Prawn Pokémon",
+    "category": "Pitu Lobster Pokémon",
     "ability": "Weak Armor (1) / Shell Armor(2) / Mega Launcher (H)",
     "height": null,
     "weight": null,
@@ -1715,7 +1715,7 @@
     "shiny": "images/catalog/057_s.png",
     "altForm": "",
     "category": "Jellyfish Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Poison Point (1) / Static (2) / Electromorphosis (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -1729,7 +1729,8 @@
         "num": "058",
         "name": "Karakruel",
         "img": "images/catalog/058.png",
-        "evolvesFrom": "057"
+        "evolvesFrom": "057",
+        "level": 30
       }
     ],
     "pokemonTypes": [
@@ -1744,7 +1745,7 @@
     "shiny": "images/catalog/058_s.png",
     "altForm": "",
     "category": "Jellyfish Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Poison Point (1) / Static (2) / Electromorphosis (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -1758,7 +1759,8 @@
         "num": "058",
         "name": "Karakruel",
         "img": "images/catalog/058.png",
-        "evolvesFrom": "057"
+        "evolvesFrom": "057",
+        "level": 30
       }
     ],
     "pokemonTypes": [
@@ -1833,7 +1835,7 @@
     "shiny": "images/catalog/061_s.png",
     "altForm": "",
     "category": "Anchor Pokémon",
-    "ability": "Strong Jaw (1) / T (2) / Magic Bounce (H)",
+    "ability": "Strong Jaw (1) / Stalwart (2) / Heavy Metal (H)",
     "height": "2,40 m",
     "weight": "310,0 kg",
     "description": null,
@@ -1895,7 +1897,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Cloud Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Cloud Nine (1) / Levitate (2) / Wind Power (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -1931,7 +1933,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Stormy Cloud Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Drizzle (1) / Levitate (2) / Wind Power (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -1968,7 +1970,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Sunny Cloud Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Drought (1) / Levitate (2) / Wind Power (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2019,7 +2021,7 @@
     "shiny": "images/catalog/069_s.png",
     "altForm": "",
     "category": "Vessel Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Water Veil (1) / Water Absorb (2) / Hydration (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2033,7 +2035,8 @@
         "num": "070",
         "name": "Mizuclay",
         "img": "images/catalog/070.png",
-        "evolvesFrom": "069"
+        "evolvesFrom": "069",
+        "level": 42
       }
     ],
     "pokemonTypes": [
@@ -2047,7 +2050,7 @@
     "shiny": "images/catalog/070_s.png",
     "altForm": "",
     "category": "Elemental Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Water Veil (1) / Water Absorb (2) / Hydration (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2061,7 +2064,8 @@
         "num": "070",
         "name": "Mizuclay",
         "img": "images/catalog/070.png",
-        "evolvesFrom": "069"
+        "evolvesFrom": "069",
+        "level": 42
       }
     ],
     "pokemonTypes": [
@@ -2075,7 +2079,7 @@
     "shiny": "images/catalog/071_s.png",
     "altForm": "",
     "category": "Pebble Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Sturdy (1) / Solid Rock (2) / Weak Armor (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2110,7 +2114,7 @@
     "shiny": "images/catalog/072_s.png",
     "altForm": "",
     "category": "Street Rock Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Sturdy (1) / Solid Rock (2) / Weak Armor (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2145,7 +2149,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Street Rock Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Sturdy (1) / Solid Rock (2) / Poison Touch (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2181,7 +2185,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Balloon Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Flame Body (1) / Flash Fire (2) / Levitate (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2211,7 +2215,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "images/pkmn-img/placeholder.png",
     "category": "Balloon Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Flare Boost (1) / Flash Fire (2) / Levitate (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2253,11 +2257,11 @@
   },
   {
     "num": "076",
-    "name": "Eevee (Partner)",
+    "name": "Eevee",
     "img": "images/catalog/076.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
-    "category": null,
+    "category": "Evolution Pokémon",
     "ability": "Adaptability (1) / Run Away (2) / Anticipation (H)",
     "height": null,
     "weight": null,
@@ -2265,7 +2269,7 @@
     "evolution": [
       {
         "num": "076",
-        "name": "Eevee (Partner)",
+        "name": "Eevee",
         "img": "images/catalog/076.png"
       },
       {
@@ -2293,7 +2297,9 @@
         "evolvesFrom": "076"
       }
     ],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png"
+    ]
   },
   {
     "num": "077",
@@ -2301,7 +2307,7 @@
     "img": "images/catalog/077.png",
     "shiny": "images/catalog/077_s.png",
     "altForm": "",
-    "category": null,
+    "category": "Jewel Pokémon",
     "ability": "Solid Rock / Sturdy (H)",
     "height": null,
     "weight": null,
@@ -2309,7 +2315,7 @@
     "evolution": [
       {
         "num": "076",
-        "name": "Eevee (Partner)",
+        "name": "Eevee",
         "img": "images/catalog/076.png"
       },
       {
@@ -2347,7 +2353,7 @@
     "img": "images/catalog/078.png",
     "shiny": "images/catalog/078_s.png",
     "altForm": "",
-    "category": null,
+    "category": "Melancholic Pokémon",
     "ability": "Insomnia / Cursed Body (H)",
     "height": null,
     "weight": null,
@@ -2355,7 +2361,7 @@
     "evolution": [
       {
         "num": "076",
-        "name": "Eevee (Partner)",
+        "name": "Eevee",
         "img": "images/catalog/076.png"
       },
       {
@@ -2393,7 +2399,7 @@
     "img": "images/catalog/079.png",
     "shiny": "images/catalog/079_s.png",
     "altForm": "",
-    "category": null,
+    "category": "Scaly Pokémon",
     "ability": "Shed Skin / Multiscale (H)",
     "height": null,
     "weight": null,
@@ -2401,7 +2407,7 @@
     "evolution": [
       {
         "num": "076",
-        "name": "Eevee (Partner)",
+        "name": "Eevee",
         "img": "images/catalog/076.png"
       },
       {
@@ -2439,7 +2445,7 @@
     "img": "images/catalog/080.png",
     "shiny": "images/catalog/080_s.png",
     "altForm": "",
-    "category": null,
+    "category": "Miracle Pokémon",
     "ability": "Adaptability / Stellar Aura (H)",
     "height": null,
     "weight": null,
@@ -2447,7 +2453,7 @@
     "evolution": [
       {
         "num": "076",
-        "name": "Eevee (Partner)",
+        "name": "Eevee",
         "img": "images/catalog/076.png"
       },
       {
@@ -2505,7 +2511,7 @@
       },
       {
         "num": "083",
-        "name": "Pinkurill",
+        "name": "Rubbiurill",
         "img": "images/catalog/083.png",
         "evolvesFrom": "082",
         "method": "Level up knowing Mach Punch"
@@ -2522,8 +2528,8 @@
     "img": "images/catalog/082.png",
     "shiny": "images/catalog/082_s.png",
     "altForm": "",
-    "category": null,
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "category": "Punching Pokémon",
+    "ability": "Iron Fist (1) / Huge Power (2) / Sap Sipper (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2542,7 +2548,7 @@
       },
       {
         "num": "083",
-        "name": "Pinkurill",
+        "name": "Rubbiurill",
         "img": "images/catalog/083.png",
         "evolvesFrom": "082",
         "method": "Level up knowing Mach Punch"
@@ -2555,12 +2561,12 @@
   },
   {
     "num": "083",
-    "name": "Pinkurill",
+    "name": "Rubbiurill",
     "img": "images/catalog/083.png",
     "shiny": "images/catalog/083_s.png",
     "altForm": "",
-    "category": null,
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "category": "Punching Pokémon",
+    "ability": "Iron Fist (1) / Huge Power (2) / Sap Sipper (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2579,7 +2585,7 @@
       },
       {
         "num": "083",
-        "name": "Pinkurill",
+        "name": "Rubbiurill",
         "img": "images/catalog/083.png",
         "evolvesFrom": "082",
         "method": "Level up knowing Mach Punch"
@@ -2681,7 +2687,7 @@
     "shiny": "images/catalog/090_s.png",
     "altForm": "",
     "category": "Entity Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Anticipation (1) / Justified (2) / Magic Guard (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2716,7 +2722,7 @@
     "shiny": "images/catalog/091_s.png",
     "altForm": "",
     "category": "Entity Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Anticipation (1) / Justified (2) / Magic Guard (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2751,7 +2757,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Entity Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Anticipation (1) / Justified (2) / Magic Guard (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2783,11 +2789,11 @@
   {
     "num": "093",
     "name": "Psyrpent",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/093.png",
+    "shiny": "images/catalog/093_s.png",
     "altForm": "",
     "category": "White Snake Pokémon",
-    "ability": "Wonder Skin / Marvel Scale (H)",
+    "ability": "Wonder Skin (1) / Shed Skin (2) / Marvel Scale (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2795,12 +2801,12 @@
       {
         "num": "093",
         "name": "Psyrpent",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/093.png"
       },
       {
         "num": "094",
         "name": "Especobra",
-        "img": "images/pkmn-img/placeholder.png",
+        "img": "images/catalog/094.png",
         "evolvesFrom": "093",
         "level": 65
       }
@@ -2812,8 +2818,8 @@
   {
     "num": "094",
     "name": "Especobra",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/094.png",
+    "shiny": "images/catalog/094_s.png",
     "altForm": "",
     "category": "Rainbow Snake Pokémon",
     "ability": "Wonder Skin / Shed Skin (2) /Marvel Scale (H)",
@@ -2824,12 +2830,12 @@
       {
         "num": "093",
         "name": "Psyrpent",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/093.png"
       },
       {
         "num": "094",
         "name": "Especobra",
-        "img": "images/pkmn-img/placeholder.png",
+        "img": "images/catalog/094.png",
         "evolvesFrom": "093",
         "level": 65
       }
@@ -2845,7 +2851,7 @@
     "shiny": "images/catalog/095_s.png",
     "altForm": "",
     "category": "Larva Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Shed Skin (1) / Soundproof (2) / Run Away (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2881,7 +2887,7 @@
     "shiny": "images/catalog/096_s.png",
     "altForm": "",
     "category": "Chrysalis Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Shed Skin (1) / Soundproof (2) / Run Away (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2918,7 +2924,7 @@
     "shiny": "images/catalog/097_s.png",
     "altForm": "",
     "category": "Moth Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Dazzling (1) / Soundproof (2) / Pollination (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -2967,16 +2973,29 @@
   },
   {
     "num": "099",
-    "name": "Larva bicho da seda / larva abelha",
+    "name": "Larbabee",
     "img": "images/pkmn-img/placeholder.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Larva Pokémon",
-    "ability": "Rough Skin (1) / Dry Skin (2) / Flame Body (H)",
+    "ability": "Sap Sipper / Tinted Lens (H)",
     "height": null,
     "weight": null,
     "description": null,
-    "evolution": [],
+    "evolution": [
+      {
+        "num": "099",
+        "name": "Larbabee",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "100",
+        "name": "Cottonbee",
+        "img": "images/catalog/100.png",
+        "evolvesFrom": "099",
+        "method": "Honey"
+      }
+    ],
     "pokemonTypes": [
       "images/pkmn-type/bug.png"
     ]
@@ -2987,12 +3006,25 @@
     "img": "images/catalog/100.png",
     "shiny": "images/catalog/100_s.png",
     "altForm": "",
-    "category": "Silkworm / Bee / Cotton Pokémon",
-    "ability": "Rough Skin (1) / Dry Skin (2) / Flame Body (H)",
+    "category": "Artisan Pokémon",
+    "ability": "Pollination / Tinted Lens (H)",
     "height": null,
     "weight": null,
     "description": "Apesar de ser solitário com outros de sua espécie, geralmente vive próximos à grupos de Prettyflora e Fleurllet, onde tem um papel importante com seu ciclo evolutivo.",
-    "evolution": [],
+    "evolution": [
+      {
+        "num": "099",
+        "name": "Larbabee",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "100",
+        "name": "Cottonbee",
+        "img": "images/catalog/100.png",
+        "evolvesFrom": "099",
+        "method": "Honey"
+      }
+    ],
     "pokemonTypes": [
       "images/pkmn-type/bug.png",
       "images/pkmn-type/fairy.png"
@@ -3004,7 +3036,7 @@
     "img": "images/catalog/101.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
-    "category": "Flower Seed Pokémon",
+    "category": "Flower Bud Pokémon",
     "ability": "Cute Charm (1) / Aroma Veil (2) / Flower Veil (H)",
     "height": null,
     "weight": null,
@@ -3033,7 +3065,7 @@
     "img": "images/catalog/102.png",
     "shiny": "images/catalog/102_s.png",
     "altForm": "",
-    "category": "Common Wildflower Pokémon",
+    "category": "Flower Pokémon",
     "ability": "Flower Gift (1) / Aroma Veil (2) / Flower Veil (H)",
     "height": null,
     "weight": null,
@@ -3092,7 +3124,7 @@
     "shiny": "images/catalog/104_s.png",
     "altForm": "",
     "category": "Cactus Flower Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Iron Barbs / Water Absorb (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3161,7 +3193,7 @@
       },
       {
         "num": "108",
-        "name": "Lagarto do sertão",
+        "name": "Kakuggarto",
         "img": "images/pkmn-img/placeholder.png",
         "evolvesFrom": "107",
         "method": "Fire Stone"
@@ -3173,7 +3205,7 @@
   },
   {
     "num": "108",
-    "name": "Lagarto do sertão",
+    "name": "Kakuggarto",
     "img": "images/pkmn-img/placeholder.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
@@ -3190,7 +3222,7 @@
       },
       {
         "num": "108",
-        "name": "Lagarto do sertão",
+        "name": "Kakuggarto",
         "img": "images/pkmn-img/placeholder.png",
         "evolvesFrom": "107",
         "method": "Fire Stone"
@@ -3236,7 +3268,7 @@
     "shiny": "images/catalog/111_s.png",
     "altForm": "",
     "category": "Mantis Pokémon",
-    "ability": "Merciless / Poison Touch (H)",
+    "ability": "Battle Armor (1) / Sharpness (2) / Multiscale (H)",
     "height": "1,5 m",
     "weight": "42,5 kg",
     "description": null,
@@ -3253,7 +3285,7 @@
     "shiny": "images/catalog/112_s.png",
     "altForm": "",
     "category": "Maw Pokémon",
-    "ability": "Rough Skin (1) / Dry Skin (2) / Flame Body (H)",
+    "ability": "Battle Armor (1) / Sharpness (2) / Multiscale (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3387,7 +3419,7 @@
     "shiny": "images/catalog/117_s.png",
     "altForm": "",
     "category": "Calf Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Scrappy (1) / Thick Fat (2) / Sap Sipper (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3432,7 +3464,7 @@
     "shiny": "images/catalog/118_s.png",
     "altForm": "",
     "category": "Milk Cow Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Cud Chew (1) / Thick Fat (2) / Sap Sipper (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3478,7 +3510,7 @@
     "shiny": "images/catalog/119_s.png",
     "altForm": "",
     "category": "Farm Bull Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Cud Chew (1) / Moxie (2) / Sap Sipper (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3524,7 +3556,7 @@
     "shiny": "images/catalog/120_s.png",
     "altForm": "",
     "category": "Rodeo Bull Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Cud Chew (1) / Moxie (2) / Sap Sipper (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3602,7 +3634,20 @@
     "height": null,
     "weight": null,
     "description": null,
-    "evolution": [],
+    "evolution": [
+      {
+        "num": "123",
+        "name": "Lechonk",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "125",
+        "name": "Hogghonk",
+        "img": "images/catalog/125.png",
+        "evolvesFrom": "123",
+        "method": "Peat Block"
+      }
+    ],
     "pokemonTypes": []
   },
   {
@@ -3639,13 +3684,29 @@
     "img": "images/catalog/125.png",
     "shiny": "images/catalog/125_s.png",
     "altForm": "",
-    "category": null,
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "category": "Wild Hog Pokémon",
+    "ability": "Solid Rock (1) / Gluttony (2) / Thick Fat (H)",
     "height": null,
     "weight": null,
     "description": null,
-    "evolution": [],
-    "pokemonTypes": []
+    "evolution": [
+      {
+        "num": "123",
+        "name": "Lechonk",
+        "img": "images/pkmn-img/placeholder.png"
+      },
+      {
+        "num": "125",
+        "name": "Hogghonk",
+        "img": "images/catalog/125.png",
+        "evolvesFrom": "123",
+        "method": "Peat Block"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png",
+      "images/pkmn-type/rock.png"
+    ]
   },
   {
     "num": "126",
@@ -3722,7 +3783,7 @@
     "shiny": "images/catalog/130_s.png",
     "altForm": "",
     "category": "Rough Skin Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Rough Skin / Poison Point (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3759,7 +3820,7 @@
     "shiny": "images/catalog/131_s.png",
     "altForm": "",
     "category": "Chrysalis Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Rough Skin / Poison Point (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3796,7 +3857,7 @@
     "shiny": "images/catalog/132_s.png",
     "altForm": "",
     "category": "Indominable Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Rough Skin / Toxic Debris (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3833,7 +3894,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Lizard Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Intimidate / Defiant (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3869,7 +3930,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Lizard Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Intimidate / Defiant (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3905,7 +3966,7 @@
     "shiny": "images/catalog/135_s.png",
     "altForm": "",
     "category": "Lizard Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Intimidate / Defiant (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3941,7 +4002,7 @@
     "shiny": "images/catalog/136_s.png",
     "altForm": "",
     "category": null,
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Ice Body / Sturdy (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -3977,7 +4038,7 @@
     "shiny": "images/catalog/137_s.png",
     "altForm": "",
     "category": null,
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Ice Body / Sturdy (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -4013,7 +4074,7 @@
     "shiny": "images/catalog/138_s.png",
     "altForm": "",
     "category": null,
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Ice Body / Sturdy (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -4049,7 +4110,7 @@
     "shiny": "images/catalog/139_s.png",
     "altForm": "",
     "category": "Snowcave Pokémon",
-    "ability": "Snow Cloak (1) / Gluttony (2) / Fur Coat (H)",
+    "ability": "Snow Warning (1) / Gluttony (2) / Fur Coat (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -4077,7 +4138,7 @@
     "shiny": "images/catalog/140_s.png",
     "altForm": "",
     "category": "Snowcave Pokémon",
-    "ability": "Snow Cloak (1) / Gluttony (2) / Fur Coat (H)",
+    "ability": "Snow Warning (1) / Gluttony (2) / Fur Coat (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -4119,7 +4180,7 @@
       {
         "num": "142",
         "name": "Rhynoblade",
-        "img": "images/pkmn-img/placeholder.png",
+        "img": "images/catalog/142.png",
         "evolvesFrom": "141",
         "level": 38
       }
@@ -4132,8 +4193,8 @@
   {
     "num": "142",
     "name": "Rhynoblade",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/142.png",
+    "shiny": "images/catalog/142_s.png",
     "altForm": "",
     "category": "Great Sword Pokémon",
     "ability": "Intimidate (1) / Rock Head (2) / Sharpness (H)",
@@ -4149,7 +4210,7 @@
       {
         "num": "142",
         "name": "Rhynoblade",
-        "img": "images/pkmn-img/placeholder.png",
+        "img": "images/catalog/142.png",
         "evolvesFrom": "141",
         "level": 38
       }
@@ -4222,8 +4283,8 @@
   {
     "num": "145",
     "name": "Shishitzu",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/145.png",
+    "shiny": "images/catalog/145_s.png",
     "altForm": "",
     "category": "Companion Pokémon",
     "ability": "Slush Rush (1) / Intimidate (2) / Guard Dog (H)",
@@ -4232,7 +4293,8 @@
     "description": "Sua popularidade vem crescendo rapidamente entre treinadores nos últimos anos devido a sua personalidade leal, sendo oficialmente adicionado à Dex regional a pouco tempo. As fêmeas sempre tem filhotes gêmeos, os recém nascidos compartilham um grande vínculo, estando sempre justos.",
     "evolution": [],
     "pokemonTypes": [
-      "images/pkmn-type/ice.png"
+      "images/pkmn-type/ice.png",
+      "images/pkmn-type/normal.png"
     ]
   },
   {
@@ -4249,7 +4311,7 @@
     "evolution": [],
     "pokemonTypes": [
       "images/pkmn-type/ice.png",
-      "images/pkmn-type/fire.png"
+      "images/pkmn-type/normal.png"
     ]
   },
   {
@@ -4259,7 +4321,7 @@
     "shiny": "images/catalog/147_s.png",
     "altForm": "",
     "category": "Paradox Pokémon",
-    "ability": null,
+    "ability": "Protosynthesis / Multiscale (H)",
     "height": null,
     "weight": null,
     "description": null,
@@ -4276,7 +4338,7 @@
     "shiny": "images/catalog/148_s.png",
     "altForm": "",
     "category": "Paradox Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Protosynthesis",
     "height": null,
     "weight": null,
     "description": null,
@@ -4293,13 +4355,13 @@
     "shiny": "images/catalog/149_s.png",
     "altForm": "",
     "category": "Paradox Pokémon",
-    "ability": null,
+    "ability": "Quark Drive",
     "height": null,
     "weight": null,
     "description": null,
     "evolution": [],
     "pokemonTypes": [
-      "images/pkmn-type/water.png",
+      "images/pkmn-type/ice.png",
       "images/pkmn-type/dragon.png"
     ]
   },
@@ -4310,7 +4372,7 @@
     "shiny": "images/catalog/150_s.png",
     "altForm": "",
     "category": "Paradox Pokémon",
-    "ability": null,
+    "ability": "Quark Drive",
     "height": null,
     "weight": null,
     "description": null,
@@ -4327,7 +4389,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Paradox Pokémon",
-    "ability": null,
+    "ability": "Protosynthesis",
     "height": null,
     "weight": null,
     "description": null,
@@ -4361,7 +4423,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Paradox Pokémon",
-    "ability": null,
+    "ability": "Protosynthesis",
     "height": null,
     "weight": null,
     "description": null,
@@ -4425,7 +4487,7 @@
     "img": "images/catalog/157.png",
     "shiny": "images/catalog/157_s.png",
     "altForm": "",
-    "category": null,
+    "category": "Celestial Pokémon",
     "ability": "Planetary Body",
     "height": null,
     "weight": null,
@@ -4442,7 +4504,7 @@
     "img": "images/catalog/158.png",
     "shiny": "images/catalog/158_s.png",
     "altForm": "",
-    "category": null,
+    "category": "Celestial Pokémon",
     "ability": "Planetary Body",
     "height": null,
     "weight": null,
@@ -4459,7 +4521,7 @@
     "img": "images/catalog/159.png",
     "shiny": "images/catalog/159_s.png",
     "altForm": "",
-    "category": null,
+    "category": "Celestial Pokémon",
     "ability": "Planetary Body",
     "height": null,
     "weight": null,
@@ -4477,7 +4539,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Abundance Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Evergreen",
     "height": null,
     "weight": null,
     "description": null,
@@ -4494,7 +4556,7 @@
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": "Drought Pokémon",
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "ability": "Desolation",
     "height": null,
     "weight": null,
     "description": null,
@@ -4510,7 +4572,7 @@
     "img": "images/catalog/162.png",
     "shiny": "images/catalog/162_s.png",
     "altForm": "images/catalog/162_e.png",
-    "category": null,
+    "category": "Stray Dog Pokémon",
     "ability": "Eternal Soul",
     "height": null,
     "weight": null,
@@ -4525,7 +4587,7 @@
         "id": "alternate",
         "label": "Eternal Form",
         "name": "Stray Dog",
-        "category": null,
+        "category": "Holy Beast Pokémon",
         "ability": "Eternal Soul",
         "height": null,
         "weight": null,
@@ -4544,7 +4606,7 @@
     "img": "images/catalog/163.png",
     "shiny": "images/catalog/163_s.png",
     "altForm": "images/catalog/163_e.png",
-    "category": null,
+    "category": "Stray Cat Pokémon",
     "ability": "Eternal Soul",
     "height": null,
     "weight": null,
@@ -4559,7 +4621,7 @@
         "id": "alternate",
         "label": "Eternal Form",
         "name": "Stray Cat",
-        "category": null,
+        "category": "Holy Beast Pokémon",
         "ability": "Eternal Soul",
         "height": null,
         "weight": null,
@@ -4595,8 +4657,8 @@
     "img": "images/catalog/165.png",
     "shiny": "images/catalog/165_s.png",
     "altForm": "",
-    "category": null,
-    "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
+    "category": "Sea Guardian Pokémon",
+    "ability": "Sea Blessing",
     "height": null,
     "weight": null,
     "description": null,

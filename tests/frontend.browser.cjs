@@ -142,6 +142,50 @@ async function main() {
     assert.equal(await page.locator('.artwork-caption').innerText(), 'Mortal Form · Shiny');
     await page.getByRole('button', { name: 'Original appearance', exact: true }).click();
     await evolution.screenshot({ path: '/tmp/fakedex-evolution-forms-mobile.png' });
+    await page.goto(base + '#pokemon/083');
+    await page.getByRole('heading', { name: 'Rubbiurill', exact: true }).waitFor();
+    assert.deepEqual(await page.locator('.summary-table dd').nth(1).locator('img').evaluateAll((images) => images.map((image) => image.alt)), ['fighting', 'fairy']);
+    assert.equal(await page.locator('.summary-table dd').nth(3).innerText(), 'Iron Fist (1) / Huge Power (2) / Sap Sipper (H)');
+    for (const [num, name, method] of [['099', 'Larbabee', 'Honey'], ['125', 'Hogghonk', 'Peat Block']]) {
+      await page.goto(base + '#pokemon/' + num);
+      await page.getByRole('heading', { name, exact: true }).waitFor();
+      await evolution.getByText(method, { exact: true }).waitFor();
+      await noOverflow();
+    }
+    await page.goto(base + '#pokemon/162');
+    await page.getByRole('button', { name: 'Eternal Form appearance', exact: true }).click();
+    assert.equal(await page.locator('.summary-table dd').nth(2).innerText(), 'Holy Beast Pokémon');
+    for (const num of ['025', '029', '065', '093', '100', '145', '149', '152', '165']) {
+      await page.goto(base + '#pokemon/' + num);
+      await imageReady();
+      await noOverflow();
+    }
+    for (const width of [1440, 390]) {
+      await page.setViewportSize({ width, height: 960 });
+      for (const [num, viewBox] of [['093', '707 401 820 743'], ['094', '173 318 1351 726']]) {
+        await page.goto(base + '#pokemon/' + num);
+        await imageReady();
+        assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith(`${num}.png`));
+        assert.equal(await page.locator('.pokemon-artwork').getAttribute('viewBox'), viewBox);
+        await page.getByRole('button', { name: 'Shiny appearance', exact: true }).click();
+        await imageReady();
+        assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith(`${num}_s.png`));
+        assert.equal(await page.locator('.pokemon-artwork').getAttribute('viewBox'), viewBox);
+        await noOverflow();
+        await page.locator('.artwork-stage').screenshot({ path: `/tmp/fakedex-${num}-shiny-${width}.png` });
+      }
+    }
+    for (const num of ['120', '141', '142', '143', '144', '145']) {
+      await page.goto(base + '#pokemon/' + num);
+      await imageReady();
+      assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith(`${num}.png`));
+      assert.equal((await page.locator('.pokemon-artwork').getAttribute('viewBox')).split(' ').length, 4);
+      await page.getByRole('button', { name: 'Shiny appearance', exact: true }).click();
+      await imageReady();
+      assert.ok((await page.locator('.pokemon-artwork image').getAttribute('href')).endsWith(`${num}_s.png`));
+      await noOverflow();
+      if (['120', '141', '145'].includes(num)) await page.locator('.artwork-stage').screenshot({ path: `/tmp/fakedex-corrected-${num}.png`, animations: 'disabled' });
+    }
     assert.deepEqual(errors, []);
     console.log('Passed: production subdirectory, desktop/mobile (320/390/760/1440px), navigation, wraparound, keyboard, evolutions, forms, variants, search, filters, legacy catalog URL, images and console.');
   } finally {

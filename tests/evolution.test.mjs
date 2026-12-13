@@ -21,7 +21,10 @@ test('evolution conditions match the reference across every member of a chain', 
   assert.equal(stage('117', '119').evolvesFrom, '117');
   assert.equal(stage('117', '120').evolvesFrom, '119');
   assert.equal(stage('059', '060').level, 25);
-  assert.equal(stage('069', '070').level, undefined);
+  assert.equal(stage('069', '070').level, 42);
+  assert.equal(stage('057', '058').level, 30);
+  assert.equal(stage('099', '100').method, 'Honey');
+  assert.equal(stage('123', '125').method, 'Peat Block');
   for (const pokemon of data) {
     for (const stage of pokemon.evolution) {
       const visited = new Set([stage.num]);

@@ -9,7 +9,7 @@ const placeholder = 'images/pkmn-img/placeholder.png';
 const byNum = (num) => data.find((pokemon) => pokemon.num === num);
 
 test('imported images retain archive bytes and the current species number', () => {
-  assert.deepEqual(imported.counts, { img: 129, shiny: 109, altForm: 2, altFormShiny: 2 });
+  assert.deepEqual(imported.counts, { img: 133, shiny: 113, altForm: 2, altFormShiny: 2 });
   const selected = new Set();
   for (const entry of imported.entries) {
     assert.equal(byNum(entry.num)[entry.field], entry.path);
@@ -19,7 +19,7 @@ test('imported images retain archive bytes and the current species number', () =
     assert.equal(match[1].padStart(3, '0'), entry.num, 'Legacy image numbers must not be remapped');
     const expectedField = { s: 'shiny', e: 'altForm', es: 'altFormShiny', se: 'altFormShiny', e_s: 'altFormShiny' }[match[2]] ?? 'img';
     assert.equal(expectedField, entry.field);
-    assert.ok(imported.archives.includes(entry.archive));
+    assert.ok(entry.delivery ? imported.deliveries.includes(entry.delivery) : imported.archives.includes(entry.archive));
     assert.ok(!entry.source.includes('/ARTE BETA/'));
     const bytes = readFileSync(new URL('../public/' + entry.path, import.meta.url));
     assert.equal(createHash('sha256').update(bytes).digest('hex'), entry.sha256);
@@ -54,7 +54,7 @@ test('corrected archives supply newly numbered shinies and replace updated artwo
   for (const num of ['077', '098', '120', '141', '165']) {
     assert.equal(byNum(num).img, `images/catalog/${num}.png`);
     const entry = imported.entries.find((entry) => entry.num === num && entry.field === 'img');
-    assert.equal(entry.archive, 'drive-download-20261211T234102Z-1-001.zip');
+    assert.equal(entry.archive, ['120', '141'].includes(num) ? 'drive-download-20261213T131753Z-1-001.zip' : 'drive-download-20261211T234102Z-1-001.zip');
   }
   const normalized = imported.entries.find((entry) => entry.num === '019' && entry.field === 'shiny');
   assert.equal(normalized.source, 'SHINY/19_s.png');

@@ -1,5 +1,5 @@
 {
-  "document": "CONCEITO + DEX ENTRY-2.pdf",
+  "document": "CONCEITO + DEX ENTRY-3.pdf",
   "entries": [
     {
       "num": "002",
@@ -106,6 +106,14 @@
       "page": 8
     },
     {
+      "num": "058",
+      "evolvesFrom": "057",
+      "level": 30,
+      "method": null,
+      "sourceText": "Evolui de Tentacool de Serigy no Nv. 30",
+      "page": 10
+    },
+    {
       "num": "060",
       "evolvesFrom": "059",
       "level": 25,
@@ -132,9 +140,9 @@
     {
       "num": "070",
       "evolvesFrom": "069",
-      "level": null,
+      "level": 42,
       "method": null,
-      "sourceText": "Evolui de Murimuzu no Nv.",
+      "sourceText": "Evolui de Murimuzu no Nv. 42",
       "page": 12
     },
     {
@@ -218,6 +226,14 @@
       "page": 17
     },
     {
+      "num": "100",
+      "evolvesFrom": "099",
+      "level": null,
+      "method": "Honey",
+      "sourceText": "Evolui de Larbabee com Honey",
+      "page": 17
+    },
+    {
       "num": "102",
       "evolvesFrom": "101",
       "level": null,
@@ -271,6 +287,14 @@
       "level": 54,
       "method": null,
       "sourceText": "Evolui de Evolui de Taurus de Serigy no Nv. 54",
+      "page": 21
+    },
+    {
+      "num": "125",
+      "evolvesFrom": "123",
+      "level": null,
+      "method": "Peat Block",
+      "sourceText": "Evolui de Lechonk com Peat Block",
       "page": 21
     },
     {
@@ -342,8 +366,8 @@
     "Import scoped to evolution rules; other species details retain their existing reference values.",
     "The reference for 075 says Drifblim evolves from Drifblim at level 28; the existing Drifloon (074) to Drifblim (075) relationship is retained with that level.",
     "091 uses the existing catalog name Erixá; the new document calls position 091 Jaguerê and its predecessor Orirê. Rules are associated with regional positions.",
-    "070 and 092 have no numeric level; 073 and 104 have no method. Missing conditions are not invented.",
-    "100 has an incomplete Evolui de statement and is not assigned an evolution.",
-    "076 branches retain the existing regional grouping; the PDF supplies no evolution conditions for those branches."
+    "076 branches retain the existing regional grouping; the PDF supplies no evolution conditions for those branches.",
+    "The third reference supplies level 42 for 070, level 30 for 058, Honey for 099 to 100, and Peat Block for 123 to 125.",
+    "092 has no numeric evolution level; 073 and 104 have no method. Missing conditions are not invented."
   ]
 }

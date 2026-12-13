@@ -5,6 +5,7 @@ import { readFileSync } from 'node:fs';
 const data = JSON.parse(readFileSync(new URL('../pokemons.json', import.meta.url), 'utf8'));
 const source = JSON.parse(readFileSync(new URL('../scripts/catalog-source.json', import.meta.url), 'utf8'));
 const byNum = (num) => data.find((pokemon) => pokemon.num === num);
+const update = JSON.parse(readFileSync(new URL('../scripts/catalog-update-3.json', import.meta.url), 'utf8'));
 
 test('the PDF catalog covers the 166 positions without losing duplicate-number forms', () => {
   assert.deepEqual(data.map((pokemon) => pokemon.num), Array.from({ length: 166 }, (_, i) => String(i + 1).padStart(3, '0')));
@@ -21,8 +22,9 @@ test('the PDF catalog covers the 166 positions without losing duplicate-number f
   assert.equal(byNum('075').forms[0].label, 'Burst Form');
   for (const entry of source.entries) {
     const pokemon = byNum(entry.num);
-    const referenceName = entry.num === '098' ? 'Morutindra' : entry.name;
-    const catalogName = referenceName.replace(/\s*\((?:regional|hisui|macho|fêmea|mortal form|eternal form)\)/gi, '').replace(/\s+Burst Form$/, '').trim();
+    const renamed = update.entries.find((change) => change.num === entry.num)?.fields.name?.after;
+    const referenceName = renamed ?? (entry.num === '098' ? 'Morutindra' : entry.name);
+    const catalogName = referenceName.replace(/\s*\((?:regional|hisui|macho|fêmea|mortal form|eternal form|partner)\)/gi, '').replace(/\s+Burst Form$/, '').trim();
     assert.ok([pokemon.name, ...(pokemon.forms ?? []).map((form) => form.name)].includes(catalogName));
   }
 });
@@ -43,7 +45,7 @@ test('PDF values retain hidden abilities, decimal measures and the 20 actual des
   assert.deepEqual(byNum('039').pokemonTypes, []);
   assert.equal(byNum('001').height, null);
   assert.equal(byNum('001').description, null);
-  assert.equal(byNum('147').ability, null);
+  assert.equal(byNum('147').ability, 'Protosynthesis / Multiscale (H)');
   for (const pokemon of data) {
     assert.ok(!pokemon.ability || !/Stats:|Moveset:|Medidas:/.test(pokemon.ability));
     assert.ok(!pokemon.description || !/FLAVOR:|Moveset:|Habilidades:|#\s*\d/.test(pokemon.description));

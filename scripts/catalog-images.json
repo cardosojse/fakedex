@@ -1,8 +1,8 @@
 {
-  "policy": "Updated root artwork and corrected SHINY archive take precedence over previously verified images. Match current species numbers, normalize 19_s to 019_s and _e_s to _es. Preserve verified older art where no replacement was supplied. Do not import beta art or unverified legacy shinies.",
+  "policy": "Updated root artwork and corrected SHINY archive take precedence over previously verified images. Match current species numbers, normalize 19_s to 019_s and _e_s to _es. Preserve verified older art where no replacement was supplied. Do not import beta art or unverified legacy shinies. Directly supplied numbered artwork takes precedence; transparent margins are cropped in display bounds while source PNG bytes are preserved.",
   "counts": {
-    "img": 129,
-    "shiny": 109,
+    "img": 133,
+    "shiny": 113,
     "altForm": 2,
     "altFormShiny": 2
   },
@@ -23,8 +23,6 @@
     "087",
     "088",
     "089",
-    "093",
-    "094",
     "099",
     "105",
     "106",
@@ -38,8 +36,6 @@
     "123",
     "124",
     "129",
-    "142",
-    "145",
     "146",
     "151",
     "153",
@@ -73,8 +69,6 @@
     "088",
     "089",
     "092",
-    "093",
-    "094",
     "099",
     "101",
     "103",
@@ -95,8 +89,6 @@
     "129",
     "133",
     "134",
-    "142",
-    "145",
     "146",
     "151",
     "153",
@@ -1182,16 +1174,16 @@
       "field": "img",
       "path": "images/catalog/083.png",
       "source": "083.png",
-      "archive": "drive-download-20261211T234102Z-1-001.zip",
-      "sha256": "b3d00af3a12bb5a52dbfd7933570a3978d5731e2ab6d035ea20bf11be192a0fe"
+      "archive": "drive-download-20261213T132029Z-1-001.zip",
+      "sha256": "0136cfc718209f8745b9050c6d138242bc393f56626fbdf3cc8be0f04f6725cd"
     },
     {
       "num": "083",
       "field": "shiny",
       "path": "images/catalog/083_s.png",
-      "source": "SHINY/083_s.png",
-      "archive": "SHINY-20261211T234040Z-1-001.zip",
-      "sha256": "eb19714997b6c413938def1957403a046a550cd00c99044f7069ba226d7880b4"
+      "source": "083_s.png",
+      "archive": "drive-download-20261213T132029Z-1-001.zip",
+      "sha256": "2bdb890ef66054111a0660fbe5245a93d97eee84bf4f2a56671d704197dcd2c2"
     },
     {
       "num": "090",
@@ -1232,6 +1224,38 @@
       "source": "092.png",
       "archive": "drive-download-20261211T234102Z-1-001.zip",
       "sha256": "1a77c09beae33b03b2e2c3b7e27650e3ef8964ee7c927623f3344ac611f02cde"
+    },
+    {
+      "num": "093",
+      "field": "img",
+      "path": "images/catalog/093.png",
+      "source": "093.png",
+      "delivery": "drive-download-20261213T131401Z-1-001",
+      "sha256": "08e8e9bb69d03c8cf377537ea395a2dbed7b647ca45dfc129bb1a9c9aa23003a"
+    },
+    {
+      "num": "093",
+      "field": "shiny",
+      "path": "images/catalog/093_s.png",
+      "source": "093_s.png",
+      "delivery": "drive-download-20261213T131401Z-1-001",
+      "sha256": "697e42005a83480575525c66098c79dd1c06cfa951f6d8c7bb8a88140bfe7ccf"
+    },
+    {
+      "num": "094",
+      "field": "img",
+      "path": "images/catalog/094.png",
+      "source": "094.png",
+      "delivery": "drive-download-20261213T131401Z-1-001",
+      "sha256": "e7c08e4424927493b9cb209ab78d80adc0233a636bd5e2350cef1448b3d776cf"
+    },
+    {
+      "num": "094",
+      "field": "shiny",
+      "path": "images/catalog/094_s.png",
+      "source": "094_s.png",
+      "delivery": "drive-download-20261213T131401Z-1-001",
+      "sha256": "94baaf8356f231ffaffc651eb061a4d4ae074d38b9c806f12f81caaacf036c2c"
     },
     {
       "num": "095",
@@ -1486,16 +1510,16 @@
       "field": "img",
       "path": "images/catalog/120.png",
       "source": "120.png",
-      "archive": "drive-download-20261211T234102Z-1-001.zip",
-      "sha256": "cd39c8bb939c9e8955a86b05f9dc31c970ccfac9ef630e75e2b1b06eb9c36b28"
+      "archive": "drive-download-20261213T131753Z-1-001.zip",
+      "sha256": "b33a56e853d84a1cdec627068d4060b0326f483438186051fadd2b68495ec6e0"
     },
     {
       "num": "120",
       "field": "shiny",
       "path": "images/catalog/120_s.png",
-      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/120_s.png",
-      "sha256": "b367093d5aae2123509677cc7cdb4722ba422d998e2b97a0392563b692d57b78",
-      "archive": "IMAGENS INDIVIDUAIS-20261211T031735Z-1-001.zip"
+      "source": "120_s.png",
+      "archive": "drive-download-20261213T131753Z-1-001.zip",
+      "sha256": "b367093d5aae2123509677cc7cdb4722ba422d998e2b97a0392563b692d57b78"
     },
     {
       "num": "125",
@@ -1710,48 +1734,80 @@
       "field": "img",
       "path": "images/catalog/141.png",
       "source": "141.png",
-      "archive": "drive-download-20261211T234102Z-1-001.zip",
-      "sha256": "65d604731539bbce4986ba9cfd20a3b9b621a98390e288ba9c2f447316cb7578"
+      "archive": "drive-download-20261213T131753Z-1-001.zip",
+      "sha256": "b36e69a652bbce04c35c4aba1d1121f641166fc1a9583380eeb4a40ae1232bdf"
     },
     {
       "num": "141",
       "field": "shiny",
       "path": "images/catalog/141_s.png",
       "source": "141_s.png",
-      "archive": "drive-download-20261211T234102Z-1-001.zip",
-      "sha256": "c877c9666291137cb0909adce0b9c60a102b790cc38213ac517fd23a58ef12fb"
+      "archive": "drive-download-20261213T131753Z-1-001.zip",
+      "sha256": "045c2242b595901de7afb053d6288633f1dd731db76ef6d264bd92fb173a0cb1"
+    },
+    {
+      "num": "142",
+      "field": "img",
+      "path": "images/catalog/142.png",
+      "source": "142.png",
+      "archive": "drive-download-20261213T131753Z-1-001.zip",
+      "sha256": "677e0143fdc3abc0634ec35f41e3c5d15fcc1c23e0af22061ed69b96fcb28db3"
+    },
+    {
+      "num": "142",
+      "field": "shiny",
+      "path": "images/catalog/142_s.png",
+      "source": "142_s.png",
+      "archive": "drive-download-20261213T131753Z-1-001.zip",
+      "sha256": "8554b3389db09e3e0ae208b9d8ef12618afea43e1c3eb5dc4a3bf5de1bf2048c"
     },
     {
       "num": "143",
       "field": "img",
       "path": "images/catalog/143.png",
-      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/143.png",
-      "sha256": "cbc983b20d92f95f9f095916f50d149d2d5ea52c8d457ce6100aece8bf7b66c3",
-      "archive": "IMAGENS INDIVIDUAIS-20261211T031735Z-1-001.zip"
+      "source": "143.png",
+      "archive": "drive-download-20261213T131753Z-1-001.zip",
+      "sha256": "cbc983b20d92f95f9f095916f50d149d2d5ea52c8d457ce6100aece8bf7b66c3"
     },
     {
       "num": "143",
       "field": "shiny",
       "path": "images/catalog/143_s.png",
-      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/143_s.png",
-      "sha256": "e912e221aa06c2c2d8d096e1202b9b1c1460e79b667acaf04f406515b70105fd",
-      "archive": "IMAGENS INDIVIDUAIS-20261211T031735Z-1-001.zip"
+      "source": "143_s.png",
+      "archive": "drive-download-20261213T131753Z-1-001.zip",
+      "sha256": "e912e221aa06c2c2d8d096e1202b9b1c1460e79b667acaf04f406515b70105fd"
     },
     {
       "num": "144",
       "field": "img",
       "path": "images/catalog/144.png",
-      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/144.png",
-      "sha256": "3be11b5da80863d131fcd0d3d2600a81bbb82498c68dc190079a5a8261d8ed92",
-      "archive": "IMAGENS INDIVIDUAIS-20261211T031735Z-1-001.zip"
+      "source": "144.png",
+      "archive": "drive-download-20261213T131753Z-1-001.zip",
+      "sha256": "3be11b5da80863d131fcd0d3d2600a81bbb82498c68dc190079a5a8261d8ed92"
     },
     {
       "num": "144",
       "field": "shiny",
       "path": "images/catalog/144_s.png",
-      "source": "IMAGENS INDIVIDUAIS/ARTE FINAL/144_s.png",
-      "sha256": "d30240a74cdae84acb99d2b7e58f6150f143da32b499840219ab792fdb9adf6e",
-      "archive": "IMAGENS INDIVIDUAIS-20261211T031735Z-1-001.zip"
+      "source": "144_s.png",
+      "archive": "drive-download-20261213T131753Z-1-001.zip",
+      "sha256": "d30240a74cdae84acb99d2b7e58f6150f143da32b499840219ab792fdb9adf6e"
+    },
+    {
+      "num": "145",
+      "field": "img",
+      "path": "images/catalog/145.png",
+      "source": "145.png",
+      "archive": "drive-download-20261213T131838Z-1-001.zip",
+      "sha256": "65d604731539bbce4986ba9cfd20a3b9b621a98390e288ba9c2f447316cb7578"
+    },
+    {
+      "num": "145",
+      "field": "shiny",
+      "path": "images/catalog/145_s.png",
+      "source": "145_s.png",
+      "archive": "drive-download-20261213T131838Z-1-001.zip",
+      "sha256": "c877c9666291137cb0909adce0b9c60a102b790cc38213ac517fd23a58ef12fb"
     },
     {
       "num": "147",
@@ -2382,6 +2438,12 @@
   "archives": [
     "IMAGENS INDIVIDUAIS-20261211T031735Z-1-001.zip",
     "drive-download-20261211T234102Z-1-001.zip",
-    "SHINY-20261211T234040Z-1-001.zip"
+    "SHINY-20261211T234040Z-1-001.zip",
+    "drive-download-20261213T131838Z-1-001.zip",
+    "drive-download-20261213T131753Z-1-001.zip",
+    "drive-download-20261213T132029Z-1-001.zip"
+  ],
+  "deliveries": [
+    "drive-download-20261213T131401Z-1-001"
   ]
 }
