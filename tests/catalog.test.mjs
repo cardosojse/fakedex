@@ -28,6 +28,12 @@ test('species and forms have valid names, optional details and type lists', () =
       for (const field of ['category', 'ability', 'height', 'weight', 'description']) {
         assert.ok(entry[field] === null || (typeof entry[field] === 'string' && entry[field].trim()), `${label}: ${field} must be text or null`);
       }
+      for (const [field, unit] of [['height', 'm'], ['weight', 'kg']]) {
+        if (entry[field] !== null) {
+          assert.match(entry[field], new RegExp(`^\\d+(?:[.,]\\d+)? ${unit}$`), `${label}: invalid ${field} unit`);
+          assert.ok(Number(entry[field].split(' ')[0].replace(',', '.')) > 0, `${label}: ${field} must be positive`);
+        }
+      }
       assert.ok(Array.isArray(entry.pokemonTypes), `${label}: invalid types`);
       assert.ok(entry.pokemonTypes.length <= 2, `${label}: more than two types`);
       assert.equal(new Set(entry.pokemonTypes).size, entry.pokemonTypes.length, `${label}: duplicate types`);

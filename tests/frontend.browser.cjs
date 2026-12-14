@@ -227,6 +227,10 @@ async function main() {
         await imageReady();
         assert.ok((await artworkPath()).endsWith(form.img));
         assert.equal(await page.locator('.artwork-caption').innerText(), form.label);
+        assert.deepEqual(await page.locator('.summary-table dd').nth(1).locator('img').evaluateAll((images) => images.map((image) => image.alt)), typesOf(form));
+        for (const [index, field] of [[2, 'category'], [3, 'ability'], [4, 'height'], [5, 'weight']]) {
+          assert.equal(await page.locator('.summary-table dd').nth(index).innerText(), form[field] ?? 'Not specified');
+        }
         assert.equal(await evolution.locator('.evolution-forms [aria-current="true"]').count(), 1);
         assert.equal(await evolution.getByRole('combobox', { name: 'Compare form', exact: true }).inputValue(), String(index));
         await noOverflow();
@@ -245,13 +249,18 @@ async function main() {
       if (width === 390) await page.screenshot({ path: '/tmp/fakedex-rotom-forms-mobile.png', fullPage: true, animations: 'disabled' });
       await page.goto(base + '#pokemon/124');
       await page.getByRole('heading', { name: nameOf('124'), exact: true }).waitFor();
-      for (const [label, file] of [[firstForm('124').label, formImage('124', firstForm('124'))], [byNum('124').baseFormLabel, byNum('124').img]]) {
-        await page.getByRole('button', { name: `${label} appearance`, exact: true }).click();
+      const genderImages = [[firstForm('124').label, formImage('124', firstForm('124')), false], [byNum('124').baseFormLabel, byNum('124').img, false],
+        [firstForm('124').label, formImage('124', firstForm('124'), true), true], [byNum('124').baseFormLabel, byNum('124').shiny, true]].filter(([, file]) => file);
+      for (const [label, file, shiny] of genderImages) {
+        await page.getByRole('button', { name: `${label}${shiny ? ' shiny' : ''} appearance`, exact: true }).click();
         await imageReady();
         assert.ok((await artworkPath()).endsWith(file));
-        assert.equal(await page.locator('.artwork-caption').innerText(), label);
-        assert.equal(await page.locator('.evolution-connector').count(), 0);
+        assert.equal(await page.locator('.artwork-caption').innerText(), `${label}${shiny ? ' · Shiny' : ''}`);
+        const displayed = label === firstForm('124').label ? firstForm('124') : byNum('124');
+        assert.equal(await page.locator('.summary-table dd').nth(3).innerText(), displayed.ability ?? 'Not specified');
+        assert.equal(await evolution.locator('.evolution-forms .evolution-connector').count(), 0);
         await noOverflow();
+        if (shiny && width === 390) await page.locator('.artwork-stage').screenshot({path: `/tmp/fakedex-oinkologne-${label.toLowerCase()}-shiny.png`, animations: 'disabled'});
       }
       if (width === 390) await page.screenshot({ path: '/tmp/fakedex-gender-mobile.png', fullPage: true, animations: 'disabled' });
       await page.goto(base + '#pokemon/076');
@@ -271,6 +280,20 @@ async function main() {
       await evolution.getByRole('button', { name: `View ${nameOf('077')}`, exact: true }).click();
       await page.getByRole('heading', { name: nameOf('077'), exact: true }).waitFor();
       assert.equal(await evolution.getByRole('combobox', { name: 'Evolution path', exact: true }).inputValue(), '0');
+    }
+    for (const num of ['046', '085', '086', '110', '124']) {
+      await page.goto(base + '#pokemon/' + num);
+      await page.getByRole('heading', { name: nameOf(num), exact: true }).waitFor();
+      const paths = evolutionPaths(num);
+      for (const [index, chain] of paths.entries()) {
+        if (paths.length > 1) await evolution.getByRole('combobox', { name: 'Evolution path', exact: true }).selectOption(String(index));
+        assert.equal(await evolution.locator('.evolution-list').first().locator('.evolution-card').count(), chain.length);
+        for (const stage of chain.slice(1)) {
+          const condition = [stage.level && `Level ${stage.level}`, stage.method].filter(Boolean).join(' · ');
+          if (condition) await evolution.getByText(condition, { exact: true }).waitFor();
+        }
+      }
+      await noOverflow();
     }
     assert.deepEqual(errors, []);
     console.log('Passed: production subdirectory, desktop/mobile (320/390/760/1440px), navigation, wraparound, keyboard, evolutions, forms, variants, search, filters, legacy catalog URL, images and console.');

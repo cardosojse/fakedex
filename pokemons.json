@@ -393,8 +393,8 @@
     "altForm": "",
     "category": "Bird Pokémon",
     "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,3 m",
+    "weight": "2,0 kg",
     "description": null,
     "evolution": [
       {
@@ -428,8 +428,8 @@
     "altForm": "",
     "category": "Hawk Pokémon",
     "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,7 m",
+    "weight": "20 kg",
     "description": null,
     "evolution": [
       {
@@ -463,8 +463,8 @@
     "altForm": "",
     "category": "Hawk Pokémon",
     "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,4 m",
+    "weight": "38,5 kg",
     "description": null,
     "evolution": [
       {
@@ -556,8 +556,8 @@
     "altForm": "",
     "category": "Mouse Pokémon",
     "ability": "Lightning Rod (1) / Cheek Pouch (2) / Static (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,3 m",
+    "weight": "2,0 kg",
     "description": null,
     "evolution": [
       {
@@ -569,13 +569,15 @@
         "num": "018",
         "name": "Pikachu",
         "img": "images/catalog/018.png",
-        "evolvesFrom": "017"
+        "evolvesFrom": "017",
+        "method": "High friendship"
       },
       {
         "num": "019",
         "name": "Kaichu",
         "img": "images/catalog/019.png",
-        "evolvesFrom": "018"
+        "evolvesFrom": "018",
+        "method": "Thunder Stone"
       }
     ],
     "pokemonTypes": [
@@ -591,8 +593,8 @@
     "altForm": "",
     "category": "Mouse Pokémon",
     "ability": "Lightning Rod (1) / Cheek Pouch (2) / Static (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,5 m",
+    "weight": "6,5 kg",
     "description": null,
     "evolution": [
       {
@@ -604,13 +606,15 @@
         "num": "018",
         "name": "Pikachu",
         "img": "images/catalog/018.png",
-        "evolvesFrom": "017"
+        "evolvesFrom": "017",
+        "method": "High friendship"
       },
       {
         "num": "019",
         "name": "Kaichu",
         "img": "images/catalog/019.png",
-        "evolvesFrom": "018"
+        "evolvesFrom": "018",
+        "method": "Thunder Stone"
       }
     ],
     "pokemonTypes": [
@@ -626,8 +630,8 @@
     "altForm": "",
     "category": "Thunder Pokémon",
     "ability": "Lightning Rod (1) / Iron Fist (2) / Motor Drive (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,3 m",
+    "weight": "55 kg",
     "description": null,
     "evolution": [
       {
@@ -639,13 +643,15 @@
         "num": "018",
         "name": "Pikachu",
         "img": "images/catalog/018.png",
-        "evolvesFrom": "017"
+        "evolvesFrom": "017",
+        "method": "High friendship"
       },
       {
         "num": "019",
         "name": "Kaichu",
         "img": "images/catalog/019.png",
-        "evolvesFrom": "018"
+        "evolvesFrom": "018",
+        "method": "Thunder Stone"
       }
     ],
     "pokemonTypes": [
@@ -717,9 +723,9 @@
     "shiny": "images/catalog/022_s.png",
     "altForm": "",
     "category": "Flower Pokémon",
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "ability": "Chlorophyll / Solar Power (H)",
+    "height": "0,7 m",
+    "weight": "4,0 kg",
     "description": null,
     "evolution": [
       {
@@ -731,13 +737,15 @@
         "num": "023",
         "name": "Weepinbell",
         "img": "images/catalog/023.png",
-        "evolvesFrom": "022"
+        "evolvesFrom": "022",
+        "level": 21
       },
       {
         "num": "024",
         "name": "Toxxibell",
         "img": "images/catalog/024.png",
-        "evolvesFrom": "023"
+        "evolvesFrom": "023",
+        "method": "Leaf Stone"
       }
     ],
     "pokemonTypes": [
@@ -752,8 +760,8 @@
     "altForm": "",
     "category": "Toxic Flower Pokémon",
     "ability": "Chlorophyll (1) / Liquid Ooze (2) / Solar Power (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,0 m",
+    "weight": "6,4 kg",
     "description": null,
     "evolution": [
       {
@@ -765,13 +773,15 @@
         "num": "023",
         "name": "Weepinbell",
         "img": "images/catalog/023.png",
-        "evolvesFrom": "022"
+        "evolvesFrom": "022",
+        "level": 21
       },
       {
         "num": "024",
         "name": "Toxxibell",
         "img": "images/catalog/024.png",
-        "evolvesFrom": "023"
+        "evolvesFrom": "023",
+        "method": "Leaf Stone"
       }
     ],
     "pokemonTypes": [
@@ -786,8 +796,8 @@
     "altForm": "",
     "category": "Toxic Flower Pokémon",
     "ability": "Chlorophyll (1) / Liquid Ooze (2) / Solar Power (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,26 m",
+    "weight": "35,5 kg",
     "description": null,
     "evolution": [
       {
@@ -799,13 +809,15 @@
         "num": "023",
         "name": "Weepinbell",
         "img": "images/catalog/023.png",
-        "evolvesFrom": "022"
+        "evolvesFrom": "022",
+        "level": 21
       },
       {
         "num": "024",
         "name": "Toxxibell",
         "img": "images/catalog/024.png",
-        "evolvesFrom": "023"
+        "evolvesFrom": "023",
+        "method": "Leaf Stone"
       }
     ],
     "pokemonTypes": [
@@ -1239,43 +1251,51 @@
     "num": "039",
     "name": "Goomy",
     "img": "images/catalog/039.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/039_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Soft Tissue Pokémon",
+    "ability": "Sap Sipper / Hydration / Gooey (H)",
+    "height": "0,3 m",
+    "weight": "2,8 kg",
     "description": null,
     "evolution": [],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/dragon.png"
+    ]
   },
   {
     "num": "040",
     "name": "Sliggoo",
     "img": "images/catalog/040.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/040_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Snail Pokémon",
+    "ability": "Sap Sipper / Shell Armor / Gooey (H)",
+    "height": "0,7 m",
+    "weight": "68,5 kg",
     "description": null,
     "evolution": [],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/steel.png",
+      "images/pkmn-type/dragon.png"
+    ]
   },
   {
     "num": "041",
     "name": "Goodra",
     "img": "images/catalog/041.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/041_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Shell Bunker Pokémon",
+    "ability": "Sap Sipper / Shell Armor / Gooey (H)",
+    "height": "1,7 m",
+    "weight": "334,1 kg",
     "description": null,
     "evolution": [],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/steel.png",
+      "images/pkmn-type/dragon.png"
+    ]
   },
   {
     "num": "042",
@@ -1357,15 +1377,30 @@
     "num": "045",
     "name": "Remoraid",
     "img": "images/catalog/045.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/045_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Jet Pokémon",
+    "ability": "Hustle (1) / Sniper (2) / Moody (H)",
+    "height": "0,6 m",
+    "weight": "12,0 kg",
     "description": null,
-    "evolution": [],
-    "pokemonTypes": []
+    "evolution": [
+      {
+        "num": "045",
+        "name": "Remoraid",
+        "img": "images/catalog/045.png"
+      },
+      {
+        "num": "046",
+        "name": "Octillery",
+        "img": "images/catalog/046.png",
+        "evolvesFrom": "045",
+        "level": 25
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/water.png"
+    ]
   },
   {
     "num": "046",
@@ -1375,10 +1410,23 @@
     "altForm": "",
     "category": "Octocannon Pokémon",
     "ability": "Mega Launcher (1) / Sniper (2) / Moody (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,2 m",
+    "weight": "63,5 kg",
     "description": null,
-    "evolution": [],
+    "evolution": [
+      {
+        "num": "045",
+        "name": "Remoraid",
+        "img": "images/catalog/045.png"
+      },
+      {
+        "num": "046",
+        "name": "Octillery",
+        "img": "images/catalog/046.png",
+        "evolvesFrom": "045",
+        "level": 25
+      }
+    ],
     "pokemonTypes": [
       "images/pkmn-type/water.png",
       "images/pkmn-type/fire.png"
@@ -1391,9 +1439,9 @@
     "shiny": "images/catalog/047_s.png",
     "altForm": "",
     "category": "Kite Pokémon",
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "ability": "Swift Swim (1) / Water Absorb (2) / Water Veil (H)",
+    "height": "1,0 m",
+    "weight": "95 kg",
     "description": null,
     "evolution": [
       {
@@ -1405,13 +1453,15 @@
         "num": "048",
         "name": "Mantine",
         "img": "images/catalog/048.png",
-        "evolvesFrom": "047"
+        "evolvesFrom": "047",
+        "method": "Level up with Remoraid in the party"
       },
       {
         "num": "049",
         "name": "Mankyte",
         "img": "images/catalog/049.png",
-        "evolvesFrom": "048"
+        "evolvesFrom": "048",
+        "method": "Level up with Ankushaku in the party"
       }
     ],
     "pokemonTypes": [
@@ -1426,9 +1476,9 @@
     "shiny": "images/catalog/048_s.png",
     "altForm": "",
     "category": "Kite Pokémon",
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "ability": "Swift Swim (1) / Water Absorb (2) / Water Veil (H)",
+    "height": "2,10 m",
+    "weight": "220 kg",
     "description": null,
     "evolution": [
       {
@@ -1440,13 +1490,15 @@
         "num": "048",
         "name": "Mantine",
         "img": "images/catalog/048.png",
-        "evolvesFrom": "047"
+        "evolvesFrom": "047",
+        "method": "Level up with Remoraid in the party"
       },
       {
         "num": "049",
         "name": "Mankyte",
         "img": "images/catalog/049.png",
-        "evolvesFrom": "048"
+        "evolvesFrom": "048",
+        "method": "Level up with Ankushaku in the party"
       }
     ],
     "pokemonTypes": [
@@ -1462,8 +1514,8 @@
     "altForm": "",
     "category": "Kite Pokémon",
     "ability": "Unaware (1) / Thick Fat (2) / Magic Bounce (H)",
-    "height": null,
-    "weight": null,
+    "height": "5,0 m",
+    "weight": "680 kg",
     "description": null,
     "evolution": [
       {
@@ -1475,13 +1527,15 @@
         "num": "048",
         "name": "Mantine",
         "img": "images/catalog/048.png",
-        "evolvesFrom": "047"
+        "evolvesFrom": "047",
+        "method": "Level up with Remoraid in the party"
       },
       {
         "num": "049",
         "name": "Mankyte",
         "img": "images/catalog/049.png",
-        "evolvesFrom": "048"
+        "evolvesFrom": "048",
+        "method": "Level up with Ankushaku in the party"
       }
     ],
     "pokemonTypes": [
@@ -1497,8 +1551,8 @@
     "altForm": "",
     "category": "Shrimp Pokémon",
     "ability": "Weak Armor (1) / Shell Armor(2) / Rattled (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,3 m",
+    "weight": "5,0 kg",
     "description": null,
     "evolution": [
       {
@@ -1510,7 +1564,8 @@
         "num": "051",
         "name": "Shrimryu",
         "img": "images/catalog/051.png",
-        "evolvesFrom": "050"
+        "evolvesFrom": "050",
+        "method": "Dragon Scale"
       }
     ],
     "pokemonTypes": [
@@ -1526,8 +1581,8 @@
     "altForm": "",
     "category": "Pitu Lobster Pokémon",
     "ability": "Weak Armor (1) / Shell Armor(2) / Mega Launcher (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,5 m",
+    "weight": "50,3 kg",
     "description": null,
     "evolution": [
       {
@@ -1539,7 +1594,8 @@
         "num": "051",
         "name": "Shrimryu",
         "img": "images/catalog/051.png",
-        "evolvesFrom": "050"
+        "evolvesFrom": "050",
+        "method": "Dragon Scale"
       }
     ],
     "pokemonTypes": [
@@ -1554,9 +1610,9 @@
     "shiny": "images/catalog/052_s.png",
     "altForm": "",
     "category": "Dragon Pokémon",
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "ability": "Swift Swim (1) / Sniper (2) / Damp (H)",
+    "height": "0,4 m",
+    "weight": "8,0 kg",
     "description": null,
     "evolution": [
       {
@@ -1568,13 +1624,15 @@
         "num": "053",
         "name": "Seadra",
         "img": "images/catalog/053.png",
-        "evolvesFrom": "052"
+        "evolvesFrom": "052",
+        "level": 32
       },
       {
         "num": "054",
         "name": "Dracean",
         "img": "images/catalog/054.png",
-        "evolvesFrom": "053"
+        "evolvesFrom": "053",
+        "method": "Level up holding Poison Barb"
       }
     ],
     "pokemonTypes": [
@@ -1589,8 +1647,8 @@
     "altForm": "",
     "category": "Dragon Pokémon",
     "ability": "Swift Swim (1) / Poison Point (2) / Multiscale (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,2 m",
+    "weight": "25 kg",
     "description": null,
     "evolution": [
       {
@@ -1602,13 +1660,15 @@
         "num": "053",
         "name": "Seadra",
         "img": "images/catalog/053.png",
-        "evolvesFrom": "052"
+        "evolvesFrom": "052",
+        "level": 32
       },
       {
         "num": "054",
         "name": "Dracean",
         "img": "images/catalog/054.png",
-        "evolvesFrom": "053"
+        "evolvesFrom": "053",
+        "method": "Level up holding Poison Barb"
       }
     ],
     "pokemonTypes": [
@@ -1624,8 +1684,8 @@
     "altForm": "",
     "category": "Dragon Pokémon",
     "ability": "Swift Swim (1) / Poison Touch (2) / Multiscale (H",
-    "height": null,
-    "weight": null,
+    "height": "2,3 m",
+    "weight": "180 kg",
     "description": null,
     "evolution": [
       {
@@ -1637,13 +1697,15 @@
         "num": "053",
         "name": "Seadra",
         "img": "images/catalog/053.png",
-        "evolvesFrom": "052"
+        "evolvesFrom": "052",
+        "level": 32
       },
       {
         "num": "054",
         "name": "Dracean",
         "img": "images/catalog/054.png",
-        "evolvesFrom": "053"
+        "evolvesFrom": "053",
+        "method": "Level up holding Poison Barb"
       }
     ],
     "pokemonTypes": [
@@ -1866,29 +1928,35 @@
     "num": "063",
     "name": "Sangygast",
     "img": "images/catalog/063.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/063_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Sand Heap Pokémon",
+    "ability": "Water Compaction / Sand Veil (H)",
+    "height": "0,5 m",
+    "weight": "70,0 kg",
     "description": null,
     "evolution": [],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/ghost.png",
+      "images/pkmn-type/ground.png"
+    ]
   },
   {
     "num": "064",
     "name": "Palossand",
     "img": "images/catalog/064.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/064_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Sand Heap Pokémon",
+    "ability": "Water Compaction / Sand Veil (H)",
+    "height": "1,3 m",
+    "weight": "250,0 kg",
     "description": null,
     "evolution": [],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/ghost.png",
+      "images/pkmn-type/ground.png"
+    ]
   },
   {
     "num": "065",
@@ -2006,22 +2074,28 @@
     "img": "images/catalog/068.png",
     "shiny": "images/catalog/068_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Plasma Pokémon",
+    "ability": "Levitate",
+    "height": "0,3 m",
+    "weight": "0,3 kg",
     "description": null,
     "evolution": [],
-    "pokemonTypes": [],
+    "pokemonTypes": [
+      "images/pkmn-type/electric.png",
+      "images/pkmn-type/ghost.png"
+    ],
     "forms": [
       {
         "name": "Rotom",
-        "category": null,
-        "ability": null,
-        "height": null,
-        "weight": null,
+        "category": "Plasma Pokémon",
+        "ability": "Levitate",
+        "height": "0,3 m",
+        "weight": "0,3 kg",
         "description": null,
-        "pokemonTypes": [],
+        "pokemonTypes": [
+          "images/pkmn-type/electric.png",
+          "images/pkmn-type/fire.png"
+        ],
         "id": "heat",
         "label": "Heat Form",
         "shiny": "",
@@ -2029,12 +2103,15 @@
       },
       {
         "name": "Rotom",
-        "category": null,
-        "ability": null,
-        "height": null,
-        "weight": null,
+        "category": "Plasma Pokémon",
+        "ability": "Levitate",
+        "height": "0,3 m",
+        "weight": "0,3 kg",
         "description": null,
-        "pokemonTypes": [],
+        "pokemonTypes": [
+          "images/pkmn-type/electric.png",
+          "images/pkmn-type/water.png"
+        ],
         "id": "wash",
         "label": "Wash Form",
         "shiny": "",
@@ -2042,12 +2119,15 @@
       },
       {
         "name": "Rotom",
-        "category": null,
-        "ability": null,
-        "height": null,
-        "weight": null,
+        "category": "Plasma Pokémon",
+        "ability": "Levitate",
+        "height": "0,3 m",
+        "weight": "0,3 kg",
         "description": null,
-        "pokemonTypes": [],
+        "pokemonTypes": [
+          "images/pkmn-type/electric.png",
+          "images/pkmn-type/ice.png"
+        ],
         "id": "frost",
         "label": "Frost Form",
         "shiny": "",
@@ -2055,12 +2135,15 @@
       },
       {
         "name": "Rotom",
-        "category": null,
-        "ability": null,
-        "height": null,
-        "weight": null,
+        "category": "Plasma Pokémon",
+        "ability": "Levitate",
+        "height": "0,3 m",
+        "weight": "0,3 kg",
         "description": null,
-        "pokemonTypes": [],
+        "pokemonTypes": [
+          "images/pkmn-type/electric.png",
+          "images/pkmn-type/flying.png"
+        ],
         "id": "fan",
         "label": "Fan Form",
         "shiny": "",
@@ -2068,12 +2151,15 @@
       },
       {
         "name": "Rotom",
-        "category": null,
-        "ability": null,
-        "height": null,
-        "weight": null,
+        "category": "Plasma Pokémon",
+        "ability": "Levitate",
+        "height": "0,3 m",
+        "weight": "0,3 kg",
         "description": null,
-        "pokemonTypes": [],
+        "pokemonTypes": [
+          "images/pkmn-type/electric.png",
+          "images/pkmn-type/grass.png"
+        ],
         "id": "mow",
         "label": "Mow Form",
         "shiny": "",
@@ -2081,12 +2167,15 @@
       },
       {
         "name": "Rotom",
-        "category": null,
-        "ability": null,
-        "height": null,
-        "weight": null,
+        "category": "Plasma Pokémon",
+        "ability": "Levitate",
+        "height": "0,3 m",
+        "weight": "0,3 kg",
         "description": null,
-        "pokemonTypes": [],
+        "pokemonTypes": [
+          "images/pkmn-type/electric.png",
+          "images/pkmn-type/normal.png"
+        ],
         "id": "stereo",
         "label": "Stereo Form",
         "shiny": "",
@@ -2161,8 +2250,8 @@
     "altForm": "",
     "category": "Pebble Pokémon",
     "ability": "Sturdy (1) / Solid Rock (2) / Weak Armor (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,3 m",
+    "weight": "3,0 kg",
     "description": null,
     "evolution": [
       {
@@ -2196,8 +2285,8 @@
     "altForm": "",
     "category": "Street Rock Pokémon",
     "ability": "Sturdy (1) / Solid Rock (2) / Weak Armor (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,6 m",
+    "weight": "7,0 kg",
     "description": null,
     "evolution": [
       {
@@ -2231,8 +2320,8 @@
     "altForm": "",
     "category": "Street Rock Pokémon",
     "ability": "Sturdy (1) / Solid Rock (2) / Poison Touch (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,3 m",
+    "weight": "65 kg",
     "description": null,
     "evolution": [
       {
@@ -2344,8 +2433,8 @@
     "altForm": "",
     "category": "Evolution Pokémon",
     "ability": "Adaptability (1) / Run Away (2) / Anticipation (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,4 m",
+    "weight": "6,5 kg",
     "description": null,
     "evolution": [
       {
@@ -2611,8 +2700,8 @@
     "altForm": "",
     "category": "Punching Pokémon",
     "ability": "Iron Fist (1) / Huge Power (2) / Sap Sipper (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,6 m",
+    "weight": "10 kg",
     "description": null,
     "evolution": [
       {
@@ -2648,8 +2737,8 @@
     "altForm": "",
     "category": "Punching Pokémon",
     "ability": "Iron Fist (1) / Huge Power (2) / Sap Sipper (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,0 m",
+    "weight": "35 kg",
     "description": null,
     "evolution": [
       {
@@ -2681,85 +2770,241 @@
     "num": "084",
     "name": "Snubbull",
     "img": "images/catalog/084.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/084_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Fairy Pokémon",
+    "ability": "Intimidate (1) / Run Away (2) / Rattled (H)",
+    "height": "0,6 m",
+    "weight": "7,8 kg",
     "description": null,
-    "evolution": [],
-    "pokemonTypes": []
+    "evolution": [
+      {
+        "num": "084",
+        "name": "Snubbull",
+        "img": "images/catalog/084.png"
+      },
+      {
+        "num": "085",
+        "name": "Granbull",
+        "img": "images/catalog/085.png",
+        "evolvesFrom": "084",
+        "level": 23
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fairy.png"
+    ]
   },
   {
     "num": "085",
     "name": "Granbull",
     "img": "images/catalog/085.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/085_s.png",
     "altForm": "",
     "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "ability": "Intimidate (1) / Run Away (2) / Rattled (H)",
+    "height": "1,4 m",
+    "weight": "48,7 kg",
     "description": null,
-    "evolution": [],
+    "evolution": [
+      {
+        "num": "084",
+        "name": "Snubbull",
+        "img": "images/catalog/084.png"
+      },
+      {
+        "num": "085",
+        "name": "Granbull",
+        "img": "images/catalog/085.png",
+        "evolvesFrom": "084",
+        "level": 23
+      }
+    ],
     "pokemonTypes": []
   },
   {
     "num": "086",
     "name": "Tyrogue",
     "img": "images/catalog/086.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/086_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Scuffle Pokémon",
+    "ability": "Guts (1) / Steadfast (2) / Vital Spirit (H)",
+    "height": "0,7 m",
+    "weight": "21 kg",
     "description": null,
-    "evolution": [],
-    "pokemonTypes": []
+    "evolution": [
+      {
+        "num": "086",
+        "name": "Tyrogue",
+        "img": "images/catalog/086.png"
+      },
+      {
+        "num": "087",
+        "name": "Hitmonlee",
+        "img": "images/catalog/087.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Attack > Defense"
+      },
+      {
+        "num": "088",
+        "name": "Hitmonchan",
+        "img": "images/catalog/088.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Defense > Attack"
+      },
+      {
+        "num": "089",
+        "name": "Hitmontop",
+        "img": "images/catalog/089.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Attack = Defense"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fighting.png"
+    ]
   },
   {
     "num": "087",
     "name": "Hitmonlee",
     "img": "images/catalog/087.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/087_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Kicking Pokémon",
+    "ability": "Limber (1) / Reckless (2) / Unburden (H)",
+    "height": "1,5 m",
+    "weight": "49,8 kg",
     "description": null,
-    "evolution": [],
-    "pokemonTypes": []
+    "evolution": [
+      {
+        "num": "086",
+        "name": "Tyrogue",
+        "img": "images/catalog/086.png"
+      },
+      {
+        "num": "087",
+        "name": "Hitmonlee",
+        "img": "images/catalog/087.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Attack > Defense"
+      },
+      {
+        "num": "088",
+        "name": "Hitmonchan",
+        "img": "images/catalog/088.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Defense > Attack"
+      },
+      {
+        "num": "089",
+        "name": "Hitmontop",
+        "img": "images/catalog/089.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Attack = Defense"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fighting.png"
+    ]
   },
   {
     "num": "088",
     "name": "Hitmonchan",
     "img": "images/catalog/088.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/088_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Punching Pokémon",
+    "ability": "Keen Eye (1) / Iron Fist (2) / Inner Focus (H)",
+    "height": "1,4 m",
+    "weight": "52 kg",
     "description": null,
-    "evolution": [],
-    "pokemonTypes": []
+    "evolution": [
+      {
+        "num": "086",
+        "name": "Tyrogue",
+        "img": "images/catalog/086.png"
+      },
+      {
+        "num": "087",
+        "name": "Hitmonlee",
+        "img": "images/catalog/087.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Attack > Defense"
+      },
+      {
+        "num": "088",
+        "name": "Hitmonchan",
+        "img": "images/catalog/088.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Defense > Attack"
+      },
+      {
+        "num": "089",
+        "name": "Hitmontop",
+        "img": "images/catalog/089.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Attack = Defense"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fighting.png"
+    ]
   },
   {
     "num": "089",
     "name": "Hitmontop",
     "img": "images/catalog/089.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/089_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Handstand Pokémon",
+    "ability": "Intimidate (1) / Technician (2) / Steadfast (H)",
+    "height": "1,4 m",
+    "weight": "48 kg",
     "description": null,
-    "evolution": [],
-    "pokemonTypes": []
+    "evolution": [
+      {
+        "num": "086",
+        "name": "Tyrogue",
+        "img": "images/catalog/086.png"
+      },
+      {
+        "num": "087",
+        "name": "Hitmonlee",
+        "img": "images/catalog/087.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Attack > Defense"
+      },
+      {
+        "num": "088",
+        "name": "Hitmonchan",
+        "img": "images/catalog/088.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Defense > Attack"
+      },
+      {
+        "num": "089",
+        "name": "Hitmontop",
+        "img": "images/catalog/089.png",
+        "evolvesFrom": "086",
+        "level": 20,
+        "method": "Attack = Defense"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fighting.png"
+    ]
   },
   {
     "num": "090",
@@ -2769,8 +3014,8 @@
     "altForm": "",
     "category": "Entity Pokémon",
     "ability": "Anticipation (1) / Justified (2) / Magic Guard (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,3 m",
+    "weight": "2,0 kg",
     "description": null,
     "evolution": [
       {
@@ -2789,7 +3034,8 @@
         "num": "092",
         "name": "Azégum",
         "img": "images/catalog/092.png",
-        "evolvesFrom": "091"
+        "evolvesFrom": "091",
+        "method": "Dawn Stone"
       }
     ],
     "pokemonTypes": [
@@ -2804,8 +3050,8 @@
     "altForm": "",
     "category": "Entity Pokémon",
     "ability": "Anticipation (1) / Justified (2) / Magic Guard (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,6 m",
+    "weight": "15 kg",
     "description": null,
     "evolution": [
       {
@@ -2824,7 +3070,8 @@
         "num": "092",
         "name": "Azégum",
         "img": "images/catalog/092.png",
-        "evolvesFrom": "091"
+        "evolvesFrom": "091",
+        "method": "Dawn Stone"
       }
     ],
     "pokemonTypes": [
@@ -2840,8 +3087,8 @@
     "altForm": "",
     "category": "Entity Pokémon",
     "ability": "Anticipation (1) / Justified (2) / Magic Guard (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,5 m",
+    "weight": "65 kg",
     "description": null,
     "evolution": [
       {
@@ -2860,7 +3107,8 @@
         "num": "092",
         "name": "Azégum",
         "img": "images/catalog/092.png",
-        "evolvesFrom": "091"
+        "evolvesFrom": "091",
+        "method": "Dawn Stone"
       }
     ],
     "pokemonTypes": [
@@ -3061,8 +3309,8 @@
     "altForm": "",
     "category": "Larva Pokémon",
     "ability": "Sap Sipper / Tinted Lens (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,2 m",
+    "weight": "4 kg",
     "description": null,
     "evolution": [
       {
@@ -3090,8 +3338,8 @@
     "altForm": "",
     "category": "Artisan Pokémon",
     "ability": "Pollination / Tinted Lens (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,8 m",
+    "weight": "25 kg",
     "description": "Apesar de ser solitário com outros de sua espécie, geralmente vive próximos à grupos de Prettyflora e Fleurllet, onde tem um papel importante com seu ciclo evolutivo.",
     "evolution": [
       {
@@ -3120,8 +3368,8 @@
     "altForm": "",
     "category": "Flower Bud Pokémon",
     "ability": "Cute Charm (1) / Aroma Veil (2) / Flower Veil (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,4 m",
+    "weight": "1,5 kg",
     "description": null,
     "evolution": [
       {
@@ -3149,8 +3397,8 @@
     "altForm": "",
     "category": "Flower Pokémon",
     "ability": "Flower Gift (1) / Aroma Veil (2) / Flower Veil (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,70 m",
+    "weight": "22 kg",
     "description": null,
     "evolution": [
       {
@@ -3179,8 +3427,8 @@
     "altForm": "",
     "category": "Fruit Pokémon",
     "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,3 m",
+    "weight": "1,5 kg",
     "description": null,
     "evolution": [
       {
@@ -3192,7 +3440,8 @@
         "num": "104",
         "name": "Mancacttaru",
         "img": "images/catalog/104.png",
-        "evolvesFrom": "103"
+        "evolvesFrom": "103",
+        "level": 25
       }
     ],
     "pokemonTypes": [
@@ -3207,8 +3456,8 @@
     "altForm": "",
     "category": "Cactus Flower Pokémon",
     "ability": "Iron Barbs / Water Absorb (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,6 m",
+    "weight": "15 kg",
     "description": null,
     "evolution": [
       {
@@ -3220,7 +3469,8 @@
         "num": "104",
         "name": "Mancacttaru",
         "img": "images/catalog/104.png",
-        "evolvesFrom": "103"
+        "evolvesFrom": "103",
+        "level": 25
       }
     ],
     "pokemonTypes": [
@@ -3232,29 +3482,35 @@
     "num": "105",
     "name": "Bramblin",
     "img": "images/catalog/105.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/105_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Tumbleweed Pokémon",
+    "ability": "Wind Rider / Infiltrator (H)",
+    "height": "0,6 m",
+    "weight": "0,6 kg",
     "description": null,
     "evolution": [],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png",
+      "images/pkmn-type/ghost.png"
+    ]
   },
   {
     "num": "106",
     "name": "Brambleghast",
     "img": "images/catalog/106.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/106_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Tumbleweed Pokémon",
+    "ability": "Wind Rider / Infiltrator (H)",
+    "height": "1,2 m",
+    "weight": "6,0 kg",
     "description": null,
     "evolution": [],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/grass.png",
+      "images/pkmn-type/ghost.png"
+    ]
   },
   {
     "num": "107",
@@ -3319,29 +3575,60 @@
     "num": "109",
     "name": "Slugma",
     "img": "images/catalog/109.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/109_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Lava Pokémon",
+    "ability": "Magma Armor (1) / Flame Body (2) / Weak Armor (H)",
+    "height": "0,7 m",
+    "weight": "35,0 kg",
     "description": null,
-    "evolution": [],
-    "pokemonTypes": []
+    "evolution": [
+      {
+        "num": "109",
+        "name": "Slugma",
+        "img": "images/catalog/109.png"
+      },
+      {
+        "num": "110",
+        "name": "Magcargo",
+        "img": "images/catalog/110.png",
+        "evolvesFrom": "109",
+        "level": 38
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fire.png"
+    ]
   },
   {
     "num": "110",
     "name": "Magcargo",
     "img": "images/catalog/110.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/110_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Lava Pokémon",
+    "ability": "Magma Armor (1) / Flame Body (2) / Weak Armor (H)",
+    "height": "0,8 m",
+    "weight": "55,0 kg",
     "description": null,
-    "evolution": [],
-    "pokemonTypes": []
+    "evolution": [
+      {
+        "num": "109",
+        "name": "Slugma",
+        "img": "images/catalog/109.png"
+      },
+      {
+        "num": "110",
+        "name": "Magcargo",
+        "img": "images/catalog/110.png",
+        "evolvesFrom": "109",
+        "level": 38
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/fire.png",
+      "images/pkmn-type/rock.png"
+    ]
   },
   {
     "num": "111",
@@ -3368,8 +3655,8 @@
     "altForm": "",
     "category": "Maw Pokémon",
     "ability": "Battle Armor (1) / Sharpness (2) / Multiscale (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,75 m",
+    "weight": "87,5 kg",
     "description": "Ao evoluir, suas asas se tornaram vestigiais, perdendo a capacidade de voar, compensando a perda de agilidade na força bruta de suas pinças que agora funcionam como mandíbulas. Se destaca pelo seu espírito de luta e exoesqueleto ainda mais resistente após a evolução.",
     "evolution": [],
     "pokemonTypes": [
@@ -3595,7 +3882,7 @@
     "ability": "Cud Chew (1) / Moxie (2) / Sap Sipper (H)",
     "height": null,
     "weight": null,
-    "description": null,
+    "description": "Descendente da variante de Paldea e trazido pelos colonizadores do império para auxiliar no povoamento da região. Tem um temperamento mais calmo que os das demais variantes, além de ser mais resistente às adversidades devido a adaptação ao clima árido dos sertões de Serigy.",
     "evolution": [
       {
         "num": "117",
@@ -3641,7 +3928,7 @@
     "ability": "Cud Chew (1) / Moxie (2) / Sap Sipper (H)",
     "height": null,
     "weight": null,
-    "description": null,
+    "description": "Com o despertar de seus genes após a evolução, o espírito de luta dos seus ancestrais de Paldea voltou a se manifestar, sendo visível em sua pelagem, também ganhando a tipagem Lutador.",
     "evolution": [
       {
         "num": "117",
@@ -3681,7 +3968,7 @@
     "num": "121",
     "name": "Mudbray",
     "img": "images/catalog/121.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/121_s.png",
     "altForm": "",
     "category": null,
     "ability": null,
@@ -3689,13 +3976,15 @@
     "weight": null,
     "description": null,
     "evolution": [],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/ground.png"
+    ]
   },
   {
     "num": "122",
     "name": "Mudsdale",
     "img": "images/catalog/122.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/122_s.png",
     "altForm": "",
     "category": null,
     "ability": null,
@@ -3703,24 +3992,33 @@
     "weight": null,
     "description": null,
     "evolution": [],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/ground.png"
+    ]
   },
   {
     "num": "123",
     "name": "Lechonk",
     "img": "images/catalog/123.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/123_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Hog Pokémon",
+    "ability": "Aroma Veil (1) / Gluttony (2) / Thick Fat (H)",
+    "height": "0,5 m",
+    "weight": "10,2 kg",
     "description": null,
     "evolution": [
       {
         "num": "123",
         "name": "Lechonk",
         "img": "images/catalog/123.png"
+      },
+      {
+        "num": "124",
+        "name": "Oinkologne",
+        "img": "images/catalog/124.png",
+        "evolvesFrom": "123",
+        "level": 18
       },
       {
         "num": "125",
@@ -3730,34 +4028,60 @@
         "method": "Peat Block"
       }
     ],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png"
+    ]
   },
   {
     "num": "124",
     "name": "Oinkologne",
     "img": "images/catalog/124.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/124_s.png",
     "altForm": "",
-    "category": null,
-    "ability": null,
-    "height": null,
-    "weight": null,
+    "category": "Hog Pokémon",
+    "ability": "Lingering Aroma (1) / Gluttony (2) / Thick Fat (H)",
+    "height": "1,0 m",
+    "weight": "120 kg",
     "description": null,
-    "evolution": [],
-    "pokemonTypes": [],
+    "evolution": [
+      {
+        "num": "123",
+        "name": "Lechonk",
+        "img": "images/catalog/123.png"
+      },
+      {
+        "num": "124",
+        "name": "Oinkologne",
+        "img": "images/catalog/124.png",
+        "evolvesFrom": "123",
+        "level": 18
+      },
+      {
+        "num": "125",
+        "name": "Hogghonk",
+        "img": "images/catalog/125.png",
+        "evolvesFrom": "123",
+        "method": "Peat Block"
+      }
+    ],
+    "pokemonTypes": [
+      "images/pkmn-type/normal.png"
+    ],
     "altFormShiny": "",
     "forms": [
       {
         "id": "alternate",
         "label": "Female",
         "name": "Oinkologne",
-        "category": null,
-        "ability": null,
-        "height": null,
-        "weight": null,
+        "category": "Hog Pokémon",
+        "ability": "Aroma Veil (1) / Gluttony (2) / Thick Fat (H)",
+        "height": "1,0 m",
+        "weight": "120 kg",
         "description": null,
-        "pokemonTypes": [],
-        "shiny": "",
+        "pokemonTypes": [
+          "images/pkmn-type/normal.png"
+        ],
+        "shiny": "images/catalog/124_female_s.png",
         "img": "images/catalog/124_female.png",
         "isGenderVariant": true
       }
@@ -3780,6 +4104,13 @@
         "num": "123",
         "name": "Lechonk",
         "img": "images/catalog/123.png"
+      },
+      {
+        "num": "124",
+        "name": "Oinkologne",
+        "img": "images/catalog/124.png",
+        "evolvesFrom": "123",
+        "level": 18
       },
       {
         "num": "125",
@@ -3870,8 +4201,8 @@
     "altForm": "",
     "category": "Rough Skin Pokémon",
     "ability": "Rough Skin / Poison Point (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,7 m",
+    "weight": "72 kg",
     "description": null,
     "evolution": [
       {
@@ -3981,8 +4312,8 @@
     "altForm": "",
     "category": "Lizard Pokémon",
     "ability": "Intimidate / Defiant (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,6 m",
+    "weight": "8,0 kg",
     "description": null,
     "evolution": [
       {
@@ -4089,8 +4420,8 @@
     "altForm": "",
     "category": null,
     "ability": "Ice Body / Sturdy (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,35 m",
+    "weight": "2,5 kg",
     "description": null,
     "evolution": [
       {
@@ -4125,8 +4456,8 @@
     "altForm": "",
     "category": null,
     "ability": "Ice Body / Sturdy (H)",
-    "height": null,
-    "weight": null,
+    "height": "0,6 m",
+    "weight": "12 kg",
     "description": null,
     "evolution": [
       {
@@ -4161,8 +4492,8 @@
     "altForm": "",
     "category": null,
     "ability": "Ice Body / Sturdy (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,5 m",
+    "weight": "62 kg",
     "description": null,
     "evolution": [
       {
@@ -4408,8 +4739,8 @@
     "altForm": "",
     "category": "Paradox Pokémon",
     "ability": "Protosynthesis / Multiscale (H)",
-    "height": null,
-    "weight": null,
+    "height": "1,54 m",
+    "weight": "20,4 kg",
     "description": null,
     "evolution": [],
     "pokemonTypes": [
@@ -4626,8 +4957,8 @@
     "altForm": "",
     "category": "Abundance Pokémon",
     "ability": "Evergreen",
-    "height": null,
-    "weight": null,
+    "height": "3,0 m",
+    "weight": "200 kg",
     "description": null,
     "evolution": [],
     "pokemonTypes": [
@@ -4643,8 +4974,8 @@
     "altForm": "",
     "category": "Drought Pokémon",
     "ability": "Desolation",
-    "height": null,
-    "weight": null,
+    "height": "2,5 m",
+    "weight": "275 kg",
     "description": null,
     "evolution": [],
     "pokemonTypes": [
@@ -4660,8 +4991,8 @@
     "altForm": "images/catalog/162_e.png",
     "category": "Stray Dog Pokémon",
     "ability": "Eternal Soul",
-    "height": null,
-    "weight": null,
+    "height": "0,8 m",
+    "weight": "35 kg",
     "description": null,
     "evolution": [],
     "pokemonTypes": [
@@ -4675,8 +5006,8 @@
         "name": "Stray Dog",
         "category": "Holy Beast Pokémon",
         "ability": "Eternal Soul",
-        "height": null,
-        "weight": null,
+        "height": "2,2 m",
+        "weight": "130 kg",
         "description": null,
         "pokemonTypes": [
           "images/pkmn-type/dark.png",
@@ -4694,8 +5025,8 @@
     "altForm": "images/catalog/163_e.png",
     "category": "Stray Cat Pokémon",
     "ability": "Eternal Soul",
-    "height": null,
-    "weight": null,
+    "height": "0,5 m",
+    "weight": "4,5 kg",
     "description": null,
     "evolution": [],
     "pokemonTypes": [
@@ -4709,8 +5040,8 @@
         "name": "Stray Cat",
         "category": "Holy Beast Pokémon",
         "ability": "Eternal Soul",
-        "height": null,
-        "weight": null,
+        "height": "1,7 m",
+        "weight": "75 kg",
         "description": null,
         "pokemonTypes": [
           "images/pkmn-type/psychic.png",
@@ -4762,8 +5093,8 @@
     "altForm": "",
     "category": "Wisp Pokémon",
     "ability": "Soul Fuel",
-    "height": null,
-    "weight": null,
+    "height": "0,4 m",
+    "weight": "0,1 kg",
     "description": null,
     "evolution": [],
     "pokemonTypes": [
