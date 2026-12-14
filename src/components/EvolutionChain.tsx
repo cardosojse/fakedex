@@ -1,5 +1,5 @@
-import {Fragment} from "react";
-import {displayName, pokemons} from "../catalog";
+import {Fragment, useState} from "react";
+import {displayName, pokemons, variantsFor, variantIdForForm} from "../catalog";
 import type {Evolution, Pokemon} from "../types";
 import {PokemonImage} from "./PokemonImage";
 import {TypeBadges} from "./TypeBadges";
@@ -41,7 +41,34 @@ function Connector({
   );
 }
 
-export function EvolutionChain({pokemon, selectedVariant, onSelect}: Props) {
+type Choice = {id: string; label: string};
+
+function ChoicePicker({label, choices, selected, onChange}: {
+  label: string;
+  choices: Choice[];
+  selected: number;
+  onChange: (index: number) => void;
+}) {
+  return <div className="evolution-choice-picker">
+    <label>
+      <span>{label}</span>
+      <select aria-label={label} value={selected} onChange={(event) => onChange(Number(event.target.value))}>
+        {choices.map((choice, index) => <option key={choice.id} value={index}>{choice.label}</option>)}
+      </select>
+    </label>
+    <div className="evolution-choice-navigation">
+      <button aria-label={`Previous ${label === "Compare form" ? "form" : label.toLowerCase()}`} onClick={() => onChange((selected - 1 + choices.length) % choices.length)}>‹</button>
+      <span role="status">{selected + 1} / {choices.length}</span>
+      <button aria-label={`Next ${label === "Compare form" ? "form" : label.toLowerCase()}`} onClick={() => onChange((selected + 1) % choices.length)}>›</button>
+    </div>
+  </div>;
+}
+
+export function EvolutionChain(props: Props) {
+  return <EvolutionContent key={props.pokemon.num} {...props} />;
+}
+
+function EvolutionContent({pokemon, selectedVariant, onSelect}: Props) {
   const stages = pokemon.evolution;
   const hasBranches = stages.some((stage) => stage.evolvesFrom);
   const chains: Evolution[][] = hasBranches
@@ -60,13 +87,25 @@ export function EvolutionChain({pokemon, selectedVariant, onSelect}: Props) {
         })
     : [stages];
   const base = pokemons.find((entry) => entry.num === pokemon.num)!;
-  const formSelected = selectedVariant.startsWith("alternate");
+  const selectedFormId = variantsFor(base).find(
+    (variant) => variant.id === selectedVariant,
+  )?.formId;
+  const [pathIndex, setPathIndex] = useState(() => Math.max(0,
+    chains.findIndex((chain) => chain.some((stage) => stage.num === pokemon.num)),
+  ));
+  const forms = base.forms ?? [];
+  const formIndex = Math.max(0, forms.findIndex((form) => form.id === selectedFormId));
+  const compact = chains.length > 1 || forms.length > 1;
   function card(
     entry: {num: string; name: string; img: string; pokemonTypes: string[]},
     variant = "normal",
+    label?: string,
   ) {
     const current =
-      entry.num === pokemon.num && (variant === "alternate") === formSelected;
+      entry.num === pokemon.num &&
+      (selectedFormId
+        ? variant === variantIdForForm(selectedFormId)
+        : variant === "normal");
     return (
       <button
         className={`evolution-card ${current ? "current" : ""}`}
@@ -79,6 +118,7 @@ export function EvolutionChain({pokemon, selectedVariant, onSelect}: Props) {
         </div>
         <span className="evolution-number">No. {entry.num}</span>
         <span className="evolution-name">{displayName(entry.name)}</span>
+        {label && <span className="evolution-form-label">{label}</span>}
         <div className="evolution-types">
           <TypeBadges types={entry.pokemonTypes} />
         </div>
@@ -86,46 +126,38 @@ export function EvolutionChain({pokemon, selectedVariant, onSelect}: Props) {
     );
   }
   return (
-    <section className="evolution-section" aria-label="Evolution chain">
+    <section className={`evolution-section ${compact ? "compact-choices" : ""}`} aria-label="Evolution chain">
       <div className="section-caption">
         <h2>
           Evolution{base.forms?.length && !stages.length ? " & forms" : ""}
         </h2>
       </div>
-      {stages.length > 0 &&
-        chains.map((chain) => (
-          <div
-            className="evolution-list"
-            key={chain.map((stage) => stage.num).join("-")}
-          >
-            {chain.map((stage, index) => (
-              <Fragment key={stage.num}>
-                {index > 0 && <Connector stage={stage} />}
-                {card(pokemons.find((entry) => entry.num === stage.num)!)}
-              </Fragment>
-            ))}
-          </div>
-        ))}
-      {base.forms?.map((form) => (
-        <div className="evolution-form-group" key={form.id}>
-          {stages.length > 0 && (
-            <h3 className="evolution-form-heading">Alternate forms</h3>
-          )}
+      {chains.length > 1 && <ChoicePicker label="Evolution path"
+        choices={chains.map((chain) => ({id: chain.at(-1)!.num, label: displayName(chain.at(-1)!.name)}))}
+        selected={pathIndex} onChange={setPathIndex} />}
+      {stages.length > 0 && <div className="evolution-list" key={pathIndex}>
+        {chains[pathIndex].map((stage, index) => <Fragment key={stage.num}>
+          {index > 0 && <Connector stage={stage} />}
+          {card(pokemons.find((entry) => entry.num === stage.num)!)}
+        </Fragment>)}
+      </div>}
+      {forms.length > 1 && <ChoicePicker label="Compare form"
+        choices={forms.map((form) => ({id: form.id, label: form.label}))}
+        selected={formIndex} onChange={(index) => onSelect(base.num, variantIdForForm(forms[index].id))} />}
+      {forms[formIndex] && (() => {
+        const form = forms[formIndex];
+        return <div className="evolution-form-group">
+          {stages.length > 0 && <h3 className="evolution-form-heading">Alternate forms</h3>}
           <div className="evolution-list evolution-forms">
-            {card(base)}
-            <Connector reversible />
-            {card(
-              {
-                num: base.num,
-                name: form.name,
-                img: base.altForm || "images/pkmn-img/placeholder.png",
-                pokemonTypes: form.pokemonTypes,
-              },
-              "alternate",
-            )}
+            {card(base, 'normal', base.baseFormLabel)}
+            {!form.isGenderVariant && <Connector reversible />}
+            {card({num: base.num, name: form.name,
+              img: (form.img ?? (formIndex === 0 ? base.altForm : '')) || 'images/pkmn-img/placeholder.png',
+              pokemonTypes: form.pokemonTypes}, variantIdForForm(form.id), form.label)}
           </div>
-        </div>
-      ))}
+        </div>;
+      })()}
+
     </section>
   );
 }

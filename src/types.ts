@@ -20,6 +20,9 @@ export interface PokemonDetails {
 export interface PokemonForm extends PokemonDetails {
   id: string;
   label: string;
+  isGenderVariant?: boolean;
+  img?: string;
+  shiny?: string;
 }
 
 export interface Pokemon extends PokemonDetails {
@@ -37,4 +40,5 @@ export interface Variant {
   id: string;
   label: string;
   image: string;
+  formId?: string;
 }

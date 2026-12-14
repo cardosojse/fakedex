@@ -36,9 +36,12 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
 .catalog-link svg { width: 19px; height: 19px; }
 .mobile-search { display: none; }
 .detail-main { display: grid; grid-template-columns: 46% 54%; grid-template-rows: 106px 1fr 78px; max-width: 1600px; min-height: calc(100dvh - 94px); margin: auto; overflow: hidden; position: relative; }
-.variant-bar { display: flex; align-items: center; gap: 25px; padding: 12px 52px 12px 40px; background: var(--color-sage); color: #fff9df; clip-path: polygon(0 0, 100% 0, calc(100% - 40px) 100%, 0 100%); position: relative; z-index: 2; }
+.variant-bar { display: flex; min-width: 0; align-items: center; gap: 25px; padding: 12px 52px 12px 40px; background: var(--color-sage); color: #fff9df; clip-path: polygon(0 0, 100% 0, calc(100% - 40px) 100%, 0 100%); position: relative; z-index: 2; }
 .variant-bar::after { content: ''; width: 70px; position: absolute; top: 0; bottom: 0; right: 20px; background: #47775f; transform: skew(-23deg); z-index: -1; opacity: .45; }
 .variant-mark { width: 49px; height: 49px; }
+.variant-controls { flex: 1; min-width: 0; }
+.appearance-picker { display: flex; align-items: center; gap: 10px; font-size: 11px; }
+.appearance-picker select { min-width: 0; flex: 1; max-width: 230px; padding: 5px 8px; border: 1px solid #fff9df66; border-radius: 6px; background: #233f34; color: #fff9df; font-size: 12px; }
 .variant-options { min-width: 0; overflow-x: auto; padding: 6px 3px; scrollbar-width: thin; }
 .variant-button { width: 67px; height: 67px; border: 1px solid transparent; position: relative; border-radius: 14px; flex-shrink: 0; transition: background .18s, transform .18s; }
 .variant-button img { width: 100%; height: 100%; object-fit: contain; padding: 7px; filter: drop-shadow(0 2px 2px #1f3b3425); }
@@ -58,7 +61,7 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
 .identity-ball { width: 36px; height: 36px; color: #f1d488; }
 .identity-number { margin-left: auto; font-size: 17px; white-space: nowrap; color: #c5d7c7; }
 .identity-number strong { color: #fff3b3; font-size: 23px; font-weight: 500; padding-left: 6px; }
-.summary { grid-column: 1; grid-row: 2; position: relative; z-index: 2; padding: 32px 40px 24px; }
+.summary { grid-column: 1; grid-row: 2; min-width: 0; position: relative; z-index: 2; padding: 32px 40px 24px; }
 .section-caption { margin-bottom: 18px; }
 .section-caption h2 { text-transform: uppercase; letter-spacing: .16em; font-size: 12px; font-weight: 700; }
 .section-caption > span { font-size: 12px; color: #526c5e; font-variant-numeric: tabular-nums; }
@@ -79,6 +82,22 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
 .evolution-types .missing-value { font-size: 10px; }
 .evolution-form-group { margin-top: 16px; }
 .evolution-form-heading { font-size: 11px; letter-spacing: .08em; color: #526c5e; margin-bottom: 14px; }
+.evolution-form-label { margin-top: 4px; font-size: 11px; color: #526c5e; }
+.evolution-choice-picker { display: flex; align-items: flex-end; gap: 12px; padding: 10px 12px; margin-bottom: 18px; border: 1px solid #69958245; border-radius: 10px; background: #fffdf0; }
+.evolution-choice-picker > label { flex: 1; min-width: 0; }
+.evolution-choice-picker > label > span { display: block; margin-bottom: 5px; color: #526c5e; font-size: 10px; letter-spacing: .08em; }
+.evolution-choice-picker select { display: block; width: 100%; min-width: 0; padding: 5px 0; border: 0; background: transparent; font-size: 13px; font-weight: 600; color: #233f34; text-overflow: ellipsis; }
+.evolution-choice-navigation { display: flex; align-items: center; gap: 4px; }
+.evolution-choice-navigation button { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 7px; background: #e8ebd8; color: #233f34; font-size: 23px; }
+.evolution-choice-navigation button:hover { background: #91d2a055; }
+.evolution-choice-navigation span { min-width: 35px; text-align: center; font-size: 11px; font-variant-numeric: tabular-nums; }
+.compact-choices .evolution-form-group { margin-top: 0; }
+.compact-choices .evolution-image { width: 84px; height: 84px; }
+.compact-choices .evolution-number { margin-top: 5px; font-size: 10px; line-height: 1.3; }
+.compact-choices .evolution-name { margin-top: 2px; line-height: 1.3; }
+.compact-choices .evolution-form-label { margin-top: 2px; line-height: 1.3; }
+.compact-choices .evolution-types { margin-top: 5px; }
+.compact-choices .evolution-types .missing-value { font-size: 10px; line-height: 1.3; }
 .evolution-forms .evolution-connector { flex-basis: 76px; }
 .evolution-card { flex: 1; min-width: 0; max-width: 145px; padding: 4px; display: flex; align-items: center; flex-direction: column; }
 .evolution-image { width: 94px; height: 94px; max-width: 100%; aspect-ratio: 1; border-radius: 50%; background: #e8ebd866; border: 1px solid transparent; padding: 10px; transition: background .15s; }
@@ -149,7 +168,7 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
   .search-form { display: none; }
   .search-form.search-open { display: flex; position: absolute; top: 78px; left: 0; right: 0; z-index: 10; background: #fff9df; padding: 18px 24px; border-bottom: 1px solid #69958260; box-shadow: 0 8px 10px #233f3410; }
   .search-form input { flex: 1; min-width: 0; font-size: 16px; }
-  .detail-main { grid-template-columns: 1fr; grid-template-rows: 87px 88px auto auto 73px; min-height: auto; }
+  .detail-main { grid-template-columns: minmax(0, 1fr); grid-template-rows: 87px 88px auto auto 73px; min-height: auto; }
   .variant-bar { padding: 8px 35px 8px 24px; gap: 24px; width: 100%; clip-path: polygon(0 0, 100% 0, calc(100% - 25px) 100%, 0 100%); }
   .variant-mark { width: 37px; height: 37px; }
   .variant-button { width: 56px; height: 56px; border-radius: 10px; }
@@ -187,6 +206,13 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
   .evolution-arrows { transform: rotate(90deg); }
   .evolution-method { margin-top: 12px; font-size: 11px; }
   .evolution-types .type-badge img { width: 60px; }
+  .evolution-choice-picker { gap: 8px; padding: 10px; }
+  .evolution-choice-navigation button { width: 40px; height: 40px; }
+  .compact-choices .evolution-list { gap: 8px; }
+  .compact-choices .evolution-image { width: 84px; height: 84px; }
+  .compact-choices .evolution-connector { padding-block: 4px; }
+  .compact-choices .evolution-method { margin-top: 8px; }
+  .compact-choices .evolution-types .type-badge img { width: 53px; }
   .detail-footer { grid-row: 5; grid-column: 1; padding: 20px 24px; background: linear-gradient(110deg, #699582 0%, #699582 48%, #5b8572 48%, #5b8572 54%, #fff3b3 54%); font-size: 11px; }
   .keyboard-hint { display: none; }
   .detail-footer a { font-size: 11px; margin-left: 0; gap: 7px; }
@@ -217,11 +243,17 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
 .catalog-art .framed-image { width: 100%; height: 100%; padding: 15px; }
 .pokemon-artwork.framed-image { width: 57%; height: 350px; }
 .artwork-stage[data-species="098"] .pokemon-artwork.framed-image,
+.artwork-stage[data-species="161"] .pokemon-artwork.framed-image,
 .artwork-stage[data-species="144"] .pokemon-artwork.framed-image { width: 80%; height: 420px; }
+.artwork-stage[data-species="076"] .pokemon-artwork.framed-image,
+.artwork-stage[data-species="160"] .pokemon-artwork.framed-image { width: 80%; height: 420px; }
 @media (max-width: 760px) {
   .pokemon-artwork.framed-image { width: 56%; height: 72%; }
   .artwork-stage[data-species="098"] .pokemon-artwork.framed-image,
+  .artwork-stage[data-species="161"] .pokemon-artwork.framed-image,
   .artwork-stage[data-species="144"] .pokemon-artwork.framed-image { width: 82%; height: 76%; }
+  .artwork-stage[data-species="076"] .pokemon-artwork.framed-image,
+  .artwork-stage[data-species="160"] .pokemon-artwork.framed-image { width: 82%; height: 80%; }
   .type-badge img { width: 97px; }
   .catalog-card .type-badge img { width: 74px; }
 }
@@ -237,6 +269,6 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
 .identity-bar h1 { flex: 1; min-width: 0; padding-block: 8px; }
 .identity-number { flex-shrink: 0; }
 @media (max-width: 760px) {
-  .detail-main { grid-template-rows: 87px minmax(88px, auto) auto auto 73px; }
+  .detail-main { grid-template-rows: minmax(87px, auto) minmax(88px, auto) auto auto 73px; }
   .identity-bar { min-height: 50px; }
 }

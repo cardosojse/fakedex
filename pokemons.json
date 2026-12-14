@@ -1238,7 +1238,7 @@
   {
     "num": "039",
     "name": "Goomy",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/039.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -1252,7 +1252,7 @@
   {
     "num": "040",
     "name": "Sliggoo",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/040.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -1266,7 +1266,7 @@
   {
     "num": "041",
     "name": "Goodra",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/041.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -1356,7 +1356,7 @@
   {
     "num": "045",
     "name": "Remoraid",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/045.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -1865,7 +1865,7 @@
   {
     "num": "063",
     "name": "Sangygast",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/063.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -1879,7 +1879,7 @@
   {
     "num": "064",
     "name": "Palossand",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/064.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2003,8 +2003,8 @@
   {
     "num": "068",
     "name": "Rotom",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/068.png",
+    "shiny": "images/catalog/068_s.png",
     "altForm": "",
     "category": null,
     "ability": null,
@@ -2012,7 +2012,88 @@
     "weight": null,
     "description": null,
     "evolution": [],
-    "pokemonTypes": []
+    "pokemonTypes": [],
+    "forms": [
+      {
+        "name": "Rotom",
+        "category": null,
+        "ability": null,
+        "height": null,
+        "weight": null,
+        "description": null,
+        "pokemonTypes": [],
+        "id": "heat",
+        "label": "Heat Form",
+        "shiny": "",
+        "img": "images/catalog/068_heat.png"
+      },
+      {
+        "name": "Rotom",
+        "category": null,
+        "ability": null,
+        "height": null,
+        "weight": null,
+        "description": null,
+        "pokemonTypes": [],
+        "id": "wash",
+        "label": "Wash Form",
+        "shiny": "",
+        "img": "images/catalog/068_wash.png"
+      },
+      {
+        "name": "Rotom",
+        "category": null,
+        "ability": null,
+        "height": null,
+        "weight": null,
+        "description": null,
+        "pokemonTypes": [],
+        "id": "frost",
+        "label": "Frost Form",
+        "shiny": "",
+        "img": "images/catalog/068_frost.png"
+      },
+      {
+        "name": "Rotom",
+        "category": null,
+        "ability": null,
+        "height": null,
+        "weight": null,
+        "description": null,
+        "pokemonTypes": [],
+        "id": "fan",
+        "label": "Fan Form",
+        "shiny": "",
+        "img": "images/catalog/068_fan.png"
+      },
+      {
+        "name": "Rotom",
+        "category": null,
+        "ability": null,
+        "height": null,
+        "weight": null,
+        "description": null,
+        "pokemonTypes": [],
+        "id": "mow",
+        "label": "Mow Form",
+        "shiny": "",
+        "img": "images/catalog/068_mow.png"
+      },
+      {
+        "name": "Rotom",
+        "category": null,
+        "ability": null,
+        "height": null,
+        "weight": null,
+        "description": null,
+        "pokemonTypes": [],
+        "id": "stereo",
+        "label": "Stereo Form",
+        "shiny": "",
+        "img": "images/catalog/068_stereo.png"
+      }
+    ],
+    "baseFormLabel": "Base Form"
   },
   {
     "num": "069",
@@ -2259,7 +2340,7 @@
     "num": "076",
     "name": "Eevee",
     "img": "images/catalog/076.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/076_s.png",
     "altForm": "",
     "category": "Evolution Pokémon",
     "ability": "Adaptability (1) / Run Away (2) / Anticipation (H)",
@@ -2599,7 +2680,7 @@
   {
     "num": "084",
     "name": "Snubbull",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/084.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2613,7 +2694,7 @@
   {
     "num": "085",
     "name": "Granbull",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/085.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2627,7 +2708,7 @@
   {
     "num": "086",
     "name": "Tyrogue",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/086.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2641,7 +2722,7 @@
   {
     "num": "087",
     "name": "Hitmonlee",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/087.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2655,7 +2736,7 @@
   {
     "num": "088",
     "name": "Hitmonchan",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/088.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2669,7 +2750,7 @@
   {
     "num": "089",
     "name": "Hitmontop",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/089.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -2706,7 +2787,7 @@
       },
       {
         "num": "092",
-        "name": "Oxirá",
+        "name": "Azégum",
         "img": "images/catalog/092.png",
         "evolvesFrom": "091"
       }
@@ -2741,7 +2822,7 @@
       },
       {
         "num": "092",
-        "name": "Oxirá",
+        "name": "Azégum",
         "img": "images/catalog/092.png",
         "evolvesFrom": "091"
       }
@@ -2753,7 +2834,7 @@
   },
   {
     "num": "092",
-    "name": "Oxirá",
+    "name": "Azégum",
     "img": "images/catalog/092.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
@@ -2777,7 +2858,7 @@
       },
       {
         "num": "092",
-        "name": "Oxirá",
+        "name": "Azégum",
         "img": "images/catalog/092.png",
         "evolvesFrom": "091"
       }
@@ -3150,7 +3231,7 @@
   {
     "num": "105",
     "name": "Bramblin",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/105.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -3164,7 +3245,7 @@
   {
     "num": "106",
     "name": "Brambleghast",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/106.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -3237,7 +3318,7 @@
   {
     "num": "109",
     "name": "Slugma",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/109.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -3251,7 +3332,7 @@
   {
     "num": "110",
     "name": "Magcargo",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/110.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -3272,7 +3353,7 @@
     "ability": "Battle Armor (1) / Sharpness (2) / Multiscale (H)",
     "height": "1,5 m",
     "weight": "42,5 kg",
-    "description": null,
+    "description": "Uma variante regional muito mais agressiva que a previamente conhecida em Kanto, este Scyther este apto para lutar, resistindo até os golpes mais críticos com seu exoesqueleto com aspecto de uma couraça de dragão, o que foi notado pelos especialistas e o listaram também com a tipagem de Dragão. Dizem que até suas lâminas são mais afiadas que as du sua variante mais comum.",
     "evolution": [],
     "pokemonTypes": [
       "images/pkmn-type/bug.png",
@@ -3289,7 +3370,7 @@
     "ability": "Battle Armor (1) / Sharpness (2) / Multiscale (H)",
     "height": null,
     "weight": null,
-    "description": null,
+    "description": "Ao evoluir, suas asas se tornaram vestigiais, perdendo a capacidade de voar, compensando a perda de agilidade na força bruta de suas pinças que agora funcionam como mandíbulas. Se destaca pelo seu espírito de luta e exoesqueleto ainda mais resistente após a evolução.",
     "evolution": [],
     "pokemonTypes": [
       "images/pkmn-type/bug.png",
@@ -3599,7 +3680,7 @@
   {
     "num": "121",
     "name": "Mudbray",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/121.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -3613,7 +3694,7 @@
   {
     "num": "122",
     "name": "Mudsdale",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/122.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -3627,7 +3708,7 @@
   {
     "num": "123",
     "name": "Lechonk",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/123.png",
     "shiny": "images/pkmn-img/placeholder.png",
     "altForm": "",
     "category": null,
@@ -3639,7 +3720,7 @@
       {
         "num": "123",
         "name": "Lechonk",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/123.png"
       },
       {
         "num": "125",
@@ -3654,9 +3735,9 @@
   {
     "num": "124",
     "name": "Oinkologne",
-    "img": "images/pkmn-img/placeholder.png",
+    "img": "images/catalog/124.png",
     "shiny": "images/pkmn-img/placeholder.png",
-    "altForm": "images/pkmn-img/placeholder.png",
+    "altForm": "",
     "category": null,
     "ability": null,
     "height": null,
@@ -3664,20 +3745,24 @@
     "description": null,
     "evolution": [],
     "pokemonTypes": [],
-    "altFormShiny": "images/pkmn-img/placeholder.png",
+    "altFormShiny": "",
     "forms": [
       {
         "id": "alternate",
-        "label": "Alternate",
+        "label": "Female",
         "name": "Oinkologne",
         "category": null,
         "ability": null,
         "height": null,
         "weight": null,
         "description": null,
-        "pokemonTypes": []
+        "pokemonTypes": [],
+        "shiny": "",
+        "img": "images/catalog/124_female.png",
+        "isGenderVariant": true
       }
-    ]
+    ],
+    "baseFormLabel": "Male"
   },
   {
     "num": "125",
@@ -3694,7 +3779,7 @@
       {
         "num": "123",
         "name": "Lechonk",
-        "img": "images/pkmn-img/placeholder.png"
+        "img": "images/catalog/123.png"
       },
       {
         "num": "125",
@@ -4554,7 +4639,7 @@
     "num": "161",
     "name": "Phanterrion",
     "img": "images/catalog/161.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/161_s.png",
     "altForm": "",
     "category": "Drought Pokémon",
     "ability": "Desolation",

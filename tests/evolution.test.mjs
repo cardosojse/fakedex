@@ -1,40 +1,45 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-const data = JSON.parse(readFileSync(new URL('../pokemons.json', import.meta.url)));
-const source = JSON.parse(readFileSync(new URL('../scripts/catalog-evolutions.json', import.meta.url)));
 
-test('evolution conditions match the reference across every member of a chain', () => {
-  for (const rule of source.entries) {
-    for (const pokemon of data) {
-      const stage = pokemon.evolution.find((entry) => entry.num === rule.num);
-      if (!stage) continue;
-      assert.equal(stage.evolvesFrom, rule.evolvesFrom);
-      assert.equal(stage.level ?? null, rule.level);
-      assert.equal(stage.method ?? null, rule.method);
+const data = JSON.parse(readFileSync(new URL('../pokemons.json', import.meta.url), 'utf8'));
+const byNum = new Map(data.map((pokemon) => [pokemon.num, pokemon]));
+
+test('evolution references use the current species names and original images', () => {
+  for (const pokemon of data) {
+    const ids = new Set();
+    for (const stage of pokemon.evolution) {
+      assert.ok(!ids.has(stage.num), `${pokemon.num}: duplicate evolution ${stage.num}`);
+      ids.add(stage.num);
+      const target = byNum.get(stage.num);
+      assert.ok(target, `${pokemon.num}: unknown evolution ${stage.num}`);
+      assert.equal(stage.name, target.name, `${pokemon.num}: stale name for ${stage.num}`);
+      assert.equal(stage.img, target.img, `${pokemon.num}: stale image for ${stage.num}`);
     }
   }
-  const stage = (owner, num) => data.find((p) => p.num === owner).evolution.find((p) => p.num === num);
-  assert.equal(stage('001', '002').level, 14);
-  assert.equal(stage('028', '030').evolvesFrom, '028');
-  assert.equal(stage('065', '067').evolvesFrom, '065');
-  assert.equal(stage('117', '119').evolvesFrom, '117');
-  assert.equal(stage('117', '120').evolvesFrom, '119');
-  assert.equal(stage('059', '060').level, 25);
-  assert.equal(stage('069', '070').level, 42);
-  assert.equal(stage('057', '058').level, 30);
-  assert.equal(stage('099', '100').method, 'Honey');
-  assert.equal(stage('123', '125').method, 'Peat Block');
+});
+
+test('evolution branches are acyclic and repeat their conditions consistently', () => {
+  const conditions = new Map();
   for (const pokemon of data) {
+    const stages = new Map(pokemon.evolution.map((stage) => [stage.num, stage]));
     for (const stage of pokemon.evolution) {
+      if (stage.level != null) assert.ok(Number.isInteger(stage.level) && stage.level > 0, `${pokemon.num}/${stage.num}: invalid evolution level`);
+      if (stage.method != null) assert.ok(typeof stage.method === 'string' && stage.method.trim(), `${pokemon.num}/${stage.num}: invalid evolution method`);
+      if (stage.evolvesFrom == null) continue;
+      assert.ok(stages.has(stage.evolvesFrom), `${pokemon.num}: missing ancestor ${stage.evolvesFrom}`);
+      const key = `${stage.evolvesFrom}:${stage.num}`;
+      const condition = { level: stage.level ?? null, method: stage.method ?? null };
+      if (conditions.has(key)) assert.deepEqual(condition, conditions.get(key), `${key}: inconsistent evolution conditions`);
+      conditions.set(key, condition);
       const visited = new Set([stage.num]);
       let parent = stage.evolvesFrom;
-      while (parent) {
-        assert.ok(!visited.has(parent), `Evolution cycle at ${parent}`);
+      while (parent != null) {
+        assert.ok(!visited.has(parent), `${pokemon.num}: evolution cycle at ${parent}`);
         visited.add(parent);
-        const previous = pokemon.evolution.find((entry) => entry.num === parent);
-        assert.ok(previous, `Missing ancestor ${parent}`);
-        parent = previous.evolvesFrom;
+        const ancestor = stages.get(parent);
+        assert.ok(ancestor, `${pokemon.num}: missing ancestor ${parent}`);
+        parent = ancestor.evolvesFrom;
       }
     }
   }

@@ -7,10 +7,19 @@ export const typeName = (path: string) => path.split('/').pop()!.replace('.png',
 export const displayName = (name: string) => name === name.toUpperCase() ? name.toLowerCase().replace(/(^|[ -])\w/g, (letter) => letter.toUpperCase()) : name;
 
 export function variantsFor(pokemon: Pokemon): Variant[] {
-  return [
-    { id: 'normal', label: 'Original', image: pokemon.img },
-    { id: 'shiny', label: 'Shiny', image: pokemon.shiny },
-    { id: 'alternate', label: pokemon.forms?.[0]?.label ?? 'Alternate', image: pokemon.altForm },
-    { id: 'alternate-shiny', label: `${pokemon.forms?.[0]?.label ?? 'Alternate'} shiny`, image: pokemon.altFormShiny ?? '' },
-  ].filter((variant) => Boolean(variant.image));
+  const baseLabel = pokemon.forms?.some((form) => form.isGenderVariant) ? pokemon.baseFormLabel ?? 'Original' : 'Original';
+  const variants: Variant[] = [
+    { id: 'normal', label: baseLabel, image: pokemon.img },
+    { id: 'shiny', label: baseLabel === 'Original' ? 'Shiny' : `${baseLabel} shiny`, image: pokemon.shiny },
+  ];
+  for (const [index, form] of (pokemon.forms ?? []).entries()) {
+    const id = variantIdForForm(form.id);
+    variants.push(
+      { id, label: form.label, image: form.img ?? (index === 0 ? pokemon.altForm : ''), formId: form.id },
+      { id: `${id}-shiny`, label: `${form.label} shiny`, image: form.shiny ?? (index === 0 ? pokemon.altFormShiny ?? '' : ''), formId: form.id },
+    );
+  }
+  return variants.filter((variant) => Boolean(variant.image));
 }
+
+export const variantIdForForm = (formId: string) => formId === 'alternate' ? 'alternate' : `form-${formId}`;

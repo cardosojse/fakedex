@@ -14,7 +14,14 @@ export function VariantSelector({
   return (
     <nav className="variant-bar" aria-label="Pokémon appearances">
       <Pokeball className="variant-mark" />
-      <div className="variant-options flex items-center gap-2 sm:gap-4">
+      <div className="variant-controls">
+        {variants.length > 4 && <label className="appearance-picker">
+          <span>Appearance</span>
+          <select aria-label="Choose appearance" value={selected} onChange={(event) => onSelect(event.target.value)}>
+            {variants.map((variant) => <option key={variant.id} value={variant.id}>{variant.label}</option>)}
+          </select>
+        </label>}
+        <div className="variant-options flex items-center gap-2 sm:gap-4">
         {variants.map((variant) => (
           <button
             key={variant.id}
@@ -30,6 +37,7 @@ export function VariantSelector({
             )}
           </button>
         ))}
+      </div>
       </div>
     </nav>
   );

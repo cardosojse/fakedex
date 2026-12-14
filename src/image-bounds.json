@@ -336,12 +336,12 @@
     "bottom": 1692
   },
   "images/catalog/022.png": {
-    "width": 2388,
-    "height": 1668,
-    "left": 1066,
-    "top": 726,
-    "right": 1288,
-    "bottom": 929
+    "width": 1280,
+    "height": 1280,
+    "left": 93,
+    "top": 0,
+    "right": 1187,
+    "bottom": 1280
   },
   "images/catalog/022_s.png": {
     "width": 2388,
@@ -575,6 +575,30 @@
     "right": 1605,
     "bottom": 1485
   },
+  "images/catalog/039.png": {
+    "width": 502,
+    "height": 502,
+    "left": 0,
+    "top": 1,
+    "right": 502,
+    "bottom": 500
+  },
+  "images/catalog/040.png": {
+    "width": 489,
+    "height": 489,
+    "left": 0,
+    "top": 27,
+    "right": 489,
+    "bottom": 463
+  },
+  "images/catalog/041.png": {
+    "width": 507,
+    "height": 507,
+    "left": 0,
+    "top": 29,
+    "right": 507,
+    "bottom": 479
+  },
   "images/catalog/042.png": {
     "width": 2506,
     "height": 2095,
@@ -623,6 +647,14 @@
     "right": 1882,
     "bottom": 1549
   },
+  "images/catalog/045.png": {
+    "width": 503,
+    "height": 503,
+    "left": 46,
+    "top": 0,
+    "right": 458,
+    "bottom": 503
+  },
   "images/catalog/046.png": {
     "width": 2707,
     "height": 1923,
@@ -640,12 +672,12 @@
     "bottom": 1390
   },
   "images/catalog/047.png": {
-    "width": 4961,
-    "height": 3508,
-    "left": 2147,
-    "top": 1262,
-    "right": 2886,
-    "bottom": 1946
+    "width": 462,
+    "height": 462,
+    "left": 0,
+    "top": 64,
+    "right": 462,
+    "bottom": 398
   },
   "images/catalog/047_s.png": {
     "width": 4961,
@@ -656,12 +688,12 @@
     "bottom": 1946
   },
   "images/catalog/048.png": {
-    "width": 4961,
-    "height": 3508,
-    "left": 1859,
-    "top": 1141,
-    "right": 2968,
-    "bottom": 2053
+    "width": 523,
+    "height": 523,
+    "left": 0,
+    "top": 121,
+    "right": 523,
+    "bottom": 403
   },
   "images/catalog/048_s.png": {
     "width": 4961,
@@ -720,12 +752,12 @@
     "bottom": 1239
   },
   "images/catalog/052.png": {
-    "width": 2388,
-    "height": 1668,
-    "left": 1108,
-    "top": 736,
-    "right": 1278,
-    "bottom": 954
+    "width": 518,
+    "height": 518,
+    "left": 24,
+    "top": 0,
+    "right": 495,
+    "bottom": 518
   },
   "images/catalog/052_s.png": {
     "width": 2388,
@@ -855,6 +887,22 @@
     "right": 2646,
     "bottom": 1588
   },
+  "images/catalog/063.png": {
+    "width": 2013,
+    "height": 2013,
+    "left": 0,
+    "top": 163,
+    "right": 2013,
+    "bottom": 1850
+  },
+  "images/catalog/064.png": {
+    "width": 2332,
+    "height": 2332,
+    "left": 0,
+    "top": 334,
+    "right": 2332,
+    "bottom": 1997
+  },
   "images/catalog/065.png": {
     "width": 2388,
     "height": 1668,
@@ -878,6 +926,70 @@
     "top": 582,
     "right": 1468,
     "bottom": 964
+  },
+  "images/catalog/068.png": {
+    "width": 1026,
+    "height": 1026,
+    "left": 0,
+    "top": 19,
+    "right": 1026,
+    "bottom": 1006
+  },
+  "images/catalog/068_fan.png": {
+    "width": 470,
+    "height": 470,
+    "left": 0,
+    "top": 50,
+    "right": 470,
+    "bottom": 421
+  },
+  "images/catalog/068_frost.png": {
+    "width": 520,
+    "height": 520,
+    "left": 0,
+    "top": 71,
+    "right": 520,
+    "bottom": 448
+  },
+  "images/catalog/068_heat.png": {
+    "width": 489,
+    "height": 489,
+    "left": 45,
+    "top": 0,
+    "right": 443,
+    "bottom": 489
+  },
+  "images/catalog/068_mow.png": {
+    "width": 497,
+    "height": 497,
+    "left": 47,
+    "top": 0,
+    "right": 451,
+    "bottom": 497
+  },
+  "images/catalog/068_s.png": {
+    "width": 475,
+    "height": 475,
+    "left": 22,
+    "top": 30,
+    "right": 453,
+    "bottom": 445
+  },
+  "images/catalog/068_stereo.png": {
+    "width": 1311,
+    "height": 1311,
+    "left": 0,
+    "top": 141,
+    "right": 1311,
+    "bottom": 1169
+  },
+  "images/catalog/068_wash.png": {
+    "width": 507,
+    "height": 507,
+    "left": 0,
+    "top": 55,
+    "right": 507,
+    "bottom": 452
   },
   "images/catalog/069.png": {
     "width": 2388,
@@ -975,6 +1087,14 @@
     "right": 905,
     "bottom": 837
   },
+  "images/catalog/076_s.png": {
+    "width": 1594,
+    "height": 1452,
+    "left": 683,
+    "top": 533,
+    "right": 905,
+    "bottom": 837
+  },
   "images/catalog/077.png": {
     "width": 1423,
     "height": 1261,
@@ -1032,12 +1152,12 @@
     "bottom": 997
   },
   "images/catalog/081.png": {
-    "width": 2388,
-    "height": 1668,
-    "left": 1052,
-    "top": 697,
-    "right": 1331,
-    "bottom": 955
+    "width": 503,
+    "height": 503,
+    "left": 34,
+    "top": 0,
+    "right": 469,
+    "bottom": 503
   },
   "images/catalog/081_s.png": {
     "width": 2388,
@@ -1078,6 +1198,54 @@
     "top": 448,
     "right": 1675,
     "bottom": 1579
+  },
+  "images/catalog/084.png": {
+    "width": 520,
+    "height": 520,
+    "left": 47,
+    "top": 0,
+    "right": 473,
+    "bottom": 520
+  },
+  "images/catalog/085.png": {
+    "width": 518,
+    "height": 518,
+    "left": 59,
+    "top": 0,
+    "right": 459,
+    "bottom": 518
+  },
+  "images/catalog/086.png": {
+    "width": 493,
+    "height": 493,
+    "left": 1,
+    "top": 0,
+    "right": 493,
+    "bottom": 493
+  },
+  "images/catalog/087.png": {
+    "width": 546,
+    "height": 546,
+    "left": 0,
+    "top": 38,
+    "right": 546,
+    "bottom": 509
+  },
+  "images/catalog/088.png": {
+    "width": 547,
+    "height": 547,
+    "left": 67,
+    "top": 0,
+    "right": 479,
+    "bottom": 547
+  },
+  "images/catalog/089.png": {
+    "width": 509,
+    "height": 509,
+    "left": 0,
+    "top": 7,
+    "right": 509,
+    "bottom": 501
   },
   "images/catalog/090.png": {
     "width": 2939,
@@ -1295,6 +1463,22 @@
     "right": 1614,
     "bottom": 1518
   },
+  "images/catalog/105.png": {
+    "width": 432,
+    "height": 432,
+    "left": 0,
+    "top": 20,
+    "right": 432,
+    "bottom": 411
+  },
+  "images/catalog/106.png": {
+    "width": 534,
+    "height": 534,
+    "left": 0,
+    "top": 24,
+    "right": 534,
+    "bottom": 510
+  },
   "images/catalog/107.png": {
     "width": 1989,
     "height": 1880,
@@ -1310,6 +1494,22 @@
     "top": 631,
     "right": 1238,
     "bottom": 1401
+  },
+  "images/catalog/109.png": {
+    "width": 527,
+    "height": 527,
+    "left": 42,
+    "top": 0,
+    "right": 486,
+    "bottom": 527
+  },
+  "images/catalog/110.png": {
+    "width": 512,
+    "height": 512,
+    "left": 40,
+    "top": 0,
+    "right": 473,
+    "bottom": 512
   },
   "images/catalog/111.png": {
     "width": 2341,
@@ -1430,6 +1630,46 @@
     "top": 294,
     "right": 1916,
     "bottom": 1673
+  },
+  "images/catalog/121.png": {
+    "width": 2024,
+    "height": 2024,
+    "left": 221,
+    "top": 0,
+    "right": 1803,
+    "bottom": 2024
+  },
+  "images/catalog/122.png": {
+    "width": 2162,
+    "height": 2162,
+    "left": 0,
+    "top": 25,
+    "right": 2162,
+    "bottom": 2137
+  },
+  "images/catalog/123.png": {
+    "width": 1576,
+    "height": 1576,
+    "left": 0,
+    "top": 129,
+    "right": 1576,
+    "bottom": 1447
+  },
+  "images/catalog/124.png": {
+    "width": 534,
+    "height": 534,
+    "left": 0,
+    "top": 4,
+    "right": 534,
+    "bottom": 530
+  },
+  "images/catalog/124_female.png": {
+    "width": 534,
+    "height": 534,
+    "left": 33,
+    "top": 0,
+    "right": 501,
+    "bottom": 534
   },
   "images/catalog/125.png": {
     "width": 2575,
@@ -1904,12 +2144,20 @@
     "bottom": 2829
   },
   "images/catalog/161.png": {
-    "width": 3533,
-    "height": 2715,
-    "left": 680,
-    "top": 306,
-    "right": 3298,
-    "bottom": 2248
+    "width": 2384,
+    "height": 2223,
+    "left": 291,
+    "top": 336,
+    "right": 2158,
+    "bottom": 1944
+  },
+  "images/catalog/161_s.png": {
+    "width": 2384,
+    "height": 2223,
+    "left": 291,
+    "top": 336,
+    "right": 2158,
+    "bottom": 1944
   },
   "images/catalog/162.png": {
     "width": 2388,

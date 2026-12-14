@@ -31,9 +31,7 @@ export default function App() {
   const pokemon = pokemons[index];
   const variants = variantsFor(pokemon);
   const variant = variants.find((item) => item.id === variantId) ?? variants[0];
-  const activeForm = variant.id.startsWith("alternate")
-    ? pokemon.forms?.[0]
-    : undefined;
+  const activeForm = pokemon.forms?.find((form) => form.id === variant.formId);
   const displayedPokemon = activeForm ? {...pokemon, ...activeForm} : pokemon;
   const formLabel = activeForm?.label ?? pokemon.baseFormLabel;
   const artworkLabel = formLabel

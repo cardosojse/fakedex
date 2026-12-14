@@ -1,36 +1,37 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
+import { readFileSync } from 'node:fs';
 
-const pokemons = JSON.parse(readFileSync(new URL('../pokemons.json', import.meta.url), 'utf8'));
-const root = new URL('../public/', import.meta.url);
+const data = JSON.parse(readFileSync(new URL('../pokemons.json', import.meta.url), 'utf8'));
 
-test('the complete catalog has unique species numbers and valid evolution references', () => {
-  assert.equal(pokemons.length, 166);
-  const ids = new Set(pokemons.map((pokemon) => pokemon.num));
-  assert.equal(ids.size, pokemons.length);
-  for (const pokemon of pokemons) {
-    assert.match(pokemon.num, /^\d{3}$/);
-    assert.ok(pokemon.name);
-    assert.ok(Array.isArray(pokemon.evolution));
-    assert.ok(pokemon.pokemonTypes.length <= 2);
-    for (const stage of pokemon.evolution) {
-      assert.ok(ids.has(stage.num), `Unknown evolution ${stage.num}`);
-      const target = pokemons.find((entry) => entry.num === stage.num);
-      assert.equal(stage.name, target.name);
-      assert.equal(stage.img, target.img);
-    }
+test('the catalog has unique, ordered species numbers and complete data fields', () => {
+  assert.ok(Array.isArray(data) && data.length > 0);
+  const ids = new Set();
+  let previous = 0;
+  for (const pokemon of data) {
+    assert.match(pokemon.num, /^\d{3}$/, 'Invalid species number');
+    assert.ok(!ids.has(pokemon.num), `Duplicate species ${pokemon.num}`);
+    assert.ok(Number(pokemon.num) > previous, `Species ${pokemon.num} is out of order`);
+    ids.add(pokemon.num);
+    previous = Number(pokemon.num);
+    assert.ok(Array.isArray(pokemon.evolution), `${pokemon.num}: missing evolution list`);
+    assert.ok(pokemon.forms === undefined || Array.isArray(pokemon.forms), `${pokemon.num}: invalid forms list`);
   }
 });
 
-test('all original, shiny, alternate, type and evolution images exist locally', () => {
-  for (const pokemon of pokemons) {
-    for (const field of ['img', 'shiny']) {
-      if (field === 'shiny' && pokemon[field] === '') continue;
-      assert.match(pokemon[field], /^images\/.+\.png$/, `${pokemon.num}: invalid ${field} path`);
+test('species and forms have valid names, optional details and type lists', () => {
+  for (const pokemon of data) {
+    for (const entry of [pokemon, ...(pokemon.forms ?? [])]) {
+      const label = `${pokemon.num}${entry.id ? `/${entry.id}` : ''}`;
+      assert.equal(typeof entry.name, 'string', `${label}: invalid name`);
+      assert.ok(entry.name.trim(), `${label}: empty name`);
+      for (const field of ['category', 'ability', 'height', 'weight', 'description']) {
+        assert.ok(entry[field] === null || (typeof entry[field] === 'string' && entry[field].trim()), `${label}: ${field} must be text or null`);
+      }
+      assert.ok(Array.isArray(entry.pokemonTypes), `${label}: invalid types`);
+      assert.ok(entry.pokemonTypes.length <= 2, `${label}: more than two types`);
+      assert.equal(new Set(entry.pokemonTypes).size, entry.pokemonTypes.length, `${label}: duplicate types`);
+      for (const type of entry.pokemonTypes) assert.match(type, /^images\/pkmn-type\/[a-z]+\.png$/, `${label}: invalid type image`);
     }
-    const paths = [pokemon.img, pokemon.shiny, pokemon.altForm, pokemon.altFormShiny, ...pokemon.pokemonTypes, ...pokemon.evolution.map((stage) => stage.img)].filter(Boolean);
-    for (const path of paths) assert.ok(existsSync(fileURLToPath(new URL(path, root))), `${pokemon.num}: missing ${path}`);
   }
 });

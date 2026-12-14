@@ -23,7 +23,9 @@ npm run build
 npm run preview
 ```
 
-`npm test` verifica as 166 espécies, as referências de evolução e a existência de todas as imagens. `npm run build` verifica os tipos e gera o site em `dist/`. Publique o conteúdo de `dist/` em uma hospedagem estática; não publique o código-fonte como se fosse o build.
+`pokemons.json` é a única referência dos dados nos testes. `npm test` verifica a estrutura do catálogo, números únicos e ordenados, formas, imagens locais válidas e referências de evolução consistentes e sem ciclos. Não depende de relatórios de importação, PDFs ou contagens históricas. O enquadramento visual continua em `src/image-bounds.json`, usado pela interface.
+
+`npm run build` verifica os tipos e gera o site em `dist/`. Publique o conteúdo de `dist/` em uma hospedagem estática; não publique o código-fonte como se fosse o build.
 
 O build usa caminhos relativos e navegação por hash para funcionar também no subdiretório `/fakedex/` do GitHub Pages, sem regras de redirecionamento. O workflow em `.github/workflows/deploy.yml` compila e publica no Pages ao receber um push na `main`. Nas configurações do repositório, selecione **GitHub Actions** como fonte do Pages. Nenhuma publicação é feita apenas ao rodar os comandos localmente.
 
