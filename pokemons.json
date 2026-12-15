@@ -749,6 +749,7 @@
       }
     ],
     "pokemonTypes": [
+      "images/pkmn-type/grass.png",
       "images/pkmn-type/poison.png"
     ]
   },
@@ -2820,7 +2821,9 @@
         "level": 23
       }
     ],
-    "pokemonTypes": []
+    "pokemonTypes": [
+      "images/pkmn-type/fairy.png"
+    ]
   },
   {
     "num": "086",
