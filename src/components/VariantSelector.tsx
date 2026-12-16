@@ -1,6 +1,7 @@
 import {PokemonImage} from "./PokemonImage";
 import {Icon, Pokeball} from "./Icon";
 import type {Variant} from "../types";
+import {appearanceLabel} from "../catalog";
 
 export function VariantSelector({
   variants,
@@ -26,7 +27,8 @@ export function VariantSelector({
           <button
             key={variant.id}
             className={`variant-button ${selected === variant.id ? "is-selected" : ""}`}
-            aria-label={`${variant.label} appearance`}
+            aria-label={appearanceLabel(variant)}
+            aria-description={variant.label === "Serigy Form" ? (variant.id === "shiny" ? "Shiny" : "Normal") : undefined}
             aria-pressed={selected === variant.id}
             title={variant.label}
             onClick={() => onSelect(variant.id)}

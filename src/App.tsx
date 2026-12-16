@@ -1,5 +1,5 @@
 import {useEffect, useRef, useState} from "react";
-import {displayName, pokemons, variantsFor} from "./catalog";
+import {appearanceLabel, displayName, pokemons, variantsFor} from "./catalog";
 import {Catalog} from "./components/Catalog";
 import {Icon, Pokeball} from "./components/Icon";
 import {Summary} from "./components/Summary";
@@ -34,9 +34,9 @@ export default function App() {
   const activeForm = pokemon.forms?.find((form) => form.id === variant.formId);
   const displayedPokemon = activeForm ? {...pokemon, ...activeForm} : pokemon;
   const formLabel = activeForm?.label ?? pokemon.baseFormLabel;
-  const artworkLabel = formLabel
+  const artworkLabel = variant.label === "Serigy Form" ? variant.label : formLabel
     ? `${formLabel}${variant.id.includes("shiny") ? " · Shiny" : ""}`
-    : `${variant.label} appearance`;
+    : appearanceLabel(variant);
 
   function openPokemon(num: string, nextVariant = "normal") {
     pendingVariant.current =

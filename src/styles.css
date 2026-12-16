@@ -237,8 +237,9 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
 .variant-button .framed-image { padding: 8px; filter: drop-shadow(0 2px 2px #1f3b3425); }
 .type-badge { display: inline-flex; padding: 0; background: transparent; border-radius: 4px; overflow: hidden; }
 .type-badge img { width: 112px; height: auto; object-fit: contain; }
-.catalog-card .type-badge { padding: 0; }
-.catalog-card .type-badge img { width: 83px; height: auto; }
+.catalog-card .type-badges { width: 100%; flex-wrap: nowrap; gap: 4px; }
+.catalog-card .type-badge { padding: 0; width: min(83px, calc((100% - 4px) / 2)); min-width: 0; flex-shrink: 0; }
+.catalog-card .type-badge img { width: 100%; height: auto; }
 .evolution-image .framed-image { width: 100%; height: 100%; }
 .catalog-art .framed-image { width: 100%; height: 100%; padding: 15px; }
 .pokemon-artwork.framed-image { width: 57%; height: 350px; }
@@ -246,6 +247,7 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
 .artwork-stage[data-species="161"] .pokemon-artwork.framed-image,
 .artwork-stage[data-species="144"] .pokemon-artwork.framed-image { width: 80%; height: 420px; }
 .artwork-stage[data-species="076"] .pokemon-artwork.framed-image,
+.artwork-stage[data-species="129"] .pokemon-artwork.framed-image,
 .artwork-stage[data-species="160"] .pokemon-artwork.framed-image { width: 80%; height: 420px; }
 @media (max-width: 760px) {
   .pokemon-artwork.framed-image { width: 56%; height: 72%; }
@@ -253,9 +255,10 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
   .artwork-stage[data-species="161"] .pokemon-artwork.framed-image,
   .artwork-stage[data-species="144"] .pokemon-artwork.framed-image { width: 82%; height: 76%; }
   .artwork-stage[data-species="076"] .pokemon-artwork.framed-image,
+  .artwork-stage[data-species="129"] .pokemon-artwork.framed-image,
   .artwork-stage[data-species="160"] .pokemon-artwork.framed-image { width: 82%; height: 80%; }
   .type-badge img { width: 97px; }
-  .catalog-card .type-badge img { width: 74px; }
+  .catalog-card .type-badge { width: min(74px, calc((100% - 4px) / 2)); }
 }
 .dex-entry { margin-top: 27px; padding-top: 20px; border-top: 1px solid #69958245; }
 .dex-entry p { font-size: 15px; line-height: 1.75; color: #435c49; overflow-wrap: anywhere; }
