@@ -248,6 +248,7 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
 .artwork-stage[data-species="144"] .pokemon-artwork.framed-image { width: 80%; height: 420px; }
 .artwork-stage[data-species="076"] .pokemon-artwork.framed-image,
 .artwork-stage[data-species="129"] .pokemon-artwork.framed-image,
+.artwork-stage[data-species="146"] .pokemon-artwork.framed-image,
 .artwork-stage[data-species="160"] .pokemon-artwork.framed-image { width: 80%; height: 420px; }
 @media (max-width: 760px) {
   .pokemon-artwork.framed-image { width: 56%; height: 72%; }
@@ -256,6 +257,7 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
   .artwork-stage[data-species="144"] .pokemon-artwork.framed-image { width: 82%; height: 76%; }
   .artwork-stage[data-species="076"] .pokemon-artwork.framed-image,
   .artwork-stage[data-species="129"] .pokemon-artwork.framed-image,
+  .artwork-stage[data-species="146"] .pokemon-artwork.framed-image,
   .artwork-stage[data-species="160"] .pokemon-artwork.framed-image { width: 82%; height: 80%; }
   .type-badge img { width: 97px; }
   .catalog-card .type-badge { width: min(74px, calc((100% - 4px) / 2)); }
