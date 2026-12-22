@@ -4754,7 +4754,19 @@
     "height": null,
     "weight": null,
     "description": "Sua popularidade vem crescendo rapidamente entre treinadores nos últimos anos devido a sua personalidade leal, sendo oficialmente adicionado à Dex regional a pouco tempo. As fêmeas sempre tem filhotes gêmeos, os recém nascidos compartilham um grande vínculo, estando sempre justos.",
-    "evolution": [],
+    "evolution": [
+      {
+        "num": "145",
+        "name": "Shishitzu",
+        "img": "images/catalog/145.png"
+      },
+      {
+        "num": "146",
+        "name": "Shishochow",
+        "img": "images/catalog/146.png",
+        "evolvesFrom": "145"
+      }
+    ],
     "pokemonTypes": [
       "images/pkmn-type/ice.png",
       "images/pkmn-type/normal.png"
@@ -4771,7 +4783,19 @@
     "height": null,
     "weight": null,
     "description": "Inicialmente importado para ser usado como guardião de locais importantes devido a ser territorial, acabou ganhando popularidade entre treinadores por sua lealdade e companheirismo. Em sua região de origem costuma ser usado para puxar trenós.",
-    "evolution": [],
+    "evolution": [
+      {
+        "num": "145",
+        "name": "Shishitzu",
+        "img": "images/catalog/145.png"
+      },
+      {
+        "num": "146",
+        "name": "Shishochow",
+        "img": "images/catalog/146.png",
+        "evolvesFrom": "145"
+      }
+    ],
     "pokemonTypes": [
       "images/pkmn-type/ice.png",
       "images/pkmn-type/normal.png"
