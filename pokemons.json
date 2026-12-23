@@ -1075,7 +1075,7 @@
   },
   {
     "num": "033",
-    "name": "Budsly",
+    "name": "Sappling",
     "img": "images/catalog/033.png",
     "shiny": "images/catalog/033_s.png",
     "altForm": "",
@@ -1087,20 +1087,22 @@
     "evolution": [
       {
         "num": "033",
-        "name": "Budsly",
+        "name": "Sappling",
         "img": "images/catalog/033.png"
       },
       {
         "num": "034",
-        "name": "Trulywoodo",
+        "name": "Eutrwoodo",
         "img": "images/catalog/034.png",
-        "evolvesFrom": "033"
+        "evolvesFrom": "033",
+        "method": "Learn Ingrain"
       },
       {
         "num": "035",
-        "name": "Evolução do Trulywoodo",
-        "img": "images/pkmn-img/placeholder.png",
-        "evolvesFrom": "034"
+        "name": "Mangawoodo",
+        "img": "images/catalog/035.png",
+        "evolvesFrom": "034",
+        "method": "Peat Block"
       }
     ],
     "pokemonTypes": [
@@ -1109,7 +1111,7 @@
   },
   {
     "num": "034",
-    "name": "Trulywoodo",
+    "name": "Eutrwoodo",
     "img": "images/catalog/034.png",
     "shiny": "images/catalog/034_s.png",
     "altForm": "",
@@ -1121,20 +1123,22 @@
     "evolution": [
       {
         "num": "033",
-        "name": "Budsly",
+        "name": "Sappling",
         "img": "images/catalog/033.png"
       },
       {
         "num": "034",
-        "name": "Trulywoodo",
+        "name": "Eutrwoodo",
         "img": "images/catalog/034.png",
-        "evolvesFrom": "033"
+        "evolvesFrom": "033",
+        "method": "Learn Ingrain"
       },
       {
         "num": "035",
-        "name": "Evolução do Trulywoodo",
-        "img": "images/pkmn-img/placeholder.png",
-        "evolvesFrom": "034"
+        "name": "Mangawoodo",
+        "img": "images/catalog/035.png",
+        "evolvesFrom": "034",
+        "method": "Peat Block"
       }
     ],
     "pokemonTypes": [
@@ -1143,32 +1147,34 @@
   },
   {
     "num": "035",
-    "name": "Evolução do Trulywoodo",
-    "img": "images/pkmn-img/placeholder.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "name": "Mangawoodo",
+    "img": "images/catalog/035.png",
+    "shiny": "images/catalog/035_s.png",
     "altForm": "",
     "category": "Mangaba Tree Pokémon",
-    "ability": "Big Pecks (1) / Moxie (2) / Super Luck (H)",
+    "ability": "Leaf Guard (1) / Green Thumb (2) / Harvest (H)",
     "height": null,
     "weight": null,
     "description": null,
     "evolution": [
       {
         "num": "033",
-        "name": "Budsly",
+        "name": "Sappling",
         "img": "images/catalog/033.png"
       },
       {
         "num": "034",
-        "name": "Trulywoodo",
+        "name": "Eutrwoodo",
         "img": "images/catalog/034.png",
-        "evolvesFrom": "033"
+        "evolvesFrom": "033",
+        "method": "Learn Ingrain"
       },
       {
         "num": "035",
-        "name": "Evolução do Trulywoodo",
-        "img": "images/pkmn-img/placeholder.png",
-        "evolvesFrom": "034"
+        "name": "Mangawoodo",
+        "img": "images/catalog/035.png",
+        "evolvesFrom": "034",
+        "method": "Peat Block"
       }
     ],
     "pokemonTypes": [
@@ -1919,7 +1925,7 @@
     "num": "062",
     "name": "Soutalma",
     "img": "images/catalog/062.png",
-    "shiny": "images/pkmn-img/placeholder.png",
+    "shiny": "images/catalog/062_s.png",
     "altForm": "",
     "category": "Mourning Pokémon",
     "ability": "Cursed Body (1) / Water Veil (2) / Perish Body (H)",

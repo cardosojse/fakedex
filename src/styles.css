@@ -246,6 +246,9 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
 .artwork-stage[data-species="098"] .pokemon-artwork.framed-image,
 .artwork-stage[data-species="161"] .pokemon-artwork.framed-image,
 .artwork-stage[data-species="144"] .pokemon-artwork.framed-image { width: 80%; height: 420px; }
+.artwork-stage[data-species="016"] .pokemon-artwork.framed-image,
+.artwork-stage[data-species="035"] .pokemon-artwork.framed-image,
+.artwork-stage[data-species="062"] .pokemon-artwork.framed-image,
 .artwork-stage[data-species="033"] .pokemon-artwork.framed-image,
 .artwork-stage[data-species="034"] .pokemon-artwork.framed-image,
 .artwork-stage[data-species="037"] .pokemon-artwork.framed-image,
@@ -259,6 +262,9 @@ svg { flex-shrink: 0; width: 24px; height: 24px; }
   .artwork-stage[data-species="098"] .pokemon-artwork.framed-image,
   .artwork-stage[data-species="161"] .pokemon-artwork.framed-image,
   .artwork-stage[data-species="144"] .pokemon-artwork.framed-image { width: 82%; height: 76%; }
+  .artwork-stage[data-species="016"] .pokemon-artwork.framed-image,
+  .artwork-stage[data-species="035"] .pokemon-artwork.framed-image,
+  .artwork-stage[data-species="062"] .pokemon-artwork.framed-image,
   .artwork-stage[data-species="033"] .pokemon-artwork.framed-image,
   .artwork-stage[data-species="034"] .pokemon-artwork.framed-image,
   .artwork-stage[data-species="037"] .pokemon-artwork.framed-image,

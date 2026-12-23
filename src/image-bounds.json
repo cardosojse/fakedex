@@ -240,20 +240,20 @@
     "bottom": 1757
   },
   "images/catalog/016.png": {
-    "width": 2302,
-    "height": 2651,
-    "left": 641,
-    "top": 689,
-    "right": 1681,
-    "bottom": 1946
+    "width": 1962,
+    "height": 1668,
+    "left": 544,
+    "top": 256,
+    "right": 1480,
+    "bottom": 1390
   },
   "images/catalog/016_s.png": {
-    "width": 2302,
-    "height": 2651,
-    "left": 641,
-    "top": 689,
-    "right": 1681,
-    "bottom": 1946
+    "width": 1962,
+    "height": 1668,
+    "left": 544,
+    "top": 256,
+    "right": 1480,
+    "bottom": 1390
   },
   "images/catalog/017.png": {
     "width": 1959,
@@ -526,6 +526,22 @@
     "top": 419,
     "right": 1341,
     "bottom": 1521
+  },
+  "images/catalog/035.png": {
+    "width": 2143,
+    "height": 1820,
+    "left": 552,
+    "top": 135,
+    "right": 1688,
+    "bottom": 1721
+  },
+  "images/catalog/035_s.png": {
+    "width": 2143,
+    "height": 1820,
+    "left": 552,
+    "top": 135,
+    "right": 1688,
+    "bottom": 1721
   },
   "images/catalog/036.png": {
     "width": 2362,
@@ -912,6 +928,14 @@
     "bottom": 2354
   },
   "images/catalog/062.png": {
+    "width": 2671,
+    "height": 2021,
+    "left": 632,
+    "top": 299,
+    "right": 2646,
+    "bottom": 1588
+  },
+  "images/catalog/062_s.png": {
     "width": 2671,
     "height": 2021,
     "left": 632,
